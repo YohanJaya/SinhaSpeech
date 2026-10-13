@@ -65,17 +65,33 @@ SinhaSpeech/
 
 ## Experiment log (all runs)
 
-All runs are tracked in [`training/finetune_tracker.csv`](training/finetune_tracker.csv). Summary:
+All runs are tracked in [`training/finetune_tracker.csv`](training/finetune_tracker.csv). Full hyperparameters, notes, and W&B links are in the CSV; this table is the quick-reference summary.
 
-| Run | Dataset | Strategy | LR | Batch | Epochs | WER |
-|---|---|---|---|---|---|---|
-| run1 | stratified v1 | Full fine-tune | 3e-5 | 32 | 4 | **17.36%** |
-| run2 | stratified v1 | Full fine-tune | 3e-5 | 32 | 4 | — |
-| run3 | stratified v1 | LoRA (r=32) | 3e-5 | 32 | 4 | — |
-| run4 | stratified v1 | LoRA (r=32) | 1e-4 | 32 | 4 | — |
-| run5 | stratified_v4 | Full fine-tune | 3e-5 | 64 | 6 | **19.06%** |
+| # | Tracker name | Date | Dataset | Strategy | LR | Sched | Batch | Epochs | Val WER | **Test WER** | Test CER | Status |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | run1-lr3e-5-bs32 | 2026-08-18 | stratified v1 | Full | 3e-5 | linear | 32 | 4 | 19.96% | **17.08%** | 3.49% | done |
+| 2 | run6-lr3e-5-bs32_amd | 2026-08-20 | stratified v1 | LoRA r=32 | 5e-5 | linear | 64 | 4 | 23.81% | **21.01%** | 5.73% | done |
+| 3 | run2-lr3e-5-bs32_lora | 2026-08-25 | stratified v1 | LoRA r=32 | 3e-5 | cosine | 32 | 4 | — | — | — | interrupted (crashed ~epoch 2.5) |
+| 4 | run3-lr1e-4-r32-lora | 2026-08-26 | stratified v1 | LoRA r=32, wide targets | 1e-4 | cosine | 32 | 4 | 26.01% | **25.99%** | 7.06% | done |
+| 5 | full-lr1e-5-e4-cosine-bs64 | 2026-08-31 | stratified v2 | Full | 1e-5 | cosine | 64 | 4 | 28.38% | **28.47%** | 7.93% | done |
+| 6 | run5-v4-lr3e-5-bs64-v3-resume | 2026-09-09 | stratified v4 ★ | Full | 3e-5 | linear | 64 | 4 | 22.41% | **19.06%** | 4.90% | done |
+| 7 | run6-v5-lr3e-5-bs64 | 2026-09-28 | stratified v5 | Full | 3e-5 | linear | 64 | 5 | 20.27% | **17.15%** | 4.62% | done |
+| 8 | run7-v5-lr3e-5-bs64-cosine | 2026-09-28 | stratified v5 | Full | 3e-5 | cosine | 64 | 5 | 20.35% | **17.44%** | 4.72% | done |
+| 9 | run8-v5-lr3e-5-bs64-e4 | 2026-09-28 | stratified v5 | Full | 3e-5 | linear | 64 | 4 | 21.12% | **17.90%** | 4.76% | done |
+| 10 | run10-v6-lr3e-5-bs64 | 2026-09-30 | stratified v6 | Full | 3e-5 | linear | 64 | 5 | 20.15% | **17.17%** | 4.71% | done |
+| 11 | run11-v6-lr3e-5-bs64-e6 | 2026-09-30 | stratified v6 | Full | 3e-5 | linear | 64 | 6 | 19.61% | **16.38%** | 4.43% | done ✅ best |
 
-> **Important:** run1 and run5 are measured on different test sets (stratified v1 vs. speaker-disjoint v4). The headline WER rise masks an **84% collapse** in the dominant error class (spacing-only mispredictions). See [`analysis/Analysis.md`](analysis/Analysis.md).
+★ stratified v4 onward is speaker-disjoint; v1–v3 results are not directly comparable.
+
+**Best model:** run11 — `SinhaSpeech/whisper-small-sinhala-v6-e6-run11-best` on Hugging Face. WER 16.38% / CER 4.43% on the stratified v6 test set (15,860 samples).
+
+### Key findings across runs
+
+- **run1 → run5:** WER appeared to rise (17.08% → 19.06%) but the test sets are different. Spacing-only errors collapsed **84%** — the real target was hit. See [`analysis/Analysis.md`](analysis/Analysis.md).
+- **run7 vs run6:** Linear scheduler beat cosine by **0.29 pts** WER, all else identical on v5 data.
+- **run8 vs run6:** The 5th epoch was worth **0.75 pts** WER on v5 — train loss was still falling, more epochs help.
+- **run10 vs run6:** Switching v5 → v6 data (label canonicalization of ~1.9% of rows) produced essentially no change (+0.02 pts WER). The cleanup was real but within noise for a single run.
+- **run11 vs run10:** Adding a 6th epoch on v6 data gave a clear **−0.79 pts WER** improvement. The extra epoch, not the v6 cleanup alone, closed the gap. Best result so far.
 
 ---
 
