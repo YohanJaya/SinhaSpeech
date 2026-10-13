@@ -1,0 +1,29 @@
+# Training data (lives on HuggingFace: SinhaSpeech/sinhala-asr-data)
+training/data/
+data/
+
+# Model checkpoints (lives on HuggingFace: SinhaSpeech/whisper-small-sinhala-*)
+models/
+*.pt
+*.bin
+*.safetensors
+
+# Optuna study DB
+*.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# W&B
+wandb/
+
+# OS
+.DS_Store

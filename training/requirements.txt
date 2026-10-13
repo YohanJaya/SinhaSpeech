@@ -1,0 +1,50 @@
+# Pinned for finetune_whisper.py, finetune_whisper_lora.py, evaluate_finetuned.py
+# and prepare_whisper_dataset.py -- versions are chosen to be mutually
+# compatible (numpy<2.0.0 in particular, since pyarrow/soundfile/librosa wheels
+# built against numpy 1.x can segfault or ABI-mismatch against numpy 2.x arrays).
+# Install on the GPU pod with: pip install -r dse-project/scripts/requirements.txt
+
+# --- core training stack ---
+# transformers lower bound is 4.46.0, not 4.41 -- finetune_whisper.py /
+# finetune_whisper_lora.py pass Seq2SeqTrainingArguments(eval_strategy=...),
+# and `eval_strategy` (replacing the older `evaluation_strategy`) was only
+# added in 4.46.0. Anything 4.41-4.45 raises
+# "TypeError: unexpected keyword argument 'eval_strategy'" at runtime, even
+# though it satisfies a >=4.41.0 pin -- this is why `pip install -r` can look
+# clean but the script still fails: pip won't upgrade an already-installed
+# version that technically satisfies the constraint.
+torch>=2.2.0,<3.0.0
+transformers>=4.46.0,<5.0.0
+# accelerate lower bound raised from 0.30.0 -- Trainer._wrap_model() in
+# transformers 4.57.x calls Accelerator.unwrap_model(keep_torch_compile=...),
+# a kwarg accelerate only added in 1.x. accelerate 0.30-0.34 satisfies the old
+# >=0.30.0 pin but raises "TypeError: unexpected keyword argument
+# 'keep_torch_compile'" at trainer.train() time.
+accelerate>=1.0.0,<2.0.0
+peft>=0.11.0,<1.0.0
+
+# --- metrics ---
+evaluate>=0.4.2,<1.0.0
+jiwer>=3.0.0,<4.0.0
+
+# --- error_analysis.py: TF-IDF + KMeans failure clustering ---
+scikit-learn>=1.3.0,<2.0.0
+
+# --- data I/O: local + gs://bucket parquet (audio-as-bytes, decoded on the fly) ---
+pyarrow>=15.0.0,<16.0.0
+soundfile>=0.12.1,<1.0.0
+librosa>=0.10.2,<1.0.0
+
+# --- experiment tracking ---
+wandb>=0.17.0
+
+# --- hyperparameter search ---
+optuna>=3.6.0,<5.0.0
+
+# --- progress reporting ---
+tqdm>=4.66.0,<5.0.0
+
+# --- pinned to match the shared decoder fine-tuning environment ---
+numpy>=1.24.0,<2.0.0
+sentencepiece>=0.2.0
+protobuf>=3.20.0,<5.0.0
