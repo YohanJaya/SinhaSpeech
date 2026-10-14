@@ -8,8 +8,9 @@ models/
 *.bin
 *.safetensors
 
-# Optuna study DB
+# Optuna study DB (except the saved sweep result)
 *.db
+!training/optuna/optuna_whisper.db
 
 # Python
 __pycache__/
