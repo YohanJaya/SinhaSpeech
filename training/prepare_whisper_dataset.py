@@ -53,6 +53,10 @@ LANGUAGE = "sinhala"
 TASK = "transcribe"
 TARGET_SR = 16000
 
+# Maps the two-letter language tag stored in the parquet `language` column to
+# the full language name WhisperTokenizer expects.
+_LANG_TAG_TO_WHISPER = {"si": "sinhalese", "en": "english"}
+
 # Shared text normalizer for WER/CER *scoring* only -- training targets
 # (WhisperASRDataset below) keep punctuation untouched. Used by
 # finetune_whisper.py / finetune_whisper_lora.py's compute_metrics and by
@@ -120,9 +124,30 @@ class WhisperASRDataset(torch.utils.data.Dataset):
         - `pitch_prob`/`pitch_semitone_range`: shift pitch by a random number
           of semitones, to help the model generalize across voice types
           (e.g. child vs. adult speakers).
+
+        Mixed-language datasets (v7+) store a `language` column ("si" or "en").
+        When present, each row is tokenized with its own language prefix tokens
+        so the decoder learns the correct language-task header per sample.
+        Datasets without the column default to Sinhala (backward-compatible).
         """
-        self.table = _read_parquet_table(parquet_path, columns=["audio", "text"])
+        # Read language column too when available (mixed-language datasets).
+        schema_names = pq.read_schema(parquet_path).names
+        read_cols = ["audio", "text", "language"] if "language" in schema_names else ["audio", "text"]
+        self.table = _read_parquet_table(parquet_path, columns=read_cols)
+        self._has_lang_col = "language" in read_cols
         self.processor = processor
+
+        # Build per-language tokenizers when the dataset is mixed.
+        # Always keep the Sinhala tokenizer from the processor as the default.
+        # For English we build a separate instance from the same base model name
+        # (always openai/whisper-small, even when processor is from an extended
+        # vocab checkpoint — English tokens live in the base vocab).
+        if self._has_lang_col:
+            _base = "openai/whisper-small"
+            self._tokenizers = {
+                "si": processor.tokenizer,
+                "en": WhisperTokenizer.from_pretrained(_base, language="english", task=TASK),
+            }
         self.noise_prob = noise_prob
         self.noise_snr_db = noise_snr_db
         self.stretch_prob = stretch_prob
@@ -130,6 +155,7 @@ class WhisperASRDataset(torch.utils.data.Dataset):
         self.pitch_prob = pitch_prob
         self.pitch_semitone_range = pitch_semitone_range
         self._rng = np.random.default_rng(seed)
+
 
     def __len__(self):
         return self.table.num_rows
@@ -179,9 +205,14 @@ class WhisperASRDataset(torch.utils.data.Dataset):
         input_features = self.processor.feature_extractor(
             audio, sampling_rate=TARGET_SR
         ).input_features[0]
-        labels = self.processor.tokenizer(
-            text, truncation=True, max_length=448
-        ).input_ids
+
+        if self._has_lang_col:
+            lang = self.table.column("language")[idx].as_py()
+            tok = self._tokenizers.get(lang, self.processor.tokenizer)
+        else:
+            tok = self.processor.tokenizer
+
+        labels = tok(text, truncation=True, max_length=448).input_ids
 
         return {
             "input_features": np.asarray(input_features, dtype=np.float32),
