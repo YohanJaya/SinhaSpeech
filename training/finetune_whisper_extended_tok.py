@@ -60,7 +60,7 @@ from prepare_whisper_dataset import (  # noqa: E402
     WhisperASRDataset,
 )
 
-DATA_DIR     = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "stratified_v6")
+DATA_DIR     = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "stratified_v6", "data")
 TRAIN_PARQUET = os.path.join(DATA_DIR, "train.parquet")
 EVAL_PARQUET  = os.path.join(DATA_DIR, "validation.parquet")
 
