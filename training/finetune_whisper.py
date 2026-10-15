@@ -86,11 +86,9 @@ from prepare_whisper_dataset import (  # noqa: E402
     build_processor,
 )
 
-# Fixed, not CLI flags: scripts and data are uploaded to the GPU pod together
-# (see README.md), so there's no need to pass paths at run time.
-DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "stratified_v4")
-TRAIN_PARQUET = os.path.join(DATA_DIR, "train.parquet")
-EVAL_PARQUET = os.path.join(DATA_DIR, "validation.parquet")
+_DEFAULT_DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "stratified_v4")
+# Overridable via --data-dir at the command line (e.g. point at stratified_v6/data/).
+# Resolved after arg-parse; see main() below.
 
 wer_metric = evaluate.load("wer")
 cer_metric = evaluate.load("cer")
@@ -138,6 +136,9 @@ def make_compute_metrics(processor):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--model-name", default="openai/whisper-small")
+    parser.add_argument("--data-dir", default=_DEFAULT_DATA_DIR,
+                         help="directory containing train.parquet, validation.parquet, test.parquet "
+                              "(default: data/stratified_v4/ next to this script)")
     parser.add_argument("--output-dir", default="whisper-small-sinhala/run5")
     parser.add_argument("--run-name", default=None,
                          help="W&B run name; defaults to the --output-dir basename")
@@ -174,7 +175,11 @@ def main():
                               "point at the same run's parent dir so later checkpoints land alongside earlier ones.")
     args = parser.parse_args()
 
+    train_parquet = os.path.join(args.data_dir, "train.parquet")
+    eval_parquet  = os.path.join(args.data_dir, "validation.parquet")
+
     print(f"Loading processor + model: {args.model_name}")
+    print(f"Data dir: {args.data_dir}")
     processor = build_processor(args.model_name)
     model = WhisperForConditionalGeneration.from_pretrained(args.model_name)
 
@@ -187,9 +192,9 @@ def main():
         print(f"SpecAugment enabled: mask_time_prob={model.config.mask_time_prob}, "
               f"mask_feature_prob={model.config.mask_feature_prob}")
 
-    print(f"Loading train split: {TRAIN_PARQUET}")
+    print(f"Loading train split: {train_parquet}")
     train_dataset = WhisperASRDataset(
-        TRAIN_PARQUET,
+        train_parquet,
         processor,
         noise_prob=args.noise_prob,
         noise_snr_db=(args.noise_snr_db_min, args.noise_snr_db_max),
@@ -207,8 +212,8 @@ def main():
     if args.pitch_prob > 0:
         print(f"Pitch-shift augmentation enabled: prob={args.pitch_prob}, "
               f"semitones=({args.pitch_semitones_min}, {args.pitch_semitones_max})")
-    print(f"Loading eval split: {EVAL_PARQUET}")
-    eval_dataset = WhisperASRDataset(EVAL_PARQUET, processor)  # no noise -- eval must stay on clean audio
+    print(f"Loading eval split: {eval_parquet}")
+    eval_dataset = WhisperASRDataset(eval_parquet, processor)  # no noise -- eval must stay on clean audio
     print(f"train rows: {len(train_dataset)}  eval rows: {len(eval_dataset)}")
 
     collator = DataCollatorSpeechSeq2SeqWithPadding(processor=processor)
