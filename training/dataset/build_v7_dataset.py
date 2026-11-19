@@ -43,7 +43,7 @@ from tqdm import tqdm
 TARGET_SR = 16_000
 LIBRISPEECH_REPO   = "openslr/librispeech_asr"
 LIBRISPEECH_CONFIG = "clean"
-LIBRISPEECH_SPLIT  = "train.clean.100"
+LIBRISPEECH_SPLIT  = "train.100"
 
 
 def audio_to_bytes(audio_dict: dict) -> bytes:
@@ -90,7 +90,6 @@ def stream_librispeech(n: int, seed: int = 42) -> pa.Table:
         LIBRISPEECH_CONFIG,
         split=LIBRISPEECH_SPLIT,
         streaming=True,
-        trust_remote_code=True,
     )
     ds = ds.cast_column("audio", Audio(decode=False))
 
@@ -151,14 +150,26 @@ def main():
 
     en_train = stream_librispeech(args.n_english, seed=args.seed)
 
-    # Cast audio column types to match before concatenation
-    si_audio_type = si_train.schema.field("audio").type
-    if en_train.schema.field("audio").type != si_audio_type:
-        en_train = en_train.set_column(
-            en_train.schema.get_field_index("audio"),
-            "audio",
-            en_train.column("audio").cast(si_audio_type),
-        )
+    # Normalise audio column to large_binary on both sides before concatenation.
+    # The Sinhala parquet may use binary while the English table uses large_binary
+    # (or vice versa). Upcasting both to large_binary is always safe; downcasting
+    # binary → large_binary never overflows, and large_binary → binary can fail if
+    # any value exceeds 2 GiB (unlikely for audio but not worth risking).
+    for tbl_name, tbl in [("si_train", si_train), ("en_train", en_train)]:
+        if tbl.schema.field("audio").type != pa.large_binary():
+            idx = tbl.schema.get_field_index("audio")
+            new_col = tbl.column("audio").cast(pa.large_binary())
+            tbl = tbl.set_column(idx, "audio", new_col)
+            if tbl_name == "si_train":
+                si_train = tbl
+            else:
+                en_train = tbl
+
+    # Keep only the columns the pipeline needs; drops source_dataset and any
+    # other extra columns so both tables have identical schemas before concat.
+    keep_cols = ["audio", "text", "language"]
+    si_train = si_train.select(keep_cols)
+    en_train = en_train.select(keep_cols)
 
     print("\nConcatenating and shuffling ...")
     mixed = pa.concat_tables([si_train, en_train])

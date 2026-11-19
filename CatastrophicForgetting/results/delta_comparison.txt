@@ -1,0 +1,575 @@
+========================================================================
+CATASTROPHIC FORGETTING — WEIGHT DELTA COMPARISON
+  base      : openai/whisper-small
+  no-replay : SinhaSpeech/whisper-small-sinhala-run12-best  (run12, English WER 98.70%)
+  replay    : /workspace/run15-v7-mixed-lr8.56e-5-cosine-e6  (run15, English WER 8.00%)
+========================================================================
+
+── 1. MAGNITUDE ──────────────────────────────────────────────────────
+  ‖ΔW_noreplay‖_F  (global) : 91.95
+  ‖ΔW_replay‖_F    (global) : 91.60
+  Global ratio replay/noreplay : 0.9962
+  Mean per-layer ratio         : 12097313907.8373
+  ✗ Replay delta is NOT smaller — regularisation hypothesis not supported.
+
+── 2. DIRECTION ──────────────────────────────────────────────────────
+  Median cosine similarity (per layer) : 0.5692
+  Mean   cosine similarity (per layer) : 0.5693
+  % layers with cos > 0.90 : 13.2%
+  % layers with cos < 0.70 : 56.8%
+  → Replay finds a GENUINELY DIFFERENT solution in weight space.
+    This is a novel finding for ASR — the two training regimes
+    did not converge to the same direction.
+
+── 3. PER-LAYER DIFFERENCE (where do regimes diverge most?) ─────────
+  Top 20 layers by rel_diff = ‖ΔW_r − ΔW_nr‖ / ‖ΔW_nr‖:
+                                              layer       shape  magnitude_ratio  cosine_sim     rel_diff
+               model.encoder.embed_positions.weight [1500, 768]     5.794613e+12         NaN 5.794613e+12
+                  model.decoder.layers.2.fc2.weight [768, 3072]     1.315100e+00      0.2016 1.483000e+00
+                  model.decoder.layers.0.fc2.weight [768, 3072]     1.238900e+00      0.1448 1.475100e+00
+                  model.decoder.layers.1.fc2.weight [768, 3072]     1.319800e+00      0.2404 1.451600e+00
+       model.decoder.layers.2.final_layer_norm.bias       [768]     1.941200e+00      0.6929 1.441600e+00
+model.decoder.layers.0.encoder_attn_layer_norm.bias       [768]     1.486600e+00      0.3873 1.434700e+00
+ model.decoder.layers.0.self_attn_layer_norm.weight       [768]     1.080900e+00      0.0633 1.425300e+00
+     model.decoder.layers.0.self_attn.v_proj.weight  [768, 768]     1.226700e+00      0.2253 1.397100e+00
+                  model.decoder.layers.0.fc1.weight [3072, 768]     1.198300e+00      0.2091 1.391000e+00
+  model.decoder.layers.0.encoder_attn.v_proj.weight  [768, 768]     1.088200e+00      0.1352 1.374800e+00
+  model.decoder.layers.1.encoder_attn.q_proj.weight  [768, 768]     1.112800e+00      0.1611 1.371100e+00
+  model.decoder.layers.1.encoder_attn.k_proj.weight  [768, 768]     1.065800e+00      0.1213 1.370200e+00
+  model.decoder.layers.3.encoder_attn.q_proj.weight  [768, 768]     1.066300e+00      0.1233 1.369000e+00
+  model.decoder.layers.1.encoder_attn.v_proj.weight  [768, 768]     1.075600e+00      0.1346 1.366500e+00
+     model.decoder.layers.0.self_attn.q_proj.weight  [768, 768]     1.170500e+00      0.2224 1.360000e+00
+model.decoder.layers.1.encoder_attn.out_proj.weight  [768, 768]     1.082700e+00      0.1498 1.359400e+00
+  model.decoder.layers.0.encoder_attn.k_proj.weight  [768, 768]     1.068100e+00      0.1407 1.356500e+00
+  model.decoder.layers.2.encoder_attn.k_proj.weight  [768, 768]     1.058400e+00      0.1342 1.355100e+00
+  model.decoder.layers.3.encoder_attn.k_proj.weight  [768, 768]     1.029400e+00      0.1095 1.354300e+00
+model.decoder.layers.0.encoder_attn.out_proj.weight  [768, 768]     1.066500e+00      0.1465 1.350900e+00
+
+  Bottom 20 layers by rel_diff (most similar between regimes):
+                                             layer  shape  magnitude_ratio  cosine_sim  rel_diff
+  model.encoder.layers.0.self_attn_layer_norm.bias  [768]           1.0024      0.9836    0.1815
+      model.decoder.layers.6.final_layer_norm.bias  [768]           0.9638      0.9642    0.2652
+model.encoder.layers.0.self_attn_layer_norm.weight  [768]           1.0237      0.9644    0.2712
+                     model.encoder.layer_norm.bias  [768]           1.0142      0.9637    0.2717
+                          model.encoder.conv1.bias  [768]           1.0086      0.9630    0.2732
+                   model.encoder.layers.0.fc1.bias [3072]           1.0718      0.9664    0.2778
+      model.decoder.layers.4.final_layer_norm.bias  [768]           0.9524      0.9573    0.2892
+      model.encoder.layers.3.final_layer_norm.bias  [768]           1.0405      0.9554    0.3073
+  model.encoder.layers.1.self_attn_layer_norm.bias  [768]           1.0495      0.9553    0.3101
+    model.encoder.layers.0.self_attn.out_proj.bias  [768]           1.0085      0.9523    0.3103
+      model.encoder.layers.0.final_layer_norm.bias  [768]           0.9895      0.9489    0.3180
+   model.decoder.layers.11.self_attn.out_proj.bias  [768]           0.9357      0.9450    0.3273
+model.encoder.layers.6.self_attn_layer_norm.weight  [768]           0.9699      0.9451    0.3278
+model.decoder.layers.11.encoder_attn.out_proj.bias  [768]           0.9450      0.9440    0.3299
+      model.encoder.layers.5.final_layer_norm.bias  [768]           1.0437      0.9473    0.3345
+      model.encoder.layers.2.final_layer_norm.bias  [768]           0.9578      0.9408    0.3394
+  model.encoder.layers.2.self_attn_layer_norm.bias  [768]           1.0195      0.9432    0.3408
+                   model.encoder.layers.3.fc1.bias [3072]           1.0659      0.9475    0.3410
+                  model.decoder.layers.10.fc2.bias  [768]           0.9317      0.9369    0.3496
+      model.encoder.layers.4.final_layer_norm.bias  [768]           1.0162      0.9382    0.3549
+
+── 4. DECODER vs ENCODER BREAKDOWN ──────────────────────────────────
+
+  Encoder:
+    mean magnitude_ratio : 30987237227.5297
+    mean cosine_sim      : 0.6134
+    mean rel_diff        : 30987237227.3298
+
+  Decoder:
+    mean magnitude_ratio : 1.0479
+    mean cosine_sim      : 0.5412
+    mean rel_diff        : 0.9315
+
+── 5. LAYER-TYPE BREAKDOWN ───────────────────────────────────────────
+                 magnitude_ratio  cosine_sim      rel_diff
+layer_type                                                
+embed_positions     2.897307e+12      0.1714  2.897307e+12
+embed_tokens        9.394000e-01      0.4239  1.042200e+00
+encoder_attn        1.041900e+00      0.4573  1.020700e+00
+fc1                 1.018900e+00      0.5253  9.399000e-01
+fc2                 1.025200e+00      0.5677  8.889000e-01
+layer_norm          1.089400e+00      0.7986  6.319000e-01
+other               1.009400e+00      0.7993  5.879000e-01
+self_attn           1.028300e+00      0.5785  8.724000e-01
+
+── 6. FULL TABLE (sorted by rel_diff desc) ──────────────────────────
+                                                 layer         shape  magnitude_ratio  cosine_sim     rel_diff
+                  model.encoder.embed_positions.weight   [1500, 768]     5.794613e+12         NaN 5.794613e+12
+                     model.decoder.layers.2.fc2.weight   [768, 3072]     1.315100e+00      0.2016 1.483000e+00
+                     model.decoder.layers.0.fc2.weight   [768, 3072]     1.238900e+00      0.1448 1.475100e+00
+                     model.decoder.layers.1.fc2.weight   [768, 3072]     1.319800e+00      0.2404 1.451600e+00
+          model.decoder.layers.2.final_layer_norm.bias         [768]     1.941200e+00      0.6929 1.441600e+00
+   model.decoder.layers.0.encoder_attn_layer_norm.bias         [768]     1.486600e+00      0.3873 1.434700e+00
+    model.decoder.layers.0.self_attn_layer_norm.weight         [768]     1.080900e+00      0.0633 1.425300e+00
+        model.decoder.layers.0.self_attn.v_proj.weight    [768, 768]     1.226700e+00      0.2253 1.397100e+00
+                     model.decoder.layers.0.fc1.weight   [3072, 768]     1.198300e+00      0.2091 1.391000e+00
+     model.decoder.layers.0.encoder_attn.v_proj.weight    [768, 768]     1.088200e+00      0.1352 1.374800e+00
+     model.decoder.layers.1.encoder_attn.q_proj.weight    [768, 768]     1.112800e+00      0.1611 1.371100e+00
+     model.decoder.layers.1.encoder_attn.k_proj.weight    [768, 768]     1.065800e+00      0.1213 1.370200e+00
+     model.decoder.layers.3.encoder_attn.q_proj.weight    [768, 768]     1.066300e+00      0.1233 1.369000e+00
+     model.decoder.layers.1.encoder_attn.v_proj.weight    [768, 768]     1.075600e+00      0.1346 1.366500e+00
+        model.decoder.layers.0.self_attn.q_proj.weight    [768, 768]     1.170500e+00      0.2224 1.360000e+00
+   model.decoder.layers.1.encoder_attn.out_proj.weight    [768, 768]     1.082700e+00      0.1498 1.359400e+00
+     model.decoder.layers.0.encoder_attn.k_proj.weight    [768, 768]     1.068100e+00      0.1407 1.356500e+00
+     model.decoder.layers.2.encoder_attn.k_proj.weight    [768, 768]     1.058400e+00      0.1342 1.355100e+00
+     model.decoder.layers.3.encoder_attn.k_proj.weight    [768, 768]     1.029400e+00      0.1095 1.354300e+00
+   model.decoder.layers.0.encoder_attn.out_proj.weight    [768, 768]     1.066500e+00      0.1465 1.350900e+00
+     model.decoder.layers.4.encoder_attn.k_proj.weight    [768, 768]     1.034300e+00      0.1185 1.350800e+00
+     model.decoder.layers.2.encoder_attn.v_proj.weight    [768, 768]     1.048100e+00      0.1401 1.343500e+00
+   model.decoder.layers.2.encoder_attn.out_proj.weight    [768, 768]     1.044100e+00      0.1377 1.342600e+00
+     model.decoder.layers.3.encoder_attn.v_proj.weight    [768, 768]     1.027700e+00      0.1236 1.342500e+00
+     model.decoder.layers.4.encoder_attn.q_proj.weight    [768, 768]     1.056100e+00      0.1527 1.338900e+00
+     model.decoder.layers.5.encoder_attn.k_proj.weight    [768, 768]     1.033500e+00      0.1336 1.338600e+00
+   model.decoder.layers.3.encoder_attn.out_proj.weight    [768, 768]     1.022000e+00      0.1315 1.332500e+00
+   model.decoder.layers.4.encoder_attn.out_proj.weight    [768, 768]     1.026600e+00      0.1359 1.332300e+00
+     model.decoder.layers.4.encoder_attn.v_proj.weight    [768, 768]     1.022300e+00      0.1426 1.324200e+00
+        model.decoder.layers.0.self_attn.k_proj.weight    [768, 768]     1.147300e+00      0.2452 1.324200e+00
+      model.decoder.layers.2.self_attn.out_proj.weight    [768, 768]     1.067300e+00      0.1821 1.323000e+00
+     model.decoder.layers.2.encoder_attn.q_proj.weight    [768, 768]     1.102900e+00      0.2136 1.321100e+00
+     model.decoder.layers.5.encoder_attn.q_proj.weight    [768, 768]     1.051900e+00      0.1747 1.318700e+00
+      model.decoder.layers.0.self_attn.out_proj.weight    [768, 768]     1.126000e+00      0.2400 1.314300e+00
+   model.decoder.layers.1.encoder_attn_layer_norm.bias         [768]     1.260500e+00      0.3434 1.312700e+00
+                  model.decoder.embed_positions.weight    [448, 768]     1.035800e+00      0.1714 1.310700e+00
+     model.decoder.layers.0.encoder_attn.q_proj.weight    [768, 768]     1.111300e+00      0.2340 1.309600e+00
+     model.decoder.layers.7.encoder_attn.k_proj.weight    [768, 768]     1.032000e+00      0.1728 1.307000e+00
+   model.decoder.layers.5.encoder_attn.out_proj.weight    [768, 768]     1.018000e+00      0.1662 1.303100e+00
+     model.decoder.layers.5.encoder_attn.v_proj.weight    [768, 768]     1.021800e+00      0.1744 1.299100e+00
+       model.encoder.layers.11.self_attn.q_proj.weight    [768, 768]     1.033000e+00      0.1867 1.296700e+00
+    model.decoder.layers.11.encoder_attn.k_proj.weight    [768, 768]     1.028700e+00      0.1848 1.295400e+00
+     model.decoder.layers.7.encoder_attn.v_proj.weight    [768, 768]     1.045500e+00      0.2015 1.292900e+00
+       model.encoder.layers.11.self_attn.k_proj.weight    [768, 768]     1.027200e+00      0.1878 1.292000e+00
+                       model.decoder.layer_norm.weight         [768]     1.024400e+00      0.1862 1.291500e+00
+      model.decoder.layers.1.self_attn.out_proj.weight    [768, 768]     1.088700e+00      0.2376 1.291400e+00
+                    model.encoder.layers.10.fc1.weight   [3072, 768]     1.000900e+00      0.1708 1.288400e+00
+                         model.decoder.layer_norm.bias         [768]     1.919700e+00      0.7886 1.287500e+00
+       model.encoder.layers.10.self_attn.q_proj.weight    [768, 768]     1.018700e+00      0.1885 1.285900e+00
+       model.encoder.layers.10.self_attn.k_proj.weight    [768, 768]     1.017000e+00      0.1889 1.284600e+00
+   model.decoder.layers.6.encoder_attn.out_proj.weight    [768, 768]     9.843000e-01      0.1627 1.283900e+00
+     model.decoder.layers.7.encoder_attn.q_proj.weight    [768, 768]     1.048000e+00      0.2183 1.280900e+00
+                    model.encoder.layers.11.fc1.weight   [3072, 768]     9.833000e-01      0.1675 1.279600e+00
+        model.encoder.layers.7.self_attn.q_proj.weight    [768, 768]     1.045300e+00      0.2179 1.279500e+00
+     model.decoder.layers.6.encoder_attn.k_proj.weight    [768, 768]     9.675000e-01      0.1598 1.275500e+00
+   model.decoder.layers.7.encoder_attn.out_proj.weight    [768, 768]     1.049200e+00      0.2269 1.274600e+00
+    model.decoder.layers.11.encoder_attn.q_proj.weight    [768, 768]     1.040600e+00      0.2212 1.273700e+00
+                    model.encoder.layers.10.fc2.weight   [768, 3072]     1.005600e+00      0.1936 1.273500e+00
+        model.decoder.layers.7.self_attn.k_proj.weight    [768, 768]     1.005600e+00      0.2029 1.266200e+00
+        model.encoder.layers.7.self_attn.k_proj.weight    [768, 768]     1.036800e+00      0.2296 1.264500e+00
+                     model.decoder.layers.3.fc2.weight   [768, 3072]     1.103700e+00      0.2806 1.264400e+00
+     model.decoder.layers.6.encoder_attn.q_proj.weight    [768, 768]     9.836000e-01      0.1886 1.263500e+00
+       model.decoder.layers.10.self_attn.k_proj.weight    [768, 768]     1.020900e+00      0.2207 1.261600e+00
+     model.decoder.layers.8.encoder_attn.k_proj.weight    [768, 768]     9.818000e-01      0.1903 1.261100e+00
+                     model.decoder.layers.4.fc2.weight   [768, 3072]     1.069200e+00      0.2639 1.256500e+00
+        model.encoder.layers.8.self_attn.q_proj.weight    [768, 768]     1.037100e+00      0.2408 1.255400e+00
+     model.decoder.layers.6.encoder_attn.v_proj.weight    [768, 768]     9.691000e-01      0.1880 1.254900e+00
+        model.encoder.layers.4.self_attn.k_proj.weight    [768, 768]     1.026200e+00      0.2337 1.254400e+00
+                     model.decoder.layers.5.fc2.weight   [768, 3072]     1.055700e+00      0.2566 1.254100e+00
+  model.decoder.layers.11.encoder_attn.out_proj.weight    [768, 768]     1.120500e+00      0.3051 1.253700e+00
+        model.encoder.layers.4.self_attn.q_proj.weight    [768, 768]     1.025900e+00      0.2352 1.253000e+00
+        model.encoder.layers.9.self_attn.q_proj.weight    [768, 768]     1.017000e+00      0.2283 1.253000e+00
+        model.encoder.layers.5.self_attn.q_proj.weight    [768, 768]     1.030900e+00      0.2396 1.252500e+00
+        model.decoder.layers.6.self_attn.k_proj.weight    [768, 768]     1.027900e+00      0.2413 1.249200e+00
+      model.decoder.layers.7.self_attn.out_proj.weight    [768, 768]     1.004200e+00      0.2234 1.248900e+00
+        model.decoder.layers.7.self_attn.q_proj.weight    [768, 768]     9.950000e-01      0.2166 1.248700e+00
+        model.encoder.layers.9.self_attn.k_proj.weight    [768, 768]     1.014800e+00      0.2329 1.247900e+00
+    model.decoder.layers.11.encoder_attn.v_proj.weight    [768, 768]     1.049400e+00      0.2597 1.247500e+00
+        model.decoder.layers.9.self_attn.k_proj.weight    [768, 768]     1.025800e+00      0.2419 1.247400e+00
+                     model.encoder.layers.8.fc1.weight   [3072, 768]     1.005700e+00      0.2284 1.245800e+00
+                     model.encoder.layers.9.fc1.weight   [3072, 768]     9.894000e-01      0.2160 1.245600e+00
+        model.decoder.layers.6.self_attn.q_proj.weight    [768, 768]     1.022200e+00      0.2428 1.244400e+00
+        model.encoder.layers.5.self_attn.k_proj.weight    [768, 768]     1.021100e+00      0.2425 1.244000e+00
+        model.encoder.layers.8.self_attn.k_proj.weight    [768, 768]     1.035300e+00      0.2547 1.242700e+00
+ model.decoder.layers.1.encoder_attn_layer_norm.weight         [768]     1.154500e+00      0.3446 1.239800e+00
+                     model.encoder.layers.8.fc2.weight   [768, 3072]     1.000500e+00      0.2333 1.238600e+00
+        model.decoder.layers.2.self_attn.v_proj.weight    [768, 768]     1.100200e+00      0.3081 1.237900e+00
+ model.decoder.layers.2.encoder_attn_layer_norm.weight         [768]     1.127700e+00      0.3278 1.237900e+00
+       model.decoder.layers.10.self_attn.q_proj.weight    [768, 768]     1.025200e+00      0.2533 1.237600e+00
+     model.decoder.layers.8.encoder_attn.q_proj.weight    [768, 768]     1.004400e+00      0.2380 1.237200e+00
+                    model.encoder.layers.11.fc2.weight   [768, 3072]     9.708000e-01      0.2124 1.236900e+00
+        model.encoder.layers.6.self_attn.q_proj.weight    [768, 768]     1.028100e+00      0.2567 1.236600e+00
+                    model.decoder.layers.11.fc1.weight   [3072, 768]     1.036800e+00      0.2660 1.234200e+00
+                     model.decoder.layers.6.fc2.weight   [768, 3072]     1.058300e+00      0.2821 1.234100e+00
+        model.decoder.layers.9.self_attn.q_proj.weight    [768, 768]     1.027500e+00      0.2604 1.233100e+00
+                     model.encoder.layers.9.fc2.weight   [768, 3072]     9.948000e-01      0.2368 1.232200e+00
+        model.decoder.layers.7.self_attn.v_proj.weight    [768, 768]     9.992000e-01      0.2412 1.231400e+00
+                    model.decoder.layers.10.fc1.weight   [3072, 768]     1.019500e+00      0.2573 1.230800e+00
+      model.decoder.layers.6.self_attn.out_proj.weight    [768, 768]     1.021500e+00      0.2593 1.230300e+00
+                     model.decoder.layers.7.fc2.weight   [768, 3072]     1.050900e+00      0.2816 1.229900e+00
+        model.decoder.layers.8.self_attn.q_proj.weight    [768, 768]     1.010600e+00      0.2559 1.226400e+00
+       model.decoder.layers.11.self_attn.q_proj.weight    [768, 768]     1.025900e+00      0.2692 1.224800e+00
+       model.decoder.layers.11.self_attn.k_proj.weight    [768, 768]     1.019200e+00      0.2656 1.223600e+00
+        model.decoder.layers.8.self_attn.k_proj.weight    [768, 768]     1.013600e+00      0.2620 1.223300e+00
+        model.encoder.layers.6.self_attn.k_proj.weight    [768, 768]     1.026700e+00      0.2725 1.222500e+00
+      model.decoder.layers.4.self_attn.out_proj.weight    [768, 768]     1.030900e+00      0.2757 1.222400e+00
+    model.decoder.layers.10.encoder_attn.k_proj.weight    [768, 768]     9.769000e-01      0.2367 1.221400e+00
+        model.decoder.layers.1.self_attn.v_proj.weight    [768, 768]     1.103200e+00      0.3303 1.220000e+00
+      model.decoder.layers.9.self_attn.out_proj.weight    [768, 768]     1.047000e+00      0.2920 1.218500e+00
+        model.encoder.layers.3.self_attn.q_proj.weight    [768, 768]     1.029400e+00      0.2793 1.218500e+00
+        model.decoder.layers.6.self_attn.v_proj.weight    [768, 768]     1.023700e+00      0.2752 1.218500e+00
+                     model.decoder.layers.8.fc2.weight   [768, 3072]     1.052900e+00      0.2979 1.217000e+00
+      model.encoder.layers.8.self_attn.out_proj.weight    [768, 768]     1.027100e+00      0.2823 1.214500e+00
+     model.encoder.layers.10.self_attn.out_proj.weight    [768, 768]     1.012100e+00      0.2728 1.213300e+00
+      model.decoder.layers.5.self_attn.out_proj.weight    [768, 768]     1.016800e+00      0.2783 1.211500e+00
+                     model.decoder.layers.5.fc1.weight   [3072, 768]     1.042800e+00      0.2983 1.210500e+00
+        model.encoder.layers.3.self_attn.k_proj.weight    [768, 768]     1.029600e+00      0.2906 1.209000e+00
+       model.decoder.layers.10.self_attn.v_proj.weight    [768, 768]     1.030000e+00      0.2916 1.208400e+00
+        model.decoder.layers.9.self_attn.v_proj.weight    [768, 768]     1.039300e+00      0.2998 1.207100e+00
+    model.decoder.layers.10.encoder_attn.q_proj.weight    [768, 768]     9.974000e-01      0.2720 1.205100e+00
+     model.decoder.layers.9.encoder_attn.k_proj.weight    [768, 768]     9.891000e-01      0.2665 1.204700e+00
+   model.decoder.layers.8.encoder_attn.out_proj.weight    [768, 768]     9.942000e-01      0.2710 1.204000e+00
+      model.encoder.layers.4.self_attn.out_proj.weight    [768, 768]     1.029600e+00      0.2969 1.203600e+00
+                     model.encoder.layers.6.fc2.weight   [768, 3072]     1.041100e+00      0.3074 1.201600e+00
+     model.encoder.layers.11.self_attn.out_proj.weight    [768, 768]     1.027800e+00      0.2985 1.201200e+00
+        model.encoder.layers.9.final_layer_norm.weight         [768]     1.054900e+00      0.3182 1.200600e+00
+        model.encoder.layers.8.self_attn.v_proj.weight    [768, 768]     1.033700e+00      0.3054 1.198800e+00
+                     model.decoder.layers.4.fc1.weight   [3072, 768]     1.060600e+00      0.3245 1.198500e+00
+      model.encoder.layers.7.self_attn.out_proj.weight    [768, 768]     1.028300e+00      0.3030 1.197700e+00
+     model.decoder.layers.8.encoder_attn.v_proj.weight    [768, 768]     9.691000e-01      0.2625 1.196000e+00
+      model.decoder.layers.8.self_attn.out_proj.weight    [768, 768]     1.018000e+00      0.2979 1.195700e+00
+       model.encoder.layers.11.self_attn.v_proj.weight    [768, 768]     1.025600e+00      0.3037 1.195400e+00
+       model.encoder.layers.10.self_attn.v_proj.weight    [768, 768]     1.014200e+00      0.2972 1.194100e+00
+                     model.encoder.layers.7.fc2.weight   [768, 3072]     1.013200e+00      0.2981 1.192700e+00
+     model.decoder.layers.10.self_attn.out_proj.weight    [768, 768]     1.043800e+00      0.3198 1.192500e+00
+        model.decoder.layers.5.self_attn.k_proj.weight    [768, 768]     1.023200e+00      0.3056 1.192300e+00
+                     model.decoder.layers.7.fc1.weight   [3072, 768]     1.023400e+00      0.3096 1.189000e+00
+        model.decoder.layers.5.self_attn.q_proj.weight    [768, 768]     1.020100e+00      0.3075 1.188800e+00
+                    model.decoder.layers.11.fc2.weight   [768, 3072]     1.066500e+00      0.3400 1.188300e+00
+        model.decoder.layers.4.self_attn.v_proj.weight    [768, 768]     1.044900e+00      0.3263 1.187300e+00
+                     model.decoder.layers.6.fc1.weight   [3072, 768]     1.031200e+00      0.3170 1.187300e+00
+        model.decoder.layers.5.self_attn.v_proj.weight    [768, 768]     1.021800e+00      0.3111 1.186700e+00
+        model.encoder.layers.2.self_attn.q_proj.weight    [768, 768]     1.029700e+00      0.3172 1.186200e+00
+                     model.encoder.layers.7.fc1.weight   [3072, 768]     1.007000e+00      0.3031 1.184700e+00
+        model.encoder.layers.1.self_attn.q_proj.weight    [768, 768]     1.028300e+00      0.3187 1.184000e+00
+        model.encoder.layers.2.self_attn.k_proj.weight    [768, 768]     1.034000e+00      0.3227 1.183900e+00
+                     model.decoder.layers.8.fc1.weight   [3072, 768]     1.012500e+00      0.3085 1.183400e+00
+      model.encoder.layers.5.self_attn.out_proj.weight    [768, 768]     1.023600e+00      0.3164 1.183200e+00
+      model.encoder.layers.3.self_attn.out_proj.weight    [768, 768]     1.024500e+00      0.3174 1.182900e+00
+                     model.decoder.layers.9.fc2.weight   [768, 3072]     1.050800e+00      0.3366 1.181800e+00
+      model.encoder.layers.1.self_attn.out_proj.weight    [768, 768]     1.033400e+00      0.3250 1.181700e+00
+      model.encoder.layers.6.self_attn.out_proj.weight    [768, 768]     1.026000e+00      0.3204 1.181200e+00
+                    model.decoder.layers.10.fc2.weight   [768, 3072]     1.018900e+00      0.3160 1.180800e+00
+                     model.encoder.layers.3.fc2.weight   [768, 3072]     1.039200e+00      0.3311 1.179800e+00
+        model.encoder.layers.1.self_attn.k_proj.weight    [768, 768]     1.029200e+00      0.3264 1.177900e+00
+        model.decoder.layers.8.self_attn.v_proj.weight    [768, 768]     1.009000e+00      0.3138 1.176800e+00
+      model.encoder.layers.2.self_attn.out_proj.weight    [768, 768]     1.026500e+00      0.3263 1.176400e+00
+                     model.encoder.layers.5.fc2.weight   [768, 3072]     1.034500e+00      0.3328 1.175400e+00
+        model.encoder.layers.3.self_attn.v_proj.weight    [768, 768]     1.028000e+00      0.3290 1.174900e+00
+                     model.encoder.layers.4.fc2.weight   [768, 3072]     1.035000e+00      0.3354 1.173500e+00
+                     model.decoder.layers.9.fc1.weight   [3072, 768]     1.016300e+00      0.3238 1.172500e+00
+     model.decoder.layers.11.self_attn.out_proj.weight    [768, 768]     1.086600e+00      0.3718 1.171700e+00
+        model.encoder.layers.1.self_attn.v_proj.weight    [768, 768]     1.034200e+00      0.3383 1.170400e+00
+        model.encoder.layers.2.self_attn.v_proj.weight    [768, 768]     1.031500e+00      0.3366 1.170300e+00
+                     model.decoder.layers.1.fc1.weight   [3072, 768]     1.208600e+00      0.4531 1.168600e+00
+                     model.encoder.layers.2.fc2.weight   [768, 3072]     1.036700e+00      0.3422 1.168400e+00
+    model.decoder.layers.10.encoder_attn.v_proj.weight    [768, 768]     9.644000e-01      0.2934 1.168000e+00
+        model.decoder.layers.0.final_layer_norm.weight         [768]     1.792900e+00      0.7954 1.167200e+00
+      model.decoder.layers.3.self_attn.out_proj.weight    [768, 768]     1.047200e+00      0.3518 1.166100e+00
+        model.encoder.layers.4.self_attn.v_proj.weight    [768, 768]     1.030700e+00      0.3409 1.166000e+00
+ model.decoder.layers.3.encoder_attn_layer_norm.weight         [768]     1.061900e+00      0.3618 1.165800e+00
+        model.decoder.layers.4.self_attn.k_proj.weight    [768, 768]     1.047600e+00      0.3526 1.165600e+00
+       model.decoder.layers.11.self_attn.v_proj.weight    [768, 768]     1.044800e+00      0.3512 1.165200e+00
+     model.decoder.layers.9.encoder_attn.q_proj.weight    [768, 768]     1.001200e+00      0.3225 1.164800e+00
+        model.encoder.layers.7.self_attn.v_proj.weight    [768, 768]     1.036800e+00      0.3472 1.164000e+00
+  model.decoder.layers.10.encoder_attn.out_proj.weight    [768, 768]     9.876000e-01      0.3154 1.162900e+00
+      model.encoder.layers.9.self_attn.out_proj.weight    [768, 768]     1.002700e+00      0.3270 1.161800e+00
+        model.encoder.layers.5.self_attn.v_proj.weight    [768, 768]     1.031900e+00      0.3514 1.157500e+00
+        model.encoder.layers.9.self_attn.v_proj.weight    [768, 768]     1.007100e+00      0.3358 1.156700e+00
+        model.decoder.layers.4.self_attn.q_proj.weight    [768, 768]     1.050100e+00      0.3641 1.156700e+00
+       model.decoder.layers.0.encoder_attn.q_proj.bias         [768]     1.118700e+00      0.4097 1.155300e+00
+                     model.encoder.layers.6.fc1.weight   [3072, 768]     1.023900e+00      0.3525 1.151800e+00
+        model.encoder.layers.0.self_attn.q_proj.weight    [768, 768]     1.040700e+00      0.3634 1.151800e+00
+       model.decoder.layers.3.encoder_attn.q_proj.bias         [768]     1.141000e+00      0.4335 1.145700e+00
+       model.encoder.layers.10.final_layer_norm.weight         [768]     1.032400e+00      0.3665 1.144200e+00
+        model.encoder.layers.6.self_attn.v_proj.weight    [768, 768]     1.030800e+00      0.3675 1.142300e+00
+                     model.decoder.layers.3.fc1.weight   [3072, 768]     1.082600e+00      0.4030 1.139900e+00
+                     model.encoder.layers.5.fc1.weight   [3072, 768]     1.026500e+00      0.3676 1.139700e+00
+                     model.encoder.layers.1.fc2.weight   [768, 3072]     1.024600e+00      0.3677 1.138600e+00
+     model.decoder.layers.9.encoder_attn.v_proj.weight    [768, 768]     9.848000e-01      0.3498 1.131800e+00
+model.decoder.layers.11.encoder_attn_layer_norm.weight         [768]     1.006600e+00      0.3640 1.131500e+00
+        model.encoder.layers.0.self_attn.v_proj.weight    [768, 768]     1.030700e+00      0.3833 1.127900e+00
+       model.decoder.layers.2.encoder_attn.q_proj.bias         [768]     1.137600e+00      0.4562 1.120800e+00
+                     model.encoder.layers.4.fc1.weight   [3072, 768]     1.028200e+00      0.3945 1.116200e+00
+       model.decoder.layers.1.encoder_attn.q_proj.bias         [768]     1.087400e+00      0.4352 1.111800e+00
+        model.encoder.layers.0.self_attn.k_proj.weight    [768, 768]     1.036600e+00      0.4062 1.110200e+00
+       model.decoder.layers.10.final_layer_norm.weight         [768]     1.127200e+00      0.4612 1.109400e+00
+   model.decoder.layers.9.encoder_attn.out_proj.weight    [768, 768]     9.972000e-01      0.3842 1.108300e+00
+                     model.decoder.layers.2.fc1.weight   [3072, 768]     1.197900e+00      0.5071 1.104600e+00
+      model.encoder.layers.0.self_attn.out_proj.weight    [768, 768]     1.021800e+00      0.4052 1.102800e+00
+       model.decoder.layers.5.encoder_attn.q_proj.bias         [768]     1.111000e+00      0.4607 1.100300e+00
+      model.decoder.layers.10.encoder_attn.q_proj.bias         [768]     1.138900e+00      0.4823 1.094800e+00
+        model.decoder.layers.1.self_attn.q_proj.weight    [768, 768]     1.178500e+00      0.5072 1.092500e+00
+                     model.encoder.layers.0.fc2.weight   [768, 3072]     1.028300e+00      0.4208 1.091800e+00
+                     model.encoder.layers.0.fc1.weight   [3072, 768]     1.045200e+00      0.4322 1.090400e+00
+    model.decoder.layers.9.self_attn_layer_norm.weight         [768]     9.811000e-01      0.4012 1.084100e+00
+                     model.encoder.layers.3.fc1.weight   [3072, 768]     1.034600e+00      0.4330 1.083700e+00
+        model.decoder.layers.3.self_attn.v_proj.weight    [768, 768]     1.058700e+00      0.4550 1.075800e+00
+    model.decoder.layers.7.self_attn_layer_norm.weight         [768]     9.698000e-01      0.4048 1.074900e+00
+                       model.encoder.layers.9.fc1.bias        [3072]     8.413000e-01      0.3410 1.064900e+00
+                      model.encoder.layers.10.fc1.bias        [3072]     8.317000e-01      0.3354 1.064800e+00
+                     model.encoder.layers.2.fc1.weight   [3072, 768]     1.034300e+00      0.4548 1.062500e+00
+                     model.encoder.layers.1.fc1.weight   [3072, 768]     1.019100e+00      0.4464 1.062400e+00
+model.decoder.layers.10.encoder_attn_layer_norm.weight         [768]     1.036600e+00      0.4578 1.060900e+00
+ model.decoder.layers.5.encoder_attn_layer_norm.weight         [768]     1.096600e+00      0.4921 1.059900e+00
+ model.decoder.layers.6.encoder_attn_layer_norm.weight         [768]     1.023700e+00      0.4545 1.057100e+00
+        model.decoder.layers.3.self_attn.q_proj.weight    [768, 768]     1.069100e+00      0.4803 1.056500e+00
+ model.decoder.layers.4.encoder_attn_layer_norm.weight         [768]     1.003800e+00      0.4500 1.050800e+00
+        model.decoder.layers.2.self_attn.q_proj.weight    [768, 768]     1.112300e+00      0.5123 1.047700e+00
+                      model.encoder.layers.11.fc1.bias        [3072]     8.510000e-01      0.3691 1.046900e+00
+                     model.decoder.embed_tokens.weight  [51865, 768]     9.394000e-01      0.4239 1.042200e+00
+   model.decoder.layers.11.self_attn_layer_norm.weight         [768]     1.213000e+00      0.5737 1.039000e+00
+   model.decoder.layers.3.encoder_attn_layer_norm.bias         [768]     1.029100e+00      0.4891 1.025800e+00
+        model.decoder.layers.3.self_attn.k_proj.weight    [768, 768]     1.044700e+00      0.5003 1.022800e+00
+       model.decoder.layers.4.encoder_attn.q_proj.bias         [768]     1.033000e+00      0.4975 1.019400e+00
+   model.encoder.layers.11.self_attn_layer_norm.weight         [768]     1.022800e+00      0.4945 1.017100e+00
+        model.decoder.layers.2.self_attn.k_proj.weight    [768, 768]     1.105500e+00      0.5382 1.015900e+00
+                       model.decoder.layers.0.fc1.bias        [3072]     1.072600e+00      0.5229 1.014200e+00
+ model.decoder.layers.8.encoder_attn_layer_norm.weight         [768]     9.669000e-01      0.4688 1.014100e+00
+         model.decoder.layers.10.self_attn.q_proj.bias         [768]     1.064400e+00      0.5198 1.013100e+00
+ model.decoder.layers.0.encoder_attn_layer_norm.weight         [768]     1.192900e+00      0.5862 1.012200e+00
+   model.encoder.layers.10.self_attn_layer_norm.weight         [768]     1.045600e+00      0.5208 1.002100e+00
+                       model.encoder.layers.8.fc1.bias        [3072]     9.724000e-01      0.4842 1.002000e+00
+          model.decoder.layers.0.self_attn.q_proj.bias         [768]     1.091000e+00      0.5458 9.997000e-01
+ model.decoder.layers.9.encoder_attn_layer_norm.weight         [768]     1.064000e+00      0.5384 9.931000e-01
+        model.decoder.layers.1.self_attn.k_proj.weight    [768, 768]     1.050600e+00      0.5332 9.916000e-01
+  model.decoder.layers.10.encoder_attn_layer_norm.bias         [768]     9.724000e-01      0.4974 9.891000e-01
+          model.decoder.layers.1.final_layer_norm.bias         [768]     1.359900e+00      0.6919 9.836000e-01
+   model.decoder.layers.2.encoder_attn_layer_norm.bias         [768]     1.175800e+00      0.6043 9.805000e-01
+      model.decoder.layers.11.encoder_attn.q_proj.bias         [768]     9.766000e-01      0.5096 9.790000e-01
+                            model.encoder.conv2.weight [768, 768, 3]     1.029900e+00      0.5386 9.754000e-01
+        model.decoder.layers.1.final_layer_norm.weight         [768]     1.051600e+00      0.5539 9.700000e-01
+       model.encoder.layers.11.final_layer_norm.weight         [768]     9.329000e-01      0.5055 9.629000e-01
+         model.decoder.layers.11.self_attn.q_proj.bias         [768]     1.058100e+00      0.5647 9.615000e-01
+    model.decoder.layers.5.self_attn_layer_norm.weight         [768]     9.991000e-01      0.5391 9.596000e-01
+    model.decoder.layers.4.self_attn_layer_norm.weight         [768]     1.036800e+00      0.5608 9.551000e-01
+       model.decoder.layers.8.encoder_attn.q_proj.bias         [768]     1.080200e+00      0.5853 9.499000e-01
+    model.encoder.layers.9.self_attn_layer_norm.weight         [768]     1.187400e+00      0.6407 9.425000e-01
+       model.decoder.layers.7.encoder_attn.q_proj.bias         [768]     9.965000e-01      0.5555 9.412000e-01
+ model.decoder.layers.7.encoder_attn_layer_norm.weight         [768]     1.046300e+00      0.5846 9.335000e-01
+          model.decoder.layers.9.self_attn.q_proj.bias         [768]     1.042900e+00      0.5864 9.299000e-01
+          model.decoder.layers.8.self_attn.q_proj.bias         [768]     1.090200e+00      0.6112 9.251000e-01
+        model.decoder.layers.4.final_layer_norm.weight         [768]     1.212200e+00      0.6709 9.181000e-01
+        model.decoder.layers.2.final_layer_norm.weight         [768]     1.106800e+00      0.6318 9.091000e-01
+         model.encoder.layers.11.self_attn.q_proj.bias         [768]     1.003200e+00      0.5914 9.055000e-01
+          model.encoder.layers.4.self_attn.q_proj.bias         [768]     1.037700e+00      0.6104 9.000000e-01
+          model.decoder.layers.6.self_attn.q_proj.bias         [768]     9.884000e-01      0.5946 8.953000e-01
+        model.encoder.layers.8.final_layer_norm.weight         [768]     9.599000e-01      0.5848 8.938000e-01
+          model.decoder.layers.7.self_attn.q_proj.bias         [768]     1.015700e+00      0.6073 8.933000e-01
+                       model.encoder.layer_norm.weight         [768]     1.130300e+00      0.6657 8.790000e-01
+  model.decoder.layers.11.encoder_attn_layer_norm.bias         [768]     9.403000e-01      0.5926 8.773000e-01
+       model.decoder.layers.11.final_layer_norm.weight         [768]     9.936000e-01      0.6161 8.735000e-01
+        model.encoder.layers.7.final_layer_norm.weight         [768]     1.065200e+00      0.6463 8.705000e-01
+   model.decoder.layers.10.self_attn_layer_norm.weight         [768]     9.089000e-01      0.5954 8.624000e-01
+    model.encoder.layers.8.self_attn_layer_norm.weight         [768]     9.767000e-01      0.6228 8.587000e-01
+          model.encoder.layers.9.self_attn.q_proj.bias         [768]     9.828000e-01      0.6273 8.561000e-01
+       model.decoder.layers.6.encoder_attn.q_proj.bias         [768]     9.803000e-01      0.6405 8.398000e-01
+         model.encoder.layers.10.self_attn.q_proj.bias         [768]     9.422000e-01      0.6417 8.237000e-01
+                      model.decoder.layers.10.fc1.bias        [3072]     9.216000e-01      0.6470 8.105000e-01
+        model.decoder.layers.3.final_layer_norm.weight         [768]     1.016700e+00      0.6793 8.077000e-01
+                       model.decoder.layers.7.fc1.bias        [3072]     1.006700e+00      0.6826 7.994000e-01
+          model.encoder.layers.7.self_attn.q_proj.bias         [768]     1.009900e+00      0.6868 7.954000e-01
+   model.decoder.layers.5.encoder_attn_layer_norm.bias         [768]     1.132500e+00      0.7322 7.900000e-01
+                       model.decoder.layers.8.fc1.bias        [3072]     9.339000e-01      0.6741 7.830000e-01
+                       model.encoder.layers.7.fc1.bias        [3072]     9.773000e-01      0.6952 7.722000e-01
+          model.decoder.layers.0.final_layer_norm.bias         [768]     1.180400e+00      0.7678 7.620000e-01
+          model.encoder.layers.0.self_attn.q_proj.bias         [768]     1.156900e+00      0.7616 7.591000e-01
+                       model.decoder.layers.9.fc1.bias        [3072]     9.310000e-01      0.6935 7.586000e-01
+          model.decoder.layers.5.self_attn.q_proj.bias         [768]     9.711000e-01      0.7059 7.563000e-01
+   model.decoder.layers.4.encoder_attn_layer_norm.bias         [768]     1.006600e+00      0.7177 7.540000e-01
+   model.decoder.layers.6.encoder_attn_layer_norm.bias         [768]     1.258000e+00      0.8073 7.426000e-01
+          model.encoder.layers.8.self_attn.q_proj.bias         [768]     9.869000e-01      0.7237 7.385000e-01
+       model.decoder.layers.9.encoder_attn.q_proj.bias         [768]     1.069700e+00      0.7496 7.353000e-01
+    model.encoder.layers.5.self_attn_layer_norm.weight         [768]     1.017900e+00      0.7364 7.327000e-01
+   model.decoder.layers.7.encoder_attn_layer_norm.bias         [768]     1.044500e+00      0.7458 7.302000e-01
+          model.decoder.layers.4.self_attn.q_proj.bias         [768]     9.494000e-01      0.7220 7.283000e-01
+    model.encoder.layers.7.self_attn_layer_norm.weight         [768]     1.055300e+00      0.7507 7.275000e-01
+          model.encoder.layers.3.self_attn.q_proj.bias         [768]     1.051900e+00      0.7541 7.211000e-01
+    model.decoder.layers.8.self_attn_layer_norm.weight         [768]     9.452000e-01      0.7266 7.210000e-01
+          model.decoder.layers.7.self_attn.v_proj.bias         [768]     1.023000e+00      0.7529 7.115000e-01
+          model.encoder.layers.1.self_attn.q_proj.bias         [768]     1.016700e+00      0.7567 7.036000e-01
+                       model.decoder.layers.6.fc1.bias        [3072]     9.698000e-01      0.7487 6.989000e-01
+          model.decoder.layers.3.self_attn.q_proj.bias         [768]     9.463000e-01      0.7460 6.954000e-01
+                       model.decoder.layers.5.fc1.bias        [3072]     9.821000e-01      0.7551 6.938000e-01
+          model.encoder.layers.5.self_attn.q_proj.bias         [768]     9.440000e-01      0.7493 6.903000e-01
+                      model.decoder.layers.11.fc1.bias        [3072]     9.345000e-01      0.7513 6.850000e-01
+                       model.decoder.layers.4.fc1.bias        [3072]     9.350000e-01      0.7524 6.835000e-01
+          model.encoder.layers.6.self_attn.q_proj.bias         [768]     1.022100e+00      0.7734 6.810000e-01
+          model.decoder.layers.5.self_attn.v_proj.bias         [768]     1.013000e+00      0.7717 6.803000e-01
+          model.decoder.layers.0.self_attn.v_proj.bias         [768]     1.033100e+00      0.7790 6.766000e-01
+        model.encoder.layers.8.self_attn.out_proj.bias         [768]     1.036800e+00      0.7808 6.752000e-01
+          model.decoder.layers.4.self_attn.v_proj.bias         [768]     9.765000e-01      0.7675 6.742000e-01
+                       model.decoder.layers.1.fc1.bias        [3072]     1.111700e+00      0.8028 6.715000e-01
+                       model.encoder.layers.3.fc2.bias         [768]     9.840000e-01      0.7761 6.641000e-01
+          model.encoder.layers.4.self_attn.v_proj.bias         [768]     1.071900e+00      0.7969 6.638000e-01
+    model.decoder.layers.6.self_attn_layer_norm.weight         [768]     9.801000e-01      0.7761 6.628000e-01
+        model.encoder.layers.5.final_layer_norm.weight         [768]     1.065200e+00      0.8001 6.559000e-01
+                       model.encoder.layers.6.fc1.bias        [3072]     9.926000e-01      0.7877 6.493000e-01
+    model.decoder.layers.3.self_attn_layer_norm.weight         [768]     1.071800e+00      0.8059 6.490000e-01
+                       model.encoder.layers.2.fc2.bias         [768]     9.859000e-01      0.7873 6.478000e-01
+                       model.encoder.layers.9.fc2.bias         [768]     1.028200e+00      0.7993 6.430000e-01
+          model.encoder.layers.1.self_attn.v_proj.bias         [768]     1.035000e+00      0.8027 6.400000e-01
+                       model.encoder.layers.7.fc2.bias         [768]     9.442000e-01      0.7892 6.333000e-01
+                       model.encoder.layers.5.fc2.bias         [768]     1.019800e+00      0.8040 6.326000e-01
+          model.decoder.layers.6.self_attn.v_proj.bias         [768]     1.011100e+00      0.8064 6.258000e-01
+       model.decoder.layers.4.encoder_attn.v_proj.bias         [768]     1.031800e+00      0.8112 6.250000e-01
+                       model.encoder.layers.6.fc2.bias         [768]     9.617000e-01      0.7985 6.237000e-01
+          model.encoder.layers.3.self_attn.v_proj.bias         [768]     1.055600e+00      0.8220 6.155000e-01
+     model.decoder.layers.0.encoder_attn.out_proj.bias         [768]     1.019900e+00      0.8147 6.152000e-01
+          model.decoder.layers.3.self_attn.v_proj.bias         [768]     1.011200e+00      0.8131 6.148000e-01
+                       model.encoder.layers.8.fc2.bias         [768]     1.040400e+00      0.8206 6.123000e-01
+          model.encoder.layers.2.self_attn.q_proj.bias         [768]     9.924000e-01      0.8168 6.030000e-01
+       model.decoder.layers.6.encoder_attn.v_proj.bias         [768]     1.036300e+00      0.8253 6.027000e-01
+        model.encoder.layers.6.final_layer_norm.weight         [768]     1.021500e+00      0.8227 6.023000e-01
+          model.encoder.layers.5.self_attn.v_proj.bias         [768]     1.041700e+00      0.8289 5.985000e-01
+       model.decoder.layers.2.encoder_attn.v_proj.bias         [768]     1.058400e+00      0.8327 5.980000e-01
+          model.decoder.layers.1.self_attn.q_proj.bias         [768]     1.191600e+00      0.8654 5.979000e-01
+   model.decoder.layers.8.encoder_attn_layer_norm.bias         [768]     1.001800e+00      0.8217 5.976000e-01
+                       model.decoder.layers.3.fc1.bias        [3072]     9.651000e-01      0.8158 5.974000e-01
+        model.encoder.layers.4.final_layer_norm.weight         [768]     1.031400e+00      0.8275 5.973000e-01
+       model.decoder.layers.3.encoder_attn.v_proj.bias         [768]     1.042400e+00      0.8313 5.945000e-01
+          model.encoder.layers.0.self_attn.v_proj.bias         [768]     1.118300e+00      0.8515 5.883000e-01
+                       model.decoder.layers.2.fc1.bias        [3072]     1.069600e+00      0.8406 5.882000e-01
+                       model.decoder.layers.8.fc2.bias         [768]     1.034900e+00      0.8339 5.873000e-01
+                       model.decoder.layers.9.fc2.bias         [768]     9.833000e-01      0.8249 5.871000e-01
+       model.decoder.layers.5.encoder_attn.v_proj.bias         [768]     9.943000e-01      0.8279 5.850000e-01
+       model.decoder.layers.0.encoder_attn.v_proj.bias         [768]     1.039300e+00      0.8369 5.836000e-01
+          model.encoder.layers.7.self_attn.v_proj.bias         [768]     1.101700e+00      0.8502 5.834000e-01
+        model.encoder.layers.3.final_layer_norm.weight         [768]     1.022600e+00      0.8348 5.817000e-01
+        model.encoder.layers.2.final_layer_norm.weight         [768]     1.002000e+00      0.8325 5.794000e-01
+                            model.encoder.conv1.weight  [768, 80, 3]     1.014200e+00      0.8357 5.775000e-01
+        model.encoder.layers.9.self_attn.out_proj.bias         [768]     9.262000e-01      0.8232 5.770000e-01
+          model.encoder.layers.6.self_attn.v_proj.bias         [768]     1.008400e+00      0.8353 5.764000e-01
+        model.encoder.layers.7.self_attn.out_proj.bias         [768]     1.029900e+00      0.8395 5.757000e-01
+        model.decoder.layers.1.self_attn.out_proj.bias         [768]     9.494000e-01      0.8272 5.750000e-01
+        model.decoder.layers.3.self_attn.out_proj.bias         [768]     9.989000e-01      0.8352 5.738000e-01
+     model.decoder.layers.1.encoder_attn.out_proj.bias         [768]     9.579000e-01      0.8292 5.737000e-01
+        model.encoder.layers.5.self_attn.out_proj.bias         [768]     1.070100e+00      0.8487 5.734000e-01
+          model.encoder.layers.2.self_attn.v_proj.bias         [768]     1.024200e+00      0.8401 5.729000e-01
+       model.decoder.layers.8.encoder_attn.v_proj.bias         [768]     9.517000e-01      0.8314 5.685000e-01
+      model.decoder.layers.7.self_attn_layer_norm.bias         [768]     1.088200e+00      0.8581 5.627000e-01
+        model.decoder.layers.0.self_attn.out_proj.bias         [768]     9.772000e-01      0.8438 5.529000e-01
+     model.decoder.layers.3.encoder_attn.out_proj.bias         [768]     9.832000e-01      0.8454 5.517000e-01
+          model.decoder.layers.1.self_attn.v_proj.bias         [768]     1.081800e+00      0.8625 5.516000e-01
+     model.decoder.layers.7.encoder_attn.out_proj.bias         [768]     9.755000e-01      0.8455 5.495000e-01
+                       model.decoder.layers.4.fc2.bias         [768]     8.628000e-01      0.8369 5.480000e-01
+        model.decoder.layers.5.final_layer_norm.weight         [768]     1.154500e+00      0.8813 5.459000e-01
+                       model.encoder.layers.4.fc2.bias         [768]     9.873000e-01      0.8513 5.420000e-01
+   model.decoder.layers.9.encoder_attn_layer_norm.bias         [768]     9.509000e-01      0.8480 5.399000e-01
+                       model.encoder.layers.1.fc2.bias         [768]     1.018700e+00      0.8581 5.380000e-01
+        model.decoder.layers.7.self_attn.out_proj.bias         [768]     9.961000e-01      0.8549 5.377000e-01
+                       model.decoder.layers.2.fc2.bias         [768]     1.054900e+00      0.8649 5.367000e-01
+       model.decoder.layers.7.encoder_attn.v_proj.bias         [768]     1.046900e+00      0.8637 5.363000e-01
+                       model.decoder.layers.7.fc2.bias         [768]     9.845000e-01      0.8544 5.356000e-01
+        model.decoder.layers.5.self_attn.out_proj.bias         [768]     1.007100e+00      0.8607 5.298000e-01
+                              model.encoder.conv2.bias         [768]     9.848000e-01      0.8599 5.255000e-01
+      model.decoder.layers.0.self_attn_layer_norm.bias         [768]     1.321400e+00      0.9347 5.252000e-01
+                       model.decoder.layers.5.fc2.bias         [768]     9.630000e-01      0.8582 5.238000e-01
+       model.decoder.layers.10.self_attn.out_proj.bias         [768]     9.426000e-01      0.8562 5.238000e-01
+                       model.encoder.layers.5.fc1.bias        [3072]     1.010600e+00      0.8653 5.219000e-01
+        model.encoder.layers.1.final_layer_norm.weight         [768]     1.033900e+00      0.8707 5.181000e-01
+          model.encoder.layers.8.final_layer_norm.bias         [768]     1.045100e+00      0.8734 5.164000e-01
+                       model.decoder.layers.3.fc2.bias         [768]     9.451000e-01      0.8605 5.164000e-01
+                      model.encoder.layers.10.fc2.bias         [768]     1.082800e+00      0.8806 5.153000e-01
+      model.decoder.layers.5.self_attn_layer_norm.bias         [768]     9.371000e-01      0.8610 5.143000e-01
+     model.decoder.layers.8.encoder_attn.out_proj.bias         [768]     1.068100e+00      0.8785 5.140000e-01
+    model.decoder.layers.2.self_attn_layer_norm.weight         [768]     1.108000e+00      0.8867 5.125000e-01
+          model.encoder.layers.7.final_layer_norm.bias         [768]     9.832000e-01      0.8669 5.119000e-01
+          model.encoder.layers.9.self_attn.v_proj.bias         [768]     9.455000e-01      0.8635 5.110000e-01
+     model.decoder.layers.2.encoder_attn.out_proj.bias         [768]     9.992000e-01      0.8695 5.108000e-01
+      model.encoder.layers.5.self_attn_layer_norm.bias         [768]     1.030600e+00      0.8761 5.063000e-01
+          model.decoder.layers.8.self_attn.v_proj.bias         [768]     1.019200e+00      0.8758 5.035000e-01
+     model.decoder.layers.5.encoder_attn.out_proj.bias         [768]     1.006500e+00      0.8749 5.020000e-01
+        model.decoder.layers.4.self_attn.out_proj.bias         [768]     9.609000e-01      0.8702 5.010000e-01
+          model.encoder.layers.8.self_attn.v_proj.bias         [768]     9.968000e-01      0.8752 4.987000e-01
+        model.decoder.layers.2.self_attn.out_proj.bias         [768]     9.872000e-01      0.8748 4.974000e-01
+      model.decoder.layers.4.self_attn_layer_norm.bias         [768]     9.025000e-01      0.8683 4.973000e-01
+                       model.decoder.layers.0.fc2.bias         [768]     8.819000e-01      0.8700 4.933000e-01
+      model.decoder.layers.6.self_attn_layer_norm.bias         [768]     1.008000e+00      0.8795 4.929000e-01
+                       model.encoder.layers.1.fc1.bias        [3072]     1.209100e+00      0.9178 4.923000e-01
+         model.decoder.layers.10.self_attn.v_proj.bias         [768]     1.070700e+00      0.8895 4.915000e-01
+      model.decoder.layers.8.self_attn_layer_norm.bias         [768]     1.018100e+00      0.8830 4.885000e-01
+                       model.decoder.layers.1.fc2.bias         [768]     9.502000e-01      0.8764 4.871000e-01
+     model.decoder.layers.6.encoder_attn.out_proj.bias         [768]     9.905000e-01      0.8808 4.861000e-01
+          model.decoder.layers.2.self_attn.q_proj.bias         [768]     7.541000e-01      0.8842 4.849000e-01
+        model.decoder.layers.8.self_attn.out_proj.bias         [768]     1.055400e+00      0.8903 4.844000e-01
+        model.encoder.layers.2.self_attn.out_proj.bias         [768]     9.735000e-01      0.8800 4.842000e-01
+                       model.decoder.layers.6.fc2.bias         [768]     9.452000e-01      0.8779 4.835000e-01
+      model.encoder.layers.8.self_attn_layer_norm.bias         [768]     9.844000e-01      0.8814 4.834000e-01
+       model.decoder.layers.9.encoder_attn.v_proj.bias         [768]     1.033800e+00      0.8883 4.818000e-01
+      model.decoder.layers.10.encoder_attn.v_proj.bias         [768]     9.665000e-01      0.8814 4.799000e-01
+                      model.encoder.layers.11.fc2.bias         [768]     1.008500e+00      0.8860 4.797000e-01
+        model.decoder.layers.9.self_attn.out_proj.bias         [768]     1.055000e+00      0.8924 4.797000e-01
+    model.encoder.layers.3.self_attn_layer_norm.weight         [768]     9.880000e-01      0.8838 4.794000e-01
+     model.decoder.layers.10.self_attn_layer_norm.bias         [768]     1.083000e+00      0.8988 4.755000e-01
+     model.decoder.layers.4.encoder_attn.out_proj.bias         [768]     9.426000e-01      0.8822 4.747000e-01
+      model.decoder.layers.3.self_attn_layer_norm.bias         [768]     1.018000e+00      0.8908 4.718000e-01
+        model.decoder.layers.6.self_attn.out_proj.bias         [768]     1.006600e+00      0.8896 4.715000e-01
+     model.decoder.layers.9.encoder_attn.out_proj.bias         [768]     1.021000e+00      0.8915 4.713000e-01
+       model.encoder.layers.11.self_attn.out_proj.bias         [768]     1.029500e+00      0.8931 4.700000e-01
+      model.decoder.layers.9.self_attn_layer_norm.bias         [768]     1.061400e+00      0.8994 4.663000e-01
+          model.decoder.layers.9.self_attn.v_proj.bias         [768]     1.066200e+00      0.9016 4.628000e-01
+         model.decoder.layers.10.final_layer_norm.bias         [768]     1.001300e+00      0.8934 4.620000e-01
+        model.decoder.layers.9.final_layer_norm.weight         [768]     1.017700e+00      0.8986 4.547000e-01
+      model.decoder.layers.1.self_attn_layer_norm.bias         [768]     1.008600e+00      0.8981 4.534000e-01
+      model.encoder.layers.9.self_attn_layer_norm.bias         [768]     9.249000e-01      0.8923 4.527000e-01
+       model.decoder.layers.1.encoder_attn.v_proj.bias         [768]     1.132700e+00      0.9178 4.515000e-01
+      model.encoder.layers.6.self_attn_layer_norm.bias         [768]     1.012400e+00      0.8995 4.513000e-01
+          model.decoder.layers.2.self_attn.v_proj.bias         [768]     1.034800e+00      0.9026 4.504000e-01
+       model.encoder.layers.10.self_attn.out_proj.bias         [768]     1.010100e+00      0.8997 4.502000e-01
+         model.encoder.layers.11.self_attn.v_proj.bias         [768]     1.017400e+00      0.9008 4.495000e-01
+      model.decoder.layers.2.self_attn_layer_norm.bias         [768]     9.462000e-01      0.8948 4.493000e-01
+     model.encoder.layers.11.self_attn_layer_norm.bias         [768]     1.041800e+00      0.9064 4.436000e-01
+     model.decoder.layers.11.self_attn_layer_norm.bias         [768]     1.058000e+00      0.9087 4.434000e-01
+      model.encoder.layers.3.self_attn_layer_norm.bias         [768]     1.008500e+00      0.9027 4.431000e-01
+    model.decoder.layers.10.encoder_attn.out_proj.bias         [768]     8.997000e-01      0.9003 4.353000e-01
+        model.encoder.layers.6.self_attn.out_proj.bias         [768]     9.892000e-01      0.9055 4.325000e-01
+         model.decoder.layers.11.final_layer_norm.bias         [768]     1.024000e+00      0.9099 4.301000e-01
+    model.encoder.layers.4.self_attn_layer_norm.weight         [768]     1.002600e+00      0.9088 4.276000e-01
+         model.encoder.layers.11.final_layer_norm.bias         [768]     1.021200e+00      0.9108 4.274000e-01
+        model.encoder.layers.0.final_layer_norm.weight         [768]     1.032500e+00      0.9130 4.252000e-01
+         model.encoder.layers.10.self_attn.v_proj.bias         [768]     1.015100e+00      0.9141 4.178000e-01
+          model.decoder.layers.7.final_layer_norm.bias         [768]     9.879000e-01      0.9119 4.174000e-01
+        model.encoder.layers.3.self_attn.out_proj.bias         [768]     9.798000e-01      0.9134 4.124000e-01
+          model.decoder.layers.9.final_layer_norm.bias         [768]     9.707000e-01      0.9130 4.120000e-01
+      model.encoder.layers.7.self_attn_layer_norm.bias         [768]     9.427000e-01      0.9133 4.084000e-01
+         model.encoder.layers.10.final_layer_norm.bias         [768]     9.651000e-01      0.9171 4.014000e-01
+      model.encoder.layers.4.self_attn_layer_norm.bias         [768]     1.008700e+00      0.9209 3.997000e-01
+                      model.decoder.layers.11.fc2.bias         [768]     9.651000e-01      0.9188 3.974000e-01
+      model.decoder.layers.11.encoder_attn.v_proj.bias         [768]     9.645000e-01      0.9189 3.972000e-01
+    model.encoder.layers.2.self_attn_layer_norm.weight         [768]     1.054100e+00      0.9272 3.955000e-01
+         model.decoder.layers.11.self_attn.v_proj.bias         [768]     1.015600e+00      0.9259 3.883000e-01
+        model.decoder.layers.6.final_layer_norm.weight         [768]     1.119500e+00      0.9394 3.872000e-01
+          model.decoder.layers.5.final_layer_norm.bias         [768]     1.052800e+00      0.9301 3.872000e-01
+          model.encoder.layers.9.final_layer_norm.bias         [768]     1.025000e+00      0.9284 3.839000e-01
+     model.encoder.layers.10.self_attn_layer_norm.bias         [768]     9.746000e-01      0.9261 3.804000e-01
+                       model.encoder.layers.4.fc1.bias        [3072]     1.056600e+00      0.9336 3.788000e-01
+        model.decoder.layers.8.final_layer_norm.weight         [768]     1.025400e+00      0.9311 3.768000e-01
+          model.encoder.layers.6.final_layer_norm.bias         [768]     1.003800e+00      0.9306 3.734000e-01
+                       model.encoder.layers.0.fc2.bias         [768]     1.019300e+00      0.9322 3.722000e-01
+          model.encoder.layers.1.final_layer_norm.bias         [768]     1.092600e+00      0.9406 3.720000e-01
+    model.decoder.layers.1.self_attn_layer_norm.weight         [768]     1.094300e+00      0.9415 3.701000e-01
+          model.decoder.layers.3.final_layer_norm.bias         [768]     9.831000e-01      0.9314 3.677000e-01
+    model.encoder.layers.1.self_attn_layer_norm.weight         [768]     1.061700e+00      0.9382 3.674000e-01
+        model.encoder.layers.1.self_attn.out_proj.bias         [768]     1.012700e+00      0.9361 3.599000e-01
+                       model.encoder.layers.2.fc1.bias        [3072]     1.063100e+00      0.9410 3.596000e-01
+        model.decoder.layers.7.final_layer_norm.weight         [768]     1.094400e+00      0.9452 3.589000e-01
+          model.decoder.layers.8.final_layer_norm.bias         [768]     9.947000e-01      0.9353 3.587000e-01
+        model.encoder.layers.4.self_attn.out_proj.bias         [768]     9.729000e-01      0.9349 3.569000e-01
+          model.encoder.layers.4.final_layer_norm.bias         [768]     1.016200e+00      0.9382 3.549000e-01
+                      model.decoder.layers.10.fc2.bias         [768]     9.317000e-01      0.9369 3.496000e-01
+                       model.encoder.layers.3.fc1.bias        [3072]     1.065900e+00      0.9475 3.410000e-01
+      model.encoder.layers.2.self_attn_layer_norm.bias         [768]     1.019500e+00      0.9432 3.408000e-01
+          model.encoder.layers.2.final_layer_norm.bias         [768]     9.578000e-01      0.9408 3.394000e-01
+          model.encoder.layers.5.final_layer_norm.bias         [768]     1.043700e+00      0.9473 3.345000e-01
+    model.decoder.layers.11.encoder_attn.out_proj.bias         [768]     9.450000e-01      0.9440 3.299000e-01
+    model.encoder.layers.6.self_attn_layer_norm.weight         [768]     9.699000e-01      0.9451 3.278000e-01
+       model.decoder.layers.11.self_attn.out_proj.bias         [768]     9.357000e-01      0.9450 3.273000e-01
+          model.encoder.layers.0.final_layer_norm.bias         [768]     9.895000e-01      0.9489 3.180000e-01
+        model.encoder.layers.0.self_attn.out_proj.bias         [768]     1.008500e+00      0.9523 3.103000e-01
+      model.encoder.layers.1.self_attn_layer_norm.bias         [768]     1.049500e+00      0.9553 3.101000e-01
+          model.encoder.layers.3.final_layer_norm.bias         [768]     1.040500e+00      0.9554 3.073000e-01
+          model.decoder.layers.4.final_layer_norm.bias         [768]     9.524000e-01      0.9573 2.892000e-01
+                       model.encoder.layers.0.fc1.bias        [3072]     1.071800e+00      0.9664 2.778000e-01
+                              model.encoder.conv1.bias         [768]     1.008600e+00      0.9630 2.732000e-01
+                         model.encoder.layer_norm.bias         [768]     1.014200e+00      0.9637 2.717000e-01
+    model.encoder.layers.0.self_attn_layer_norm.weight         [768]     1.023700e+00      0.9644 2.712000e-01
+          model.decoder.layers.6.final_layer_norm.bias         [768]     9.638000e-01      0.9642 2.652000e-01
+      model.encoder.layers.0.self_attn_layer_norm.bias         [768]     1.002400e+00      0.9836 1.815000e-01
