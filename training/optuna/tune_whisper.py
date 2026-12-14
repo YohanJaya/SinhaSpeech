@@ -20,9 +20,9 @@ Search space (informed by finetune_tracker.csv):
                     Previous results: 1e-5→28.4%, 3e-5→16.4% (best), 5e-5
                     (LoRA only)→21%.  The optimum is clearly somewhere in this
                     band; TPE will zoom in around 3e-5.
-  - num_train_epochs  integer {4, 5, 6, 7}
+  - num_train_epochs  integer {6, 7}
                     run8→17.9% (4ep), run6-v5→17.2% (5ep), run11→16.4% (6ep).
-                    Loss still falling at epoch 6 -- 7 may help further.
+                    Loss still falling at epoch 6 -- sweeping 6 vs 7 only.
   - lr_scheduler_type  {linear, cosine}
                     run6-v5 (linear) beat run7-v5 (cosine) by 0.29pt WER, all
                     else identical.  Keeping both in the sweep to confirm the
@@ -72,16 +72,16 @@ from prepare_whisper_dataset import (  # noqa: E402
 # Fixed paths -- scripts and data are uploaded together (see finetuneGuide.md).
 # Points at stratified_v6 (best dataset as of run11).  Change DATA_DIR if you
 # want to sweep a different version.
-DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "stratified_v6")
+DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "stratified_v7")
 TRAIN_PARQUET = os.path.join(DATA_DIR, "train.parquet")
 EVAL_PARQUET = os.path.join(DATA_DIR, "validation.parquet")
 
 MODEL_NAME = "openai/whisper-small"
 
 # Fixed training recipe (matches the project's best runs -- eff batch 64)
-# MI300X has 205 GB VRAM so we can fit batch=64 directly without grad accum
-PER_DEVICE_BATCH = 64
-GRAD_ACCUM = 1        # effective batch = 64
+# batch=32 + accum=2 keeps effective batch=64 and fits safely on A100/H100 80GB
+PER_DEVICE_BATCH = 32
+GRAD_ACCUM = 2        # effective batch = 64
 WARMUP_STEPS = 500
 NOISE_PROB = 0.2
 STRETCH_PROB = 0.2
@@ -192,7 +192,7 @@ def _objective(
 
     # --- sample hyperparameters ---
     lr = trial.suggest_float("learning_rate", 1e-5, 1e-4, log=True)
-    epochs = trial.suggest_int("num_train_epochs", 4, 7)
+    epochs = trial.suggest_int("num_train_epochs", 6, 7)
     scheduler = trial.suggest_categorical("lr_scheduler_type", ["linear", "cosine"])
 
     print(
@@ -277,7 +277,7 @@ def main():
              "same path on a resumed run to continue the existing study."
     )
     parser.add_argument(
-        "--n-trials", type=int, default=20,
+        "--n-trials", type=int, default=10,
         help="Trials to run in this invocation (adds to any already in the study)"
     )
     parser.add_argument(
