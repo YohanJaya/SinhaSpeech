@@ -1,0 +1,13 @@
+rule_file,original_word,corrected_word,split,source_dataset,transcript
+corrected_63.csv,සිදුවෙයි,සිදු වෙයි,train,openslr,පසුතැවීමට සිදුවෙයි
+corrected_63.csv,සිදුවෙයි,සිදු වෙයි,train,openslr,ඒත් මරණය කොයි වෙලේ වැළඳ ගන්න සිදුවෙයි ද
+corrected_63.csv,සිදුවෙයි,සිදු වෙයි,train,openslr,වනය පුරා ඇවිදින්නට මේ සතාට සිදුවෙයි
+corrected_63.csv,සිදුවෙයි,සිදු වෙයි,train,openslr,රජයට පාඩු සිදුවෙයි
+corrected_63.csv,සිදුවෙයි,සිදු වෙයි,train,openslr,එරටේ රැඳී සිටින්නට සිදුවෙයි
+corrected_63.csv,සිදුවෙයි,සිදු වෙයි,train,openslr,මෙහි තනුව වෙනස් කිරීමට සිදුවෙයි
+corrected_63.csv,සිදුවෙයි,සිදු වෙයි,train,openslr,එරටේ රැඳී සිටින්නට සිදුවෙයි
+corrected_63.csv,සිදුවෙයි,සිදු වෙයි,train,openslr,එරටේ රැඳී සිටින්නට සිදුවෙයි
+corrected_63.csv,සිදුවෙයි,සිදු වෙයි,validation,openslr,සිංහල සංස්කෘතියට අයත් දේ ලෙස හඳුනාගැනීමක් නො සිදුවෙයි
+corrected_63.csv,සිදුවෙයි,සිදු වෙයි,validation,openslr,සිරකර තැබීම සිදුවෙයි
+corrected_63.csv,සිදුවෙයි,සිදු වෙයි,test,openslr,මෙවැනි කුළුණු විශාල ප්‍රමාණයක් යොදාගන්න සිදුවෙයි
+corrected_63.csv,හැකිවෙයි,හැකි වෙයි,test,openslr,පවත්වාගෙන යා හැකිවෙයි

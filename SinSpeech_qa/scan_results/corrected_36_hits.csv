@@ -1,0 +1,14 @@
+rule_file,original_word,corrected_word,split,source_dataset,transcript
+corrected_36.csv,විලද,විල ද,train,openslr,විලද මී පිඬු පිළිගැන්වීමට
+corrected_36.csv,වැලද,වැළඳ,train,openslr,එවුන් කොහොමද කතෝලික ආගම වැලද ගත්තේ
+corrected_36.csv,නොකලද,නොකළ ද,train,openslr,ජ්‍යෝතිෂය මා විශ්වාස නොකලද
+corrected_36.csv,වැලද,වැළඳ,train,openslr,මෙච්චර තදේට වැලද ගන්නේ නැ
+corrected_36.csv,කලද,කළ ද,train,openslr,අප මාර්ග උපදේෂකයකු ලබා ගැනීමට උත්සහ කලද
+corrected_36.csv,කියලද,කියල ද,train,bizbrains,"Company මදි කියලද ඔයා කියන්නේ? Company මදි. ඔයා හිතන්න නිකන්, මේක personal. මේක මගේ personal view එකක්. ඔයා හිතන්න නිකම් Ceylon Electricity Board එක වගේ ඕකට ආව නම්."
+corrected_36.csv,වලද,වල ද,train,youtube,මම මේ ගොඩ simplify කරලා කියන්නේ ඕගොල්ලො ඕන්නම් ගිහිල්ලා මේකේ in detail හොයාගන්න දැන් දන්නවනේ ක්‍රම perplexity වලද gemini වලද ගහලා හොයාගන්න පුලුවන්නෙ
+corrected_36.csv,ගොඩනැගිල්ලද,ගොඩනැගිල්ල ද,train,openslr,ගොඩනැගිල්ලද ඉදිකර තිබුණේ
+corrected_36.csv,කලද,කළ ද,train,openslr,යම් යම් කාරණාවල දී කිසියම් සාර්ථකත්වයක් පෙන්නුම් කලද
+corrected_36.csv,කලද,කළ ද,train,openslr,කොතරම් සාධාරණ ව කටයුතු කලද
+corrected_36.csv,විලද,විල ද,train,openslr,විලද මී පිඬු පිළිගැන්වීමට
+corrected_36.csv,ඉදලද,ඉදල ද,validation,openslr,කොපි බාගෙන ඉදලද කියලා
+corrected_36.csv,අදාලද,අදාල ද,validation,openslr,මේක මෙතන්ට කොච්චර දුරට අදාලද

@@ -1,0 +1,12 @@
+rule_file,original_word,corrected_word,split,source_dataset,transcript
+corrected_62.csv,නොවැලැක්විය,නොවැළැක්විය,train,openslr,නොවැලැක්විය හැක්කකි
+corrected_62.csv,මහළුවිය,මහළු විය,train,openslr,තිස් පහෙන් මහළුවිය එනවා කීම නම් විහිළුවක්.
+corrected_62.csv,ජිවත්විය,ජීවත් විය,train,openslr,සමගියෙන් ජිවත්විය යුතු බවයි
+corrected_62.csv,ජිවත්විය,ජීවත් විය,train,openslr,සමගියෙන් ජිවත්විය යුතු බවයි
+corrected_62.csv,බුද්ධමත්විය,බුද්ධමත් විය,train,openslr,අප වඩාත් බුද්ධමත්විය යුතු කාලය එළැඹ තිබේ
+corrected_62.csv,ජිවත්විය,ජීවත් විය,train,openslr,සමගියෙන් ජිවත්විය යුතු බවයි
+corrected_62.csv,නොවැලැක්විය,නොවැළැක්විය,train,openslr,නොවැලැක්විය හැක්කකි
+corrected_62.csv,ඇතුලත්විය,ඇතුලත් විය,train,openslr,පුටු මාරු වීම ද ඇතුලත්විය යුතුය.
+corrected_62.csv,මගහැරවිය,මග හැරවිය,train,openslr,වැඩිහිටියන්ට පහසුවෙන් මගහැරවිය නොහැකියි.
+corrected_62.csv,නොවෑලක්විය,නොවැළැක්විය,validation,openslr,නොවෑලක්විය නොහෑක.
+corrected_62.csv,නොවැළක්විය,නොවැළැක්විය,test,openslr,නොවැළක්විය හැක්කකි

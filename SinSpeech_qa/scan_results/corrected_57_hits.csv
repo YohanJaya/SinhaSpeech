@@ -1,0 +1,6 @@
+rule_file,original_word,corrected_word,split,source_dataset,transcript
+corrected_57.csv,පලවන,පළ වන,train,youtube,ලංකාවේ පලවන පාර්ලිමේන්තු මැතිවරණය පවතිනවා.
+corrected_57.csv,ගොදුරුවන,ගොදුරු වන,train,youtube,මේ නියං ආපදාවලට නිතර ගොදුරුවන ප්‍රදේශ. ඒකෙනුත්
+corrected_57.csv,ලක්වන,ලක් වන,train,openslr,ඝාතනයට ලක්වන අවස්ථාවේ
+corrected_57.csv,ජිවන,ජීවන,train,bizbrains,"දරු මල්ලොන්ට බලන්න පුළුවන් විදියේ ප්‍රෂ්න තියෙනො. මේ ජිවන වියදමයි. ඒ දේවල් එක්ක ඔවුන්ට ඔවුන්ගේ life. අපි හැම වෙලේම දැන් Financial independence, literacy ගැන කතා කරන කොට, Independence. ඒ කියනනෙ දරැවොන්කගෙන් යැපෙන්න එපා කියන concept එක අපි හැම වෙලේම කියනවා නේ."
+corrected_57.csv,එක්වන,එක් වන,validation,linga,යුද සමයේ දී හමුදාවට එක්වන පාෂා අතුරුදහන් වේ.

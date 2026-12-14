@@ -1,0 +1,16 @@
+rule_file,original_word,corrected_word,split,source_dataset,transcript
+corrected_59.csv,වේවී,වේවි,train,youtube,මේ video එක වැදගත් වේවී කියලා හිතෙන යාළුවෝ අතර share කරන්න. මම අදට ගිහින් එන්නම්. අපි ආයෙමත් දවසක හමුවෙමු අළුත් video එකකින්.
+corrected_59.csv,නැතිවී,නැති වී,train,openslr,පැවතී ම නැතිවී ම
+corrected_59.csv,නැතිවී,නැති වී,train,openslr,බුද්ධිමත් තරුණ පරපුරක් අපේ රටට නැතිවී ම පමණයි.
+corrected_59.csv,නැතිවී,නැති වී,train,openslr,බුද්ධිමත් තරුණ පරපුරක් අපේ රටට නැතිවී ම පමණයි.
+corrected_59.csv,යාවී,යා වී,train,openslr,අපි මැරිලා යාවී
+corrected_59.csv,නැතිවී,නැති වී,train,openslr,බුද්ධිමත් තරුණ පරපුරක් අපේ රටට නැතිවී ම පමණයි.
+corrected_59.csv,නැතිවී,නැති වී,train,openslr,එතකොට තණ්හාව නැතිවී ම
+corrected_59.csv,නැතිවී,නැති වී,train,openslr,පැවතී ම නැතිවී ම
+corrected_59.csv,නැතිවී,නැති වී,train,openslr,දුක නැතිවී ම නම් වූ ආර්ය සත්‍යය
+corrected_59.csv,යාවී,යා වී,train,openslr,ලෝකය මේ විදිහට ම යාවී
+corrected_59.csv,නැතිවී,නැති වී,train,openslr,ඉදින් රූප නැතිවී ම
+corrected_59.csv,නැතිවී,නැති වී,train,openslr,සැක නැතිවී ම පිණිස
+corrected_59.csv,යාවී,යා වී,train,openslr,ලෝකය මේ විදිහට ම යාවී
+corrected_59.csv,පිටවී,පිට වී,train,youtube,තහවුරු කරනවා ප්‍රශ්න තුනක් තමයි පිටවී තිබෙන්නේ කියන එක. ඉතින් ඒක සිතා මතාම කරපු දෙයක්නේ
+corrected_59.csv,නැතිවී,නැති වී,train,openslr,නැතිවී ම ලොකු ගැටළුවක්.

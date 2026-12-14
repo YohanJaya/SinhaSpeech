@@ -1,0 +1,16 @@
+rule_file,original_word,corrected_word,split,source_dataset,transcript
+corrected_35.csv,ජිනීවාවලදී,ජිනීවාවල දී,train,linga,මොකද ඉන්දියානු ආණ්ඩුව ජිනීවාවලදී දුන් පණිවිඩය
+corrected_35.csv,රටවලදී,රටවල දී,train,youtube,"බටහිර රටවලට ගිහිල්ලා, අධ්‍යාපනය ලබලා, ලංකාවට ඇවිල්ලා, බටහිර රටවලදී ලබපු දේශපාලන අත්දැකීම් තුළින්"
+corrected_35.csv,උත්සවවලදී,උත්සවවල දී,train,openslr,උත්සවවලදී මත්පැන් බීලා
+corrected_35.csv,අවධිවලදී,අවධි වල දී,train,openslr,මිනිස් පරිණාමයේ පහළ අවධිවලදී
+corrected_35.csv,තරගවලදී,තරඟවල දී,train,openslr,පසුගිය කාලයේ පැවැති පාකිස්තාන හා බංග්ලාදේශ ටෙස්ට් තරගවලදී
+corrected_35.csv,උත්සවවලදී,උත්සවවල දී,train,openslr,උත්සවවලදී මත්පැන් බීලා
+corrected_35.csv,තුලදී,තුළ දී,train,openslr,ඉරිඟු හේන තුලදී අසුන් බලන විට
+corrected_35.csv,උත්සවවලදී,උත්සවවල දී,train,openslr,උත්සවවලදී මත්පැන් බීලා
+corrected_35.csv,අවධිවලදී,අවධිවල දී,train,openslr,මිනිස් පරිණාමයේ පහළ අවධිවලදී
+corrected_35.csv,කිරිඳිවැලදී,කිරිඳිවැල දී,train,linga,ගම්පහ කිරිඳිවැලදී
+corrected_35.csv,තුලදී,තුළ දී,train,openslr,එදා ඇය එම කුටීරය තුලදී නිදාගෙන නැගිටිනකොට
+corrected_35.csv,තුලදී,තුළ දී,validation,openslr,එක් දිනක් තුලදී මහ කැලයක් හෙලිකර
+corrected_35.csv,තැන්වලදී,තැන්වල දී,test,youtube,කරගෙන යද්දි හැමවෙලේම හිතෙනවා. කොහොමහරි මොකක් හරි කියලා. මේක technology කියලා අපි යනවා. සමහර තැන්වලදී
+corrected_35.csv,තුලදී,තුළ දී,test,openslr,සිදුවන්නේ සූර්ය හරය තුලදී පමණයි.
+corrected_35.csv,භූමියතුලදී,භූමිය තුළ දී,test,openslr,මේ ආශ්‍රම භූමියතුලදී ඉවතලන්නේ

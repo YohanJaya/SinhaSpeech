@@ -1,0 +1,4 @@
+rule_file,original_word,corrected_word,split,source_dataset,transcript
+corrected_65.csv,නැතිවුනා,නැති වුණා,train,youtube,නැතිවුනා මේ ගොල්ලන්ට තරහා ගියා ඉතින් ගොඩ පාරක් වෙලා තියෙනවා දැන් නිව්යෝක් සිටි කැබීස්ලා ඉස්සර
+corrected_65.csv,ගෙවුනා,ගෙවුණා,train,openslr,ගෙවුනා ම මිනිහෙක් වෙන්න ඕනේ
+corrected_65.csv,ගෙවුනා,ගෙවුණා,train,openslr,ගෙවුනා ම මිනිහෙක් වෙන්න ඕනේ

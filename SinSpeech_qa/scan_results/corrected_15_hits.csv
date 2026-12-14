@@ -1,0 +1,49 @@
+rule_file,original_word,corrected_word,split,source_dataset,transcript
+corrected_15.csv,ජිනීවාවලදී,ජිනීවාවල දී,train,linga,මොකද ඉන්දියානු ආණ්ඩුව ජිනීවාවලදී දුන් පණිවිඩය
+corrected_15.csv,රෝහලේදී,රෝහලේ දී,train,openslr,එක් අයකු දඹුල්ල රෝහලේදී මිය ගිය අතර
+corrected_15.csv,රෝහලේදී,රෝහලේ දී,train,openslr,එක් අයකු දඹුල්ල රෝහලේදී මිය ගිය අතර
+corrected_15.csv,රටවලදී,රටවල දී,train,youtube,"බටහිර රටවලට ගිහිල්ලා, අධ්‍යාපනය ලබලා, ලංකාවට ඇවිල්ලා, බටහිර රටවලදී ලබපු දේශපාලන අත්දැකීම් තුළින්"
+corrected_15.csv,උත්සවවලදී,උත්සවවල දී,train,openslr,උත්සවවලදී මත්පැන් බීලා
+corrected_15.csv,අතරතුරදී,අතරතුර දී,train,youtube,formula one තරගාවලියක් අතරතුරදී සන්නිවේදන කටයුතු සහ දත්ත හුවමාරුව සිද්ධ වෙන විදිය ගැන
+corrected_15.csv,මැදදී,මැද දී,train,youtube,සමහර වෙලාවට මම ලයිව් උගන්වන්නේ ලයිව් උගන්නද්දි ක්ලාස් එකෙ මැදදී මං slide එකක් දැම්මම
+corrected_15.csv,අවධිවලදී,අවධිවල දී,train,openslr,මිනිස් පරිණාමයේ පහළ අවධිවලදී
+corrected_15.csv,තරගවලදී,තරගවල දී,train,openslr,පසුගිය කාලයේ පැවැති පාකිස්තාන හා බංග්ලාදේශ ටෙස්ට් තරගවලදී
+corrected_15.csv,කිහිපයේදී,කිහිපයේ දී,train,youtube,මේ ඉදිරි දින කිහිපයේදී දිවයින හරහා ඊසාන දිග මෝසම් තත්ත්වය ක්‍රමයෙන් ස්ථාපිත වෙතැයි අපේක්ෂා කරන හින්දා තමයි දෙසැම්බර් 4වැනිදායින් පස්සේ
+corrected_15.csv,උළෙලේදී,උළෙලේ දී,train,youtube,ආජන්ටිනාවේදී පැවති 2018 youth Olympic ක්‍රීඩා උළෙලේදී පාරමී වසන්ති මාරිස්ටෙලා මළල ක්‍රීඩාවෙන් ලෝකඩ පදක්කමක් දිනා ගනු ලැබුවා
+corrected_15.csv,උත්සවවලදී,උත්සවවල දී,train,openslr,උත්සවවලදී මත්පැන් බීලා
+corrected_15.csv,අයිතියදී,අයිතිය දී,train,openslr,අයිතියදී අහිමි වෙනවා
+corrected_15.csv,එකේදී,එකේ දී,train,bizbrains,"loan එකේ interest එක වැඩී lease එකේ ටිකක් පොඩ්ඩක් අඩු ගතියක් තියෙනවා. එතකොට, හැබැයි lease එකේදී පරම අයිතිකරු විදියට වාහනේ ඒ මුල්"
+corrected_15.csv,තුලදී,තුළ දී,train,openslr,ඉරිඟු හේන තුලදී අසුන් බලන විට
+corrected_15.csv,එකේදී,එකේ දී,train,bizbrains,මේක බලද්දී business model එකේදී කොහොමද ඔයා value add කරන්නේ. මේක බලද්දි ඔයා බලන්න ඕන රවී කවුද ඔයාගේ customersලා. අර target group
+corrected_15.csv,ලංකාවේදී,ලංකාවේ දී,train,youtube,මේ වගේ රටවල් වල ගෘහනිර්මාණය සිද්ධ වෙන්නේ. හැබැයි ලංකාවේදී එකේ අනිත් පැත්ත. අපි හැමෝම ගෙවල් A/C කරන්නේ නෑනේ.
+corrected_15.csv,අනාගතේදී,අනාගතේ දී,train,youtube,දැනුමක් අවබෝධයක් තියෙන එක අනාගතේදී ගොඩක් ප්‍රයෝජනවත් වෙනවා එ වගේම gtpr regulations හරහා මේ වෙනකොට
+corrected_15.csv,භාවිතයේදී,භාවිතයේ දී,train,youtube,සාමාන්‍ය භාවිතයේදී මේ මිලි මීටර් දෙක වෙනුවෙන් අපිට ගොඩක් features නැති කරගන්න වෙනව මේ device එක අරගන්නවා නම් apple විතරක් නෙමේ අනිත් smartphone manufactures ලත් මේ සිහින්ම ස්මාර්ට් ෆෝන් එක හදන තරගය කරගෙන යන්නේ
+corrected_15.csv,අනාගතේදී,අනාගතේ දී,train,youtube,ඉතින් අනාගතේදී cloud native architecture සම්බන්ධ දැනුම
+corrected_15.csv,උත්සවවලදී,උත්සවවල දී,train,openslr,උත්සවවලදී මත්පැන් බීලා
+corrected_15.csv,පරීක්ෂණයේදී,පරීක්ෂණයේ දී,train,youtube,ආ sodium hydroxide පොඩ්ඩක් දාන්න පුළුවන් මේ ආකාරයෙන් ඉතින් potassium hydroxide තමයි අපි යෝජනා කරන්නේ අපේ පරීක්ෂණයේදී
+corrected_15.csv,ලංකාවේදී,ලංකාවේ දී,train,youtube,අපේ කල කිරීම දෙගුණ තෙගුණ වෙලා යන්න පුළුවන්. හැබැයි මට ලංකාවේදී මේ සම්බන්ධව අත්දැකීම් ලැබිලා නැති නිසා
+corrected_15.csv,නිමේෂයේදී,නිමේෂයේ දී,train,linga,සිදු වන නිමේෂයේදී ඇය මරා දැමීමට
+corrected_15.csv,කාලපරිච්ඡේදයකදී,කාලපරිච්ඡේදයක දී,train,linga,එක් අඳුරු කාලපරිච්ඡේදයකදී
+corrected_15.csv,අවධිවලදී,අවධිවල දී,train,openslr,මිනිස් පරිණාමයේ පහළ අවධිවලදී
+corrected_15.csv,පෝලිමේදී,පෝලිමේ දී,train,openslr,මාතර බස් පෝලිමේදී ඔවුන්ට පහර දුන්නා
+corrected_15.csv,අයිතියදී,අයිතිය දී,train,openslr,අයිතියදී අහිමි වෙනවා
+corrected_15.csv,එකේදී,එකේ දී,train,bizbrains,"හැබැයි ඕකෙදි අපි දැන ගන්නත් ඕන, දැන් ඔය ගේම ගහනව කියන එකේදී ඔය drive එකේදී"
+corrected_15.csv,කිරිඳිවැලදී,කිරිඳිවැල දී,train,linga,ගම්පහ කිරිඳිවැලදී
+corrected_15.csv,කාරණාවේදී,කාරණාවේ දී,train,youtube,මෙන්න මේ කාරණාවේදී ගොඩක් අය confuse වෙන්න පුළුවන් මොකද එයාලගේ වෙබ් සයිට් එකේ මෙන්න මේ විදියට ස්පීඩ් ලිමිට් එකක් සඳහන් කරලා තියෙන නිසා
+corrected_15.csv,හමුවකදී,හමුවක දී,train,youtube,ජන බලය සාමූහිකයේ අද කැඳවූ මාධ්‍ය හමුවකදී මෙම ඖෂධ සිද්ධිය සම්බන්ධයෙන් අදහස් පළවුණා
+corrected_15.csv,තුලදී,තුළ දී,train,openslr,එදා ඇය එම කුටීරය තුලදී නිදාගෙන නැගිටිනකොට
+corrected_15.csv,රටකදී,රටක දී,train,youtube,"අනිවාර්යෙන්ම අර වෙනත් රටකදී අපි එකට වියදම් කරනවා වගේ,"
+corrected_15.csv,සිද්ධියේදී,සිද්ධියේ දී,train,youtube,මේ ඖෂධ මිල දී ගැනීමට මැදිහත් වෙන්නෑ කියන එකේ තේරුම ඕක. කෙහෙළියගේ සිද්ධියේදී වුණේ ඒ වෙලාවේ තිබුණු කොරෝනා වසංගතය එක්ක ආපු හදිසි ආපදා තත්ත්වය පාවිච්චි කරලා
+corrected_15.csv,කාලෙකදී,කාලෙක දී,train,youtube,අන්න එතැන දී දැන් මට මතකයි 2015 වගේ කාලෙකදී පාර්ලිමේන්තුව තුළ විපක්ෂය තුළ
+corrected_15.csv,ලඟදී,ළඟ දී,validation,bizbrains,කතා කරගෙන ගියා. මොකද personal loan wedding ගන්නත් පුළුවන් ඉතින්. අවුලක් නෑ. මං ඉතින් කතා කරගෙන ගියා. මේ දෙන්නම ලඟදී
+corrected_15.csv,එකේදී,එකේ දී,validation,bizbrains,එතකොට ඒක technical analysis එකේදී ඔයාට බලන්න පුළුවන් resistance level කියලා එකක් තියෙනවා මේ වචන පොඩ්ඩ්ක හුරු කරගන්න මේ වචන මේ මම
+corrected_15.csv,කොතැනදී,කොතැන දී,validation,bizbrains,"start කරන්නේ කොතැනදී ද, emergency fund එක emergency fund එක අපි කිව්වා මාස හතර ඉඳලා හය දක්වා වන living"
+corrected_15.csv,තුලදී,තුළ දී,validation,openslr,එක් දිනක් තුලදී මහ කැලයක් හෙලිකර
+corrected_15.csv,පාසලේදී,පාසලේ දී,validation,openslr,පාසලේදී රඟපාලා තියෙනවා
+corrected_15.csv,ගුවන්තොටුපොළේදී,ගුවන්තොටුපොළේ දී,validation,openslr,ගුවන්තොටුපොළේදී මැවිලා පේනවා.
+corrected_15.csv,අනුරාධපුරයේදී,අනුරාධපුරයේ දී,validation,openslr,අනුරාධපුරයේදී කර උළු සෙවිලි කර
+corrected_15.csv,ස්ථානයකදී,ස්ථානයක දී,test,linga,එක් ස්ථානයකදී වසරකට
+corrected_15.csv,තැන්වලදී,තැන්වල දී,test,youtube,කරගෙන යද්දි හැමවෙලේම හිතෙනවා. කොහොමහරි මොකක් හරි කියලා. මේක technology කියලා අපි යනවා. සමහර තැන්වලදී
+corrected_15.csv,එකේදී,එකේ දී,test,bizbrains,fundamental analysis එකේදී රවී අපිට අවශ්‍ය වෙනවා share එකේ එතකොට වෙන්නේ අර පොඩ්ඩක් අර analysis අර financial knowledge එක පොඩ්ඩක් ඕන වෙනවා.
+corrected_15.csv,තුලදී,තුළ දී,test,openslr,සිදුවන්නේ සූර්ය හරය තුලදී පමණයි.
+corrected_15.csv,භූමියතුලදී,භූමිය තුළ දී,test,openslr,මේ ආශ්‍රම භූමියතුලදී ඉවතලන්නේ

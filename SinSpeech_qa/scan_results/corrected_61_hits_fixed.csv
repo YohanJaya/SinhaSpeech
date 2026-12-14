@@ -1,0 +1,289 @@
+rule_file,original_word,corrected_word,split,source_dataset,transcript
+corrected_61.csv,නොවේ,නො වේ,train,openslr,අමුතු දෙයක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,අද ඊයේ සිදු වන දෙයක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,අමරදේව යනු දුමීගේ මචං නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,පුදුමයක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,වාසනාවට නොවේ ද
+corrected_61.csv,නොවේ,නො වේ,train,openslr,නම් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,බාහිරින් ඉගෙනගත් දැනුම පිළිගත් නිසා නොවේ ද?
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ඇත්ත වශයෙන් ම පවතින පොලී අනුපාත නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ගමින් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ගෙදර යාම නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,මියගිය ස්ථානය නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,හඳුනා ගැනීම වැරදි නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,වස්තුවක් පමණක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,දීමනා මිස පින් දීමක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ආපත්ති නොවේ ම ය
+corrected_61.csv,නොවේ,නො වේ,train,openslr,යමක් විකිණීම හෝ මිල දී ගැනීම නොවේ
+corrected_61.csv,පස්වරුවේ,පස්වරුවේ,train,youtube,මේ අතර මාතලේ දිස්ත්‍රික්කයටත් අද පස්වරුවේ දැඩි වර් ෂාපතනයක් ඇද හැලුනා
+corrected_61.csv,නොවේ,නො වේ,train,openslr,එතරම් සුබදායක නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,අපහාස පිණිස ලියවුණු දේ නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ආපත්ති නොවේ ම ය
+corrected_61.csv,නොවේ,නො වේ,train,openslr,දැන සිටිය යුතු නොවේ ද?
+corrected_61.csv,නොවේ,නො වේ,train,openslr,එය එතරම් පුදුම වන්නට දෙයක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,කෙනෙක්ට හදුනාගැනීමට අපහසු නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,අන් කිසිවකුට නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,වෙළඳාම නොවේ
+corrected_61.csv,ඇමෙරිකාවේ,ඇමෙරිකාවේ,train,openslr,ඒක නිසා ඇමෙරිකාවේ ම ඉන්න දෙන්න කියලා
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ඉන් එකක් වත් සාර්ථක නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,මේවා නිතියට හෝ විද්‍යාවට එකඟ නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,රහතන් වහන්සේ නමක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,නම් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ඔන්න මම හිතලා නම් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,නොවේ ද ඔබ රෝගී වුයේ?
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ආශ්‍රයට සුදුසු අය නොවේ
+corrected_61.csv,තත්ත්වේ,තත්ත්වේ,train,bizbrains,"ඔය වගේ දේවලට මම සමහර වෙලාවට බලෙන් යනවා. බලෙන් ගිහිල්ලා මගේ card මිටිය මගේ අතේ තියෙනවා. Card මිටිය අරන් ගිහිල්ලා, I'm so and so මම මෙයා මම represent කරන්නේ මේ කොම්පැනිය, අපි කරන service මේකයි, ඔබතුමා කොහොමද මේ දවස්වල තත්ත්වේ ඒම කියලා අපි කතාවක් පටන් ගන්නවා. කතාව පටන් ගන්නකොට 80 ක් විතර කට්ටිය ඔයත් එක්ක පෙරළා කතාවට එනවා."
+corrected_61.csv,නොවේ,නො වේ,train,openslr,නැවත නාමරූප පහලවීමක් සිදු නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ඔබවත් මාවත් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,පුදුමයක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,වැටෙන වෙලාව් නොවේ ප්‍රශ්නය
+corrected_61.csv,හුදෙකලාවේ,හුදෙකලාවේ,train,openslr,අප අසා තිබෙනවා හුදෙකලාවේ ම
+corrected_61.csv,දියුණුවේ,දියුණුවේ,train,openslr,අනුන්ගේ දියුණුවේ දී පෙරළා සතුටු වෙන්න.
+corrected_61.csv,නොවේ,නො වේ,train,openslr,හවුලේ වැඩවලට හොඳ කාලයක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,මරණ දඬුවම ක්‍රියාත්මක නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,රචකයාගේ අතින් ම වූයේ යැයි සිතීම අපහසු නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,පුදුමයක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,එය එසේ නොවේ යැයි
+corrected_61.csv,උදාවේ,උදාවේ,train,openslr,සිංහල හින්දු අළුත් අවුරුදු උදාවේ දී
+corrected_61.csv,නොවේ,නො වේ,train,openslr,අමරදේව යනු දුමීගේ මචං නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,වෙළඳාම නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,දැඩි ව අපහසුතාවයකට ලක් වීම පුදුමයක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,වැටෙන වෙලාව් නොවේ ප්‍රශ්නය
+corrected_61.csv,ඇමෙරිකාවේ,ඇමෙරිකාවේ,train,bizbrains,"මෙහෙම කිව්වොත් එහෙම, මෙහෙම කියපු නිසා ඇමෙරිකාවේ කොටස් වෙලදපොල කඩාවැටිලා. එහෙම news ඇහිලා තියෙනවනේ. ලංකාවෙත් එහෙම තියෙනවා. මෙන්න මේ decision එක ගත්ත නිසා කොටස් වෙලදපොල ඔන්න ඉහළ යනවා. තේරුමක් නැතත් ඒක උඩ පල්ලෙහා යනවා කියලා එකක් තේරෙනවනේ. එතකොට පුංචි පුංචි දේවල් වලින් පවා හෙල්ලෙන තැනක් මේක."
+corrected_61.csv,නොවේ,නො වේ,train,openslr,පැවසී ම අතිශෝක්තියක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,පිටතින් සිට පහරදීමක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,අප පරාජය වුව නොවේ .
+corrected_61.csv,නොවේ,නො වේ,train,openslr,එය බහුජන මතයට අනුකූල ව පවතින්නක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,අද ඊයේ සිදු වන දෙයක් නොවේ
+corrected_61.csv,හුදෙකලාවේ,හුදෙකලාවේ,train,openslr,අප අසා තිබෙනවා හුදෙකලාවේ ම
+corrected_61.csv,නොවේ,නො වේ,train,openslr,එය ගණිතමය විෂයක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,කෘතියේ ඇති සියල්ල නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ඍෂි යන වචනය ජම්බුද්වීපයට අලූත් වචනයක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,හැම මොහොතේ දී ම නොවේ
+corrected_61.csv,හුදෙකලාවේ,හුදෙකලාවේ,train,openslr,එදා හුදෙකලාවේ ම
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ඇස් නොවේ පොට්ටයි.
+corrected_61.csv,නොවේ,නො වේ,train,openslr,මඩින් ගොඩ සිටින අය නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,මුසල්මානුවන්ගේ බලපෑමක් ගැන සඳහන් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,කුස චරිතය ගොඩ නඟන්නේ එසේ නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ඔප්පු වී තිබෙන සත්‍යය එය නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,මැකිය හැකි ඒවා නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,කුඩා පාඨ නොවේ ද?
+corrected_61.csv,නොවේ,නො වේ,train,openslr,එසේ නොවේ යැයි කීමට
+corrected_61.csv,නොවේ,නො වේ,train,openslr,සිතට පහන් මිහිරක් ඇති නොකරනවාත් නොවේ
+corrected_61.csv,දියුණුවේ,දියුණුවේ,train,openslr,අනුන්ගේ දියුණුවේ දී පෙරළා සතුටු වෙන්න.
+corrected_61.csv,නොවේ,නො වේ,train,openslr,නොවේ ද ඔබ රෝගී වුයේ?
+corrected_61.csv,ගෙව්වේ,ගෙව්වේ,train,linga,නමුත් මාර්ග සංවර්ධන අධිකාරියට කිසිම මුදලක් ගෙව්වේ නැහැ.
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ජනතාව නොවේ මේ අයමය.
+corrected_61.csv,නොවේ,නො වේ,train,openslr,දුගතිය පිණිස නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,හිමි විය යුත්තේ වෙන කාටවත් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,එයාලගේ පවුලේ උදවියට් ලොතරැයියක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,දැඩි ව අපහසුතාවයකට ලක් වීම පුදුමයක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,මරණ දඬුවම ක්‍රියාත්මක නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ඇස් නොවේ පොට්ටයි.
+corrected_61.csv,නොවේ,නො වේ,train,openslr,හැබැයි හිතවතෙක් තෑග්ගට දෙන එකක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,අතලොස්සක් වූ නගර නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,අසාර්ථක බව නොවේ ද මින් ගම්‍ය වන්නේ.
+corrected_61.csv,නොවේ,නො වේ,train,openslr,එකම වාක්‍යයක හෝ සඳහන් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,බුදු බව පැතීමේ මහායානය නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,වෑජඹීම උදෙසා පමණක් ඈටවු කල්ලි නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,එමෙන් ම අපි දකුණු ආසියානු විරෝදින් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ශනි ග්‍රහයා කිසිවිටක පසුබට නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ඔතැන නොවේ අවසාන තැන.
+corrected_61.csv,නොවේ,නො වේ,train,openslr,කළ හැකි දෙයක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ලොකුවෙන එකක් නොවේ නේ තිබුණේ.
+corrected_61.csv,නොවේ,නො වේ,train,openslr,දුගතිය පිණිස නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,උන්වහන්සේ මෑජික්කාරයෙක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,පොහොසතාට අයිති ලක්ෂණයක් නොවේ
+corrected_61.csv,දියුණුවේ,දියුණුවේ,train,openslr,අනුන්ගේ දියුණුවේ දී පෙරළා සතුටු වෙන්න.
+corrected_61.csv,නොවේ,නො වේ,train,openslr,සමස්ත අතවරවල අඩුවක් ද වාර්ථා නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,පරිත්‍යාගශීලී ආදරවන්තයකු නොවේ ය යන්නයි
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ආසියාතික ගෑනුන්ට තරම් නොවේ ය යන්නත් එබන්දක්.
+corrected_61.csv,නොවේ,නො වේ,train,openslr,මේවා හේතු නොවේ යැයි ප්‍රකාශ කළ විට
+corrected_61.csv,නොවේ,නො වේ,train,openslr,එතරම් සුබදායක නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,එසේ නොවේ යැයි කීමට
+corrected_61.csv,නොවේ,නො වේ,train,openslr,අවාසනාවට ඔහු බ්ලොග් කියවන්නෙක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,මේවා හේතු නොවේ යැයි ප්‍රකාශ කළ විට
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ශිෂ්ඨසම්පන්න පිරිසක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,දෘශ්‍යමාන නොවේ යෑයි කී විට
+corrected_61.csv,නොවේ,නො වේ,train,openslr,එය බටහිරින් ආ නිසා නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,සමස්ත අතවරවල අඩුවක් ද වාර්ථා නොවේ
+corrected_61.csv,ක්‍රියාවේ,ක්‍රියාවේ,train,youtube,"සිංහ ධජය නැවත ඔසවලා, ඒ පෙන්නපු අභීත වීර ක්‍රියාවේ පටන්"
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ඔබ කියන දේ නොතේරෙනවා නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,උපකල්පනයක් විතරක්මත් නොවේ බං
+corrected_61.csv,නොවේ,නො වේ,train,openslr,අනතුරේ හෙලීමක් නොවේ ද?
+corrected_61.csv,නොවේ,නො වේ,train,openslr,අද ඊයේ සිදු වන දෙයක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,කෙනෙක්ට හදුනාගැනීමට අපහසු නොවේ
+corrected_61.csv,ඇමෙරිකාවේ,ඇමෙරිකාවේ,train,openslr,ඇමෙරිකාවේ ම සම්ප්‍රදායික අඹ යහළු රටවල් වන
+corrected_61.csv,නොවේ,නො වේ,train,openslr,පොහොසතාට අයිති ලක්ෂණයක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,මැකිය හැකි ඒවා නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,කර්මය නොවේ
+corrected_61.csv,ඇමෙරිකාවේ,ඇමෙරිකාවේ,train,openslr,ඒක නිසා ඇමෙරිකාවේ ම ඉන්න දෙන්න කියලා
+corrected_61.csv,නොවේ,නො වේ,train,openslr,බටහිර රටවල් කිසිසේත් කැමැත්ත දක්වන තත්ත්වයක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ඉන් එකක් වත් සාර්ථක නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ශිෂ්ඨසම්පන්න පිරිසක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ඊට සපුරා සමාන නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,බාහිරින් ඉගෙනගත් දැනුම පිළිගත් නිසා නොවේ ද?
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ඇත්තට ම අද කාලේ යශෝධරාවන් නැතුවා නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ප්‍රාණඝාතය නොවේ ය යන්නය.
+corrected_61.csv,නොවේ,නො වේ,train,openslr,අන් හේතුවක් නිසා නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,විප්ලවයක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ඔප්පු වී තිබෙන සත්‍යය එය නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,පක්ෂග්‍රාහී ක්‍රමයකට අයත් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,එය බටහිරින් ආ නිසා නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,මා වසන්ත ලියනගේ මිස වසන්ත ප්‍රිලයදර්ශන නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,මේවා නිතියට හෝ විද්‍යාවට එකඟ නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,කවර හෝ දියුණුවක් අත් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,බුදු බව පැතීමේ මහායානය නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,හිමි විය යුත්තේ වෙන කාටවත් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,මැජික් කාරයෙක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,එමෙන් ම අපි දකුණු ආසියානු විරෝදින් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,බුදුරදුන්ගේ එකදු ලංකාගමනක් ගැන පෙළ දහමේ සඳහන් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ඔප්පු වී තිබෙන සත්‍යය එය නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,අත පය හෝ වෙන කිසිවක් අනන්‍යතාවයට අදාළ නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,සිතට පහන් මිහිරක් ඇති නොකරනවාත් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,දඟයෝ මක්කම වෙළඳ ස්ථානයක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,වාසනාවට නොවේ ද
+corrected_61.csv,නොවේ,නො වේ,train,openslr,මේ මහ පොළොවේ සිටින වාසනාවන්ත ම තැනැත්තිය මා නොවේ ද කියා සිතුවා.
+corrected_61.csv,නොවේ,නො වේ,train,openslr,අච්චුව දිහා බලලා නොවේ කියන හැඟිම්
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ඔප්පු වී තිබෙන සත්‍යය එය නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,මඩින් ගොඩ සිටින අය නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,මම කිව්වේ ඉංජිනේරුවෝ ගැන නොවේ
+corrected_61.csv,ඇමෙරිකාවේ,ඇමෙරිකාවේ,train,openslr,ඒක නිසා ඇමෙරිකාවේ ම ඉන්න දෙන්න කියලා
+corrected_61.csv,නොවේ,නො වේ,train,openslr,සිනමා තුළ රැඟූ නළුවා බව කිව යුතු නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ඒත් ඒ මා නොවේ යේස්
+corrected_61.csv,නොවේ,නො වේ,train,openslr,අන් හේතුවක් නිසා නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,පුදුමයක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,අද ඊයේ සිදු වන දෙයක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,අවාසනාවට ඔහු බ්ලොග් කියවන්නෙක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,අර්ථකථනය කර ඇත්තේ මරණ පරික්ෂකවත් දෙමාපියන්වත් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,අවබෝධයෙන් නොවේ ය කියන කාරණාව යි.
+corrected_61.csv,නොවේ,නො වේ,train,openslr,එසේ නොවේ යැයි කීමට
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ජනතාව නොවේ මේ අයමය.
+corrected_61.csv,නොවේ,නො වේ,train,openslr,කෙනෙක්ට හදුනාගැනීමට අපහසු නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ඉතින් උන්ට රනිල් වහ කදුරු වීම පුදුමයක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,මූල්‍ය සාධකය පමණක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,මෙම දේවාල භූමියේ අලූත් දෙයක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,කෘතියේ ඇති සියල්ල නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,මියගිය ස්ථානය නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,අද ඊයේ සිදු වන දෙයක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,නොවේ ද ඔබ රෝගී වුයේ?
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ඔප්පු වී තිබෙන සත්‍යය එය නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ඉතා වාසි සහගත බව කිව යුතු නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,අසාර්ථක බව නොවේ ද මින් ගම්‍ය වන්නේ.
+corrected_61.csv,නොවේ,නො වේ,train,openslr,මියගිය ස්ථානය නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,තමන්ගේ ලෙඩ රෝග විතරක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ඇන මුරිච්චි තද කිරීමේ හැකියාව නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ඇත්ත වශයෙන් ම පවතින පොලී අනුපාත නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,රචකයාගේ අතින් ම වූයේ යැයි සිතීම අපහසු නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ඊට සපුරා සමාන නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,දඟයෝ මක්කම වෙළඳ ස්ථානයක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,පුරුෂයාගේ වහළියක් නොවේ බිරිඳ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ස්වාමින් වහන්සේ මිස වෙන කෙනෙක් සමත් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,බටහිර රටවල් කිසිසේත් කැමැත්ත දක්වන තත්ත්වයක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ආසියාතික ගෑනුන්ට තරම් නොවේ ය යන්නත් එබන්දක්.
+corrected_61.csv,නොවේ,නො වේ,train,openslr,යන මාවතේ ම නොවේ නම්
+corrected_61.csv,නොවේ,නො වේ,train,openslr,පොහොසතාට අයිති ලක්ෂණයක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,අනතුරේ හෙලීමක් නොවේ ද?
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ජනතාව එසේ කල්පනා කිරිම එක් අතකින් වරදක් ද නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,කවර හෝ දියුණුවක් අත් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,හිමි විය යුත්තේ වෙන කාටවත් නොවේ
+corrected_61.csv,පස්වරුවේ,පස්වරුවේ,train,openslr,ඊයේ පස්වරුවේ ම මහේස්ත්‍රාත්වරයාගේ නියෝග අනුව
+corrected_61.csv,නොවේ,නො වේ,train,openslr,විප්ලවයක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ඉතින් මචන් ලක්ෂයක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,එය බටහිරින් ආ නිසා නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,උදා වී නැත්තේ නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,මේවා නිතියට හෝ විද්‍යාවට එකඟ නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,එතරම් සුබදායක නොවේ
+corrected_61.csv,උදාවේ,උදාවේ,train,openslr,සිංහල හින්දු අළුත් අවුරුදු උදාවේ දී
+corrected_61.csv,නොවේ,නො වේ,train,openslr,එය එතරම් පුදුම වන්නට දෙයක් නොවේ
+corrected_61.csv,හුදෙකලාවේ,හුදෙකලාවේ,train,openslr,හුදෙකලාවේ බණ භාවනා කිරීම පිණිස කණ්ඩායම් වශයෙන් චාරිකාවේ වඩිනවා.
+corrected_61.csv,නොවේ,නො වේ,train,openslr,රහසක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ඔබවත් මාවත් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,කුඩා පාඨ නොවේ ද?
+corrected_61.csv,හුදෙකලාවේ,හුදෙකලාවේ,train,openslr,හුදෙකලාවේ ම ය
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ආශ්‍රයට සුදුසු අය නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,මැකිය හැකි ඒවා නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,රචකයාගේ අතින් ම වූයේ යැයි සිතීම අපහසු නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,අවාසනාවට ඔහු බ්ලොග් කියවන්නෙක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,දෘශ්‍යමාන නොවේ යෑයි කී විට
+corrected_61.csv,හුදෙකලාවේ,හුදෙකලාවේ,train,openslr,හුදෙකලාවේ ම ය
+corrected_61.csv,නොවේ,නො වේ,train,openslr,කිව යුතු නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,දීනකමට වඩා යමක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,උපකල්පනයක් විතරක්මත් නොවේ බං
+corrected_61.csv,නොවේ,නො වේ,train,openslr,දැඩි ව අපහසුතාවයකට ලක් වීම පුදුමයක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,පුදුමයක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ඉතින් මචන් ලක්ෂයක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,හවුලේ වැඩවලට හොඳ කාලයක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,කකා එහි ගෞරවය ලබා ගැනීමේ නිස්සකු නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,පෙනී සිටින්නේ භික්‍ෂුත්වය වෙනුවෙන් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,අත පය හෝ වෙන කිසිවක් අනන්‍යතාවයට අදාළ නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,කාලෝචිත නොවේ යැයි මගේ හැගීමයි
+corrected_61.csv,ඉසව්වේ,ඉසව්වේ,train,youtube,2020 ටෝකියෝ පැරාලිම්පික් ක්‍රීඩා උළෙලේ දී එම ඉසව්වේ ම ලක් මාතාව රනින් බැබළවීමට දිනේශ්ට හැකියාවක් ලැබුණා
+corrected_61.csv,නොවේ,නො වේ,train,openslr,පොහොසතාට අයිති ලක්ෂණයක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,ශිෂ්ඨසම්පන්න පිරිසක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,මේවා හේතු නොවේ යැයි ප්‍රකාශ කළ විට
+corrected_61.csv,නොවේ,නො වේ,train,openslr,එසේ නොවේ යැයි කීමට
+corrected_61.csv,නොවේ,නො වේ,train,openslr,සෑම් විජේසිංහ මහතා ගැන නොවේ
+corrected_61.csv,හුදෙකලාවේ,හුදෙකලාවේ,train,openslr,හුදෙකලාවේ බණ භාවනා කිරීම පිණිස කණ්ඩායම් වශයෙන් චාරිකාවේ වඩිනවා.
+corrected_61.csv,හුදෙකලාවේ,හුදෙකලාවේ,train,openslr,හුදෙකලාවේ ම ය
+corrected_61.csv,හුදෙකලාවේ,හුදෙකලාවේ,train,openslr,හුදෙකලාවේ ම ය
+corrected_61.csv,නොවේ,නො වේ,train,openslr,වස්තුවක් පමණක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,භෞතිකවාදය වගේ ගම්භීර දහමක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,රහතන් වහන්සේ නමක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,train,openslr,එය එතරම් පුදුම වන්නට දෙයක් නොවේ
+corrected_61.csv,ඉගැන්නුවේ,ඉගැන්නුවේ,validation,youtube,ඒ දහම දර්ශනය තමයි පින්වතුනි මං මුළු ලංකාවට ලෝකෙටම ඉගැන්නුවේ
+corrected_61.csv,නොවේ,නො වේ,validation,openslr,විමර්ශනය කිරීම අරුමයක් ද නොවේ
+corrected_61.csv,නොවේ,නො වේ,validation,openslr,පීඩිත පොදු ජනතාවගේ සදාචාරය නොවේ
+corrected_61.csv,නොවේ,නො වේ,validation,openslr,මෙහි අදහස රාජ්‍ය පාලකයකු ජනතාවට දන් දීම නොවේ
+corrected_61.csv,නොවේ,නො වේ,validation,openslr,කාර්යාලීය අවශ්‍යථා සලකා බලා නොවේ
+corrected_61.csv,නොවේ,නො වේ,validation,openslr,දිගට ම කරන විට එපා නොවේ ද
+corrected_61.csv,නොවේ,නො වේ,validation,openslr,එසේ නොවේ යැයි ප්‍රකාශ කිරීමට
+corrected_61.csv,නොවේ,නො වේ,validation,openslr,එය ජනතා විමුක්ති පෙරමුණට පමණක් හිමි වූවක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,validation,openslr,යම් සිද්ධියක් සිදු නොවේ ය
+corrected_61.csv,නොවේ,නො වේ,validation,openslr,අපි උනන්දු විය යුතු නොවේ ද?
+corrected_61.csv,නොවේ,නො වේ,validation,openslr,අදටත් පැහැදිලි නොවේ
+corrected_61.csv,නොවේ,නො වේ,validation,openslr,එසේ නොවේ නම්
+corrected_61.csv,හුදෙකලාවේ,හුදෙකලාවේ,validation,openslr,හුදෙකලාවේ ම ආර්ය සත්‍ය
+corrected_61.csv,නොවේ,නො වේ,validation,openslr,වෙනස් කිරීමේ මානසිකත්වයක නොවේ ඉන්නේ.
+corrected_61.csv,නොවේ,නො වේ,validation,openslr,කවියේ අනුභූතිය එසවීම නොවේ
+corrected_61.csv,නොවේ,නො වේ,validation,openslr,හකුලා දැක්විය හැකි නව එළඹුමක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,validation,openslr,ලැබීමේ අයිතිවාසිකම නොවේ
+corrected_61.csv,නොවේ,නො වේ,validation,openslr,ඓතිහාසිකත්වය පිළිබඳ සැක සංකා ඉපදවීමට බාධාවක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,validation,openslr,ඍණාත්මක ව ඇසූ ඒවා නොවේ
+corrected_61.csv,නොවේ,නො වේ,validation,openslr,ප්‍රකාශය නිවැරදි නොවේ
+corrected_61.csv,නොවේ,නො වේ,validation,openslr,හකුලා දැක්විය හැකි නව එළඹුමක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,validation,openslr,විරූපි පුද්ගලයාගේ ජීවිතය අවුල් නොවේ
+corrected_61.csv,නොවේ,නො වේ,validation,openslr,කකාට පැරාගෙ කියමන නොතේරුණා නොවේ
+corrected_61.csv,නොවේ,නො වේ,test,openslr,ඊනියා කෘතීම බුද්ධියක් නිසා නොවේ
+corrected_61.csv,නොවේ,නො වේ,test,openslr,නම් වැදගත් නොවේ
+corrected_61.csv,නොවේ,නො වේ,test,openslr,ගණිකා නිවාසයක දොරේ නොවේ නේද?
+corrected_61.csv,නොවේ,නො වේ,test,openslr,අනුරුද්ධිකා ආදරය කිසිදා ආබාධිත නොවේ
+corrected_61.csv,නොවේ,නො වේ,test,openslr,බුදු දහම එසේ නොවේ
+corrected_61.csv,නොවේ,නො වේ,test,openslr,එය හරවත් නොවේ
+corrected_61.csv,නොවේ,නො වේ,test,openslr,ඔහුගේ නිර්මාණ වටිනාකමින් අඩු නොවේ
+corrected_61.csv,නොවේ,නො වේ,test,openslr,කතා කරන්නේ පොලීසිය හෝ පොලිස්පති නොවේ
+corrected_61.csv,නොවේ,නො වේ,test,openslr,මෙසේ නොවේ ය ආදී වශයෙන්
+corrected_61.csv,නොවේ,නො වේ,test,openslr,එතරම් අදාළ නොවේ
+corrected_61.csv,නොවේ,නො වේ,test,openslr,කිමිදීම බව නොවේ ද?
+corrected_61.csv,නොවේ,නො වේ,test,openslr,පසුපස හඹායෑම නොවේ
+corrected_61.csv,නොවේ,නො වේ,test,openslr,මේ නව නීතිය අදාළ නොවේ
+corrected_61.csv,නොවේ,නො වේ,test,openslr,අපට කිසිසේත් ම අමුතු එකක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,test,openslr,වෙනත් ක්‍රමයකට නොවේ
+corrected_61.csv,නොවේ,නො වේ,test,openslr,ඇගේ මතයට එකඟ නොවේ නම්
+corrected_61.csv,නොවේ,නො වේ,test,openslr,එම සිසු විරුවන් සැමරීමට නොවේ
+corrected_61.csv,නොවේ,නො වේ,test,openslr,දහසකුත් දරුවන් නිසා නොවේ නේද?
+corrected_61.csv,නොවේ,නො වේ,test,openslr,කාගේ හෝ හිතට ආපු පළියට ම නොවේ
+corrected_61.csv,නොවේ,නො වේ,test,openslr,ළමා අතවර හා දූෂණ තත්වයන් බව රහසක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,test,openslr,තොරතුරු පළ නොවේ
+corrected_61.csv,නොවේ,නො වේ,test,openslr,සිනමා පටය නරඹන කිසිවෙකුට අසීරු නොවේ
+corrected_61.csv,නොවේ,නො වේ,test,openslr,නම් උසස් නොවේ
+corrected_61.csv,නොවේ,නො වේ,test,openslr,අද තියන තත්ත්වය එක රැයකින් පහළ වුණ දෙයක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,test,openslr,එබැවින් කර්ම ද රැස් නොවේ
+corrected_61.csv,නොවේ,නො වේ,test,openslr,යන තත්වයකට පත් නොවේ යැයි
+corrected_61.csv,නොවේ,නො වේ,test,openslr,මධ්‍යගත නොවේ ද?
+corrected_61.csv,නොවේ,නො වේ,test,openslr,වපසරිය විමසීම ද වරදක් නොවේ
+corrected_61.csv,නොවේ,නො වේ,test,openslr,අතීතය යනු ම වර්තමානයේ සින්නක්කර හිමිකරු නොවේ ද?
+corrected_61.csv,නොවේ,නො වේ,test,openslr,දුක් කරදර නිසා පීඩාවට පත් නොවේ
+corrected_61.csv,නොවේ,නො වේ,test,openslr,ඔබට මේ ප්‍රශ්නකට පිළිතුරු දිය හැකි නොවේ ද
+corrected_61.csv,නොවේ,නො වේ,test,openslr,මගේ විනිශ්චය දීමට ද නොවේ
+corrected_61.csv,නොවේ,නො වේ,test,openslr,බලාපොරොතු වන්නේ එය නොවේ

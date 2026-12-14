@@ -1,0 +1,5 @@
+rule_file,original_word,corrected_word,split,source_dataset,transcript
+corrected_67.csv,හේතුවුනේ,හේතු වුණේ,train,openslr,එයට හේතුවුනේ අප මිතුරන්
+corrected_67.csv,අහුවුනේ,අහු වුණේ,train,openslr,එක වසර හොඳ වෙලාවට දුරියන් ගෙඩි කාටවත් අහුවුනේ නැත්තේ
+corrected_67.csv,අහුවුනේ,අහු වුණේ,train,openslr,එක වසර හොඳ වෙලාවට දුරියන් ගෙඩි කාටවත් අහුවුනේ නැත්තේ
+corrected_67.csv,අහුවුනේ,අහු වුණේ,train,openslr,එක වසර හොඳ වෙලාවට දුරියන් ගෙඩි කාටවත් අහුවුනේ නැත්තේ

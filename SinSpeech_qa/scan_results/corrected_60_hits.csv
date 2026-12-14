@@ -1,0 +1,4 @@
+rule_file,original_word,corrected_word,split,source_dataset,transcript
+corrected_60.csv,අනුගතවූ,අනුගත වූ,train,linga,සම්බුදු දහම හා අනුගතවූ මනෝවිද්‍යාව පිළිබඳ පුළුල් විග්‍රහයක්
+corrected_60.csv,කැඳවූ,කැඳ වූ,train,youtube,ජන බලය සාමූහිකයේ අද කැඳවූ මාධ්‍ය හමුවකදී මෙම ඖෂධ සිද්ධිය සම්බන්ධයෙන් අදහස් පළවුණා
+corrected_60.csv,ලාමකවූ,ලාමක වූ,validation,linga,කථාව කියන්නාහු ලාමකවූ ධර්මයට බැසගන්නාහු

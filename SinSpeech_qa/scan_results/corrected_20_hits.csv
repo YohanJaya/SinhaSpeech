@@ -1,0 +1,263 @@
+rule_file,original_word,corrected_word,split,source_dataset,transcript
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,මොකද රූපවාහිනියට මූණ දාගන්නවා කියලා නෑනේ ඉඳලා හිටලාවත්.
+corrected_20.csv,බෑනේ,බෑ නේ,train,openslr,අහක බලන්න බෑනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,අවුලක් නෑනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,මට මේක බැලුවද කියලා මතක නෑනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,youtube,අපි අයිත් ආයේ නුවරඑළියෙ එයිද් දන් නෑනේ ඉතින් මං vlog එකක් කරනවා.නැද්ද කියලා අයියා එන්ඩ වෙනව නේ
+corrected_20.csv,නැහැනේ,නැහැ නේ,train,openslr,අමුතුවෙන් කියන්න ඕන නැහැනේ බොක්කට ම වදිනව.
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,උඩින් පාත් වෙන්නේ නෑනේ බං.
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,මේකෙන් කියවෙන්නේ නෑනේ
+corrected_20.csv,නැහැනේ,නැහැ නේ,train,openslr,තාම කිව්වේ නැහැනේ
+corrected_20.csv,හේතුවුනේ,හේතු වුණේ,train,openslr,එයට හේතුවුනේ අප මිතුරන්
+corrected_20.csv,ක්‍රියාකරන්නේ,ක්‍රියා කරන්නේ,train,openslr,අවංක චේතනාවෙන් ක්‍රියාකරන්නේ නම්
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,දෙන්නේ නෑනේ දොස්තරලා
+corrected_20.csv,නැහැනේ,නැහැ නේ,train,openslr,පාරේ දී ගැහෙව්වේ නැහැනේ
+corrected_20.csv,නැහැනේ,නැහැ නේ,train,openslr,අමුතුවෙන් කියන්න ඕන නැහැනේ බොක්කට ම වදිනව.
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,ඕකේ අපට වාහන නෑනේ
+corrected_20.csv,ක්‍රියාකරන්නේ,ක්‍රියා කරන්නේ,train,openslr,ඔවුන් ක්‍රියාකරන්නේ මන්දගාමීවය.
+corrected_20.csv,අහුවුනේ,අහු වුණේ,train,openslr,එක වසර හොඳ වෙලාවට දුරියන් ගෙඩි කාටවත් අහුවුනේ නැත්තේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,තීරණය කළත් ඒකේ වැරැද්දක් ඇත්තේ නෑනේ
+corrected_20.csv,නැහැනේ,නැහැ නේ,train,openslr,තාම කිව්වේ නැහැනේ
+corrected_20.csv,කරලානේ,කරලා නේ,train,youtube,හරි මම දැන් data off කරලානේ තියෙන්නේ ඊළඟට google maps වලට ගිහිල්ලා මට යන්න අවශ්‍ය කරන location එක දාගන්න ඕන
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,කීවෙ නෑනේ පංච ඉන්ද්‍රීයවලට
+corrected_20.csv,කියලනේ,කියල නේ,train,youtube,attention is all you need කියලනේ තිබුනේ. Attention mechanism එක ගැන තමයි ඒ research paper එක පුරාම තිබුණේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,bizbrains,"නැත්තං එපා. අපි ගන්න ඕන රවී මෙහෙමයි, risk ගන්නවා කියලා අපි uncertainty ගන්න ඕන නෑනේ ඒ කියන්නේ මෙන්න මෙහෙමයි uncertainty කියන්නේ"
+corrected_20.csv,උනේ,වුණේ,train,youtube,"නොමඟ යවන්න පුළුවන් ඒ සාක්ෂි. ඒ නිසා, ඒ කියන්නේ අපි දැක්කානේ හෝකන්දර නඩුවේ මොකද උනේ කියන එක. අනිත් එක දැන් මෙච්චර තාක්ෂණයක් හොයලා දීලා තියෙද්දි"
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,ඉතින් ආයේ අමුතුවෙන් කියන්න ඕන නෑනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,youtube,ඒ වෙද්දි මගේ lunch එක ආව. ඕගොල්ලො දන්නවනේ riders ල ගොඩක් වෙලා ඉන්නේ නෑනේ නවත්තගෙන
+corrected_20.csv,දන්නවනේ,දන්නවා නේ,train,youtube,ඒ වෙද්දි මගේ lunch එක ආව. ඕගොල්ලො දන්නවනේ riders ල ගොඩක් වෙලා ඉන්නේ නෑනේ නවත්තගෙන
+corrected_20.csv,තියෙනවනේ,තියෙනව නේ,train,openslr,යන්ත්‍ර මන්ත්‍ර ගැන අහලා තියෙනවනේ
+corrected_20.csv,දන්නවනේ,දන්නව නේ,train,openslr,අපි දන්නවනේ
+corrected_20.csv,නෙමෙයිනේ,නෙමෙයි නේ,train,openslr,එකට කෑවත් බොක්ක වෙනස් කියන්නේ කටකහනවට නෙමෙයිනේ
+corrected_20.csv,නැහැනේ,නැහැ නේ,train,openslr,අපහාස රන්නෙ නැහැනේ
+corrected_20.csv,නැහැනේ,නැහැ නේ,train,openslr,අපි ඔය මොනවත් ම හිතු වේ නැහැනේ
+corrected_20.csv,තියෙනවනේ,තියෙනව නේ,train,linga,යන්ත්‍ර මන්ත්‍ර ගැන අහලා තියෙනවනේ
+corrected_20.csv,උනේ,වුණේ,train,linga,ඕක විතරක් හොද උනේ කොහොමද?
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,වැඩක් නෑනේ නොදියුණු නම්.
+corrected_20.csv,නැහැනේ,නැහැ නේ,train,openslr,මොකද දුර ඉලක්ක දීලා වැඩක් නැහැනේ
+corrected_20.csv,නැහැනේ,නැහැ නේ,train,openslr,කියන්න අවශ්‍යය නැහැනේ
+corrected_20.csv,නැහැනේ,නැහැ නේ,train,openslr,හැමදාම වැරදෙන්නේ නැහැනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,bizbrains,"අපි ඒ පැත්තේ නේ. දැන් ඒගොල්ලෝ සමහර වෙලාවට මට කියන එකක් තමයි, මචං ඕවා මොනවද. මෙවා NPV දාලා IRR දාලා බැලුවහම මචං මේකේ මේකක් නෑනේ කියලා."
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,ඔතන අමුතු කතන්දරයක් නෑනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,ඒත් එහෙම කරලා තේරුමක් නෑනේ
+corrected_20.csv,නැහැනේ,නැහැ නේ,train,bizbrains,"Information එක එනවා. මේක case එකක් කියලා information එක එනවා. දැන් රට ඉද්දි ඒ information එක එන්නේ නැහැනේ ගොඩක් වෙලාවට. ඒ කියන්නේ Facebook එකෙන් අරෙන් මෙහෙන් දැක්කොත් විතරයි. එතකොට අර එහෙම ප්‍රශ්නයක් තියනවා නම් දන්නේ නෑ ගොඩක් අය. එතකොට මේ මට ඇවිල්ලා පමණක් කට්ටිය කියලා තියනවා ""මම මෙන්න මේ account එකකට සල්ලි දැම්මා. මේක නවත්තගන්න පුලුවන්"" ඒ කියන්නේ මේක ඒ පැත්තෙන් withdraw කරන එක නවත්තන්න පුළුවන්."
+corrected_20.csv,කරනවනේ,කරනව නේ,train,openslr,කටු කන බලු රැළ රෙද්දෙ එල්ලිලා බාධා කරනවනේ
+corrected_20.csv,උනේ,වුණේ,train,bizbrains,Singapore වල ඉන්න දැන් ලංකාවේ ඉන්න එක්කෙනෙක් හම්බෙච්ච වෙලාවේ ඇහුව මචන් සිංගප්පුරුව කොහොමද මේ level එකට කොහොමද grow උනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,ඇඟට දැනෙන්නේ නෑනේ ද?
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,සිතියමේ පෙන්නන්නේ නෑනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,ඔතන අමුතු කතන්දරයක් නෑනේ
+corrected_20.csv,දන්නවනේ,දන්නව නේ,train,youtube,ඒගොල්ලෝ prove කරලා පෙන්නුවා පිරිසුදු තර්කයෙන් logically කරන්න පුළුවන් වැඩ කම්පියුටරයට කරන්න පුළුවන්. අපි දන්නවනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,අමුතුවෙන් කියන්න ඕනේ නෑනේ
+corrected_20.csv,නැහැනේ,නැහැ නේ,train,openslr,කෝ මම එහෙම දෙයක් කියලා නැහැනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,එහෙම දැක්කේ නෑනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,කීවෙ නෑනේ පංච ඉන්ද්‍රීයවලට
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,කොපියට මැච් වෙන්නේ නෑනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,ආයේ ඉතින් අමුතුවෙන් කියන්න ඕනි නෑනේ
+corrected_20.csv,තියෙනවානේ,තියෙනවා නේ,train,bizbrains,බැලුවහමත් එහෙම තියෙනවානේ මම ගමෙන් ආවේ රුපියල් 100ක් අරගෙන. ඇවිල්ලා ගහපු මගේ business එක මේක. ගහපු ගේම
+corrected_20.csv,තියනවනේ,තියනව නේ,train,openslr,අර කියමනක් තියනවනේ
+corrected_20.csv,අහුවුනේ,අහු වුණේ,train,openslr,එක වසර හොඳ වෙලාවට දුරියන් ගෙඩි කාටවත් අහුවුනේ නැත්තේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,youtube,ජනාධිපති අපේක්ෂකය විදියට නාමල් රාජපක්ෂ නම් කරද්දි ඔබතුමා පැහැදිලි විරෝධයක් දැක්කුවද නෑ මං එතන හිටියේ නෑනේ
+corrected_20.csv,නැහැනේ,නැහැ නේ,train,openslr,මැති ඇමති වරුන්ට කුට්ටියක් කන්න විදිහක් නැහැනේ
+corrected_20.csv,තියෙනවනේ,තියෙනව නේ,train,youtube,problem එකට solotion ඒවා AI tools වලට මං කිව්වේ cognitive behaviour cognitive tools තියෙනවනේ දැන් අපිට
+corrected_20.csv,නැහැනේ,නැහැ නේ,train,openslr,බස් එළවන කට්ටිය මෙහෙ නැහැනේ
+corrected_20.csv,තියෙනවනේ,තියෙනව නේ,train,youtube,හේතුව තමයි අර මිලි මීටර් දෙක අඩු කරන්න යද්දි එන ඉංජිනේරු අභියෝග තියෙනවනේ එ කියන්නේ අපි අර කලින් කතා කරපු thermal management battery density camera optics වගෙ ප්‍රශ්න
+corrected_20.csv,දැනුවත්වනේ,දැනුවත්ව නේ,train,youtube,පක්ෂ ප්‍රශ්නයක් නෙවෙයි. ඒක ඒ පුද්ගලයාට අදාළ කරුණක්. නෑ දමිතාගෙත් නම කපලා තිබුනා. සජිත් මහත්තයා දැනුවත්වනේ
+corrected_20.csv,කරනවනේ,කරනව නේ,train,bizbrains,"මෙච්චර ආයෝජන සැලසුම් තියෙන රටේ,රවී අපි වෙනම episode එකක් කරනවනේ රට ඉන්න අයට කොහොමද, අපි බලමු ඊළඟ episode එකේ අපි කතා කරමු"
+corrected_20.csv,කරනවනේ,කරනව නේ,train,openslr,හොරු ඉතිං ඕනමජාතියෙ හොරකමක් කරනවනේ
+corrected_20.csv,උනේ,වුණේ,train,linga,හම්බ උනේ නෑලූ.
+corrected_20.csv,ආසයිනේ,ආසයි නේ,train,youtube,"පොඩියට කඩනවා නෑ කියන්න නෙමේ, අපිත් පුළුවන් පැත්ත බලමු. අපි දැන් හරි ආසයිනේ නෑ කියලා අපි වාඩිවෙලා ඉන්න හරි ආසයි.අයියෝ බෑ බෑ"
+corrected_20.csv,වැරැද්දක්නේ,වැරැද්දක් නේ,train,openslr,ඔයාත් වැරැද්දක්නේ කරලා තියෙන්නේ නේද?
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,නමුත් බෞද්ධයො නෑනේ
+corrected_20.csv,ක්‍රියාකරන්නේ,ක්‍රියා කරන්නේ,train,openslr,ඔවුන් ක්‍රියාකරන්නේ මන්දගාමීවය.
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,වෙන් කරලා තිබ්බේ නෑනේ
+corrected_20.csv,ක්‍රියාකරන්නේ,ක්‍රියා කරන්නේ,train,youtube,එන්සයිම තමයි ක්‍රියාකරන්නේ උත්ප්‍රේරක හැටියට. මේ ජෛව රසායනික ප්‍රතික්‍රියා උත්ප්‍රේරණය කිරීම සදහා එන්සයිම සහභාගී වෙනවා.
+corrected_20.csv,පේනවනේ,පේනව නේ,train,bizbrains,මාළු විකුණන කඩේ උඩ රතුපාට ඉඩ ඉටි රෙද්දක් ගහන්නේ එතකොට අර ලේ පාට මාළුව ලස්සනට පේනවනේ එතකොටම මාළුව සමහර
+corrected_20.csv,දන්නවනේ,දන්නව නේ,train,youtube,අපි දන්නවනේ අපිට කියන්න ඕන නෑනේ. එතකොට මිලියන 100 ක විතර වෝල්ටීයතාවක් තියෙන අකුණකින්
+corrected_20.csv,නැහැනේ,නැහැ නේ,train,openslr,කෝ මම එහෙම දෙයක් කියලා නැහැනේ
+corrected_20.csv,කරනවනේ,කරනව නේ,train,openslr,කටු කන බලු රැළ රෙද්දෙ එල්ලිලා බාධා කරනවනේ
+corrected_20.csv,දන්නවානේ,දන්නවා නේ,train,youtube,ජෙහාන් ඕක ආණ්ඩුවේ තිබිච්ච ආයතනයක්. ජෙහාන් දන්නවානේ
+corrected_20.csv,දන්නවනේ,දන්නව නේ,train,youtube,මම මේ ගොඩ simplify කරලා කියන්නේ ඕගොල්ලො ඕන්නම් ගිහිල්ලා මේකේ in detail හොයාගන්න දැන් දන්නවනේ ක්‍රම perplexity වලද gemini වලද ගහලා හොයාගන්න පුලුවන්නෙ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,එක මගපල ලාභියෙක් නෑනේ
+corrected_20.csv,නැහැනේ,නැහැ නේ,train,openslr,අපේ රාජකාරියට වේලාවක් නැහැනේ කියමින් සිනාසුනෙමි.
+corrected_20.csv,ක්‍රියාකරන්නේ,ක්‍රියා කරන්නේ,train,openslr,ඉතින් අපි කෙසේද උන්වහන්සෙගේ දහමට අනුව ක්‍රියාකරන්නේ
+corrected_20.csv,නැහැනේ,නැහැ නේ,train,openslr,ටික වැඩ කරන්නේ නැහැනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,youtube,ත්වරණය එන්ඩ එන්ඩ වේගය වැඩි වෙන ත්වරණයක්නේ සහෘදයනි. ඒක අර ආලෝක ස්පන්දයට දැනෙන්නේ නෑනේ
+corrected_20.csv,උනේ,වුණේ,train,youtube,solar වලින් එන energy. ඒ ඔක්කොම හින්දා current වැඩි හින්දා තමයි grid එක unstable උනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,bizbrains,වැඩේ විකිණෙන්නේ නෑනේ ඔයා දන්න කියන සෙල්ලම් ඔක්කොම දාලා හදන product එක ගන්න ඉන්න මිනිස්සුගෙ අතේ ඕකට සල්ලි නැත්තං වැඩක්
+corrected_20.csv,දන්නවනේ,දන්නව නේ,train,youtube,දන්නවනේ මේ දවස්වල මම ආසාවෙන්ම කරන වැඩ වලින් එකක් තමයි dubbing. ඉතින් අදත් ආව episodes පුළුවන් තරම් ප්‍රමාණයක්
+corrected_20.csv,නෑනේ,නෑ නේ,train,youtube,දැන් හරියට මගේ vlog එක වගේ. මම කීයටවත් හිතු වේ නෑනේ අද දවස මෙහෙම ඉවර වෙයි කියලා. මේ වැඩක් කරාමයි.
+corrected_20.csv,කරනවනේ,කරනව නේ,train,openslr,කටු කන බලු රැළ රෙද්දෙ එල්ලිලා බාධා කරනවනේ
+corrected_20.csv,එනවනේ,එනව නේ,train,bizbrains,දැන් ඒ සම්පූර්ණ family එකම කිසිම ප්‍රශ්නයක් නැතුව මේකේ ආදායම එනවනේ මිලියන කීපයක් එනකොට මෙයා ඒ සම්බන්ධව හිතුවෙවත් නෑ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,යාළුවෙක් වෙන්න ඕන නෑනේ
+corrected_20.csv,තියෙනවනේ,තියෙනව නේ,train,bizbrains,FD එකක් property වල invest කරන එකක් ඒ හැමදේටම ඔයාට control එකක් තියෙනවනේ ඒ කියන්නේ
+corrected_20.csv,දන්නවානේ,දන්නවා නේ,train,bizbrains,හදන brand එක පවා නිතර පේන්න ඕන. ඒ කියන්නේ visibility. visibility කියන එක මාර වැදගත්. කොච්චර ලොකුවට brand එක හැදුවත් වැඩක් නෑ ඒක නිතර පෙනුන්නැත්නම් බෑ. ලංකාවේ වුණත් අපි දන්නවානේ
+corrected_20.csv,ක්‍රියාකරන්නේ,ක්‍රියා කරන්නේ,train,openslr,අවංක චේතනාවෙන් ක්‍රියාකරන්නේ නම්
+corrected_20.csv,තියෙනවනේ,තියෙනව නේ,train,bizbrains,ලංකාවේ හොඳ health cover එකක් ඔයාට තියෙන්නම ඕන health කවර් එකේදි critical illness ජීවිතේට එක පාරක් වගේ එන case තියෙනවනේ හැදෙන්න පුළුවන්
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,දෙවැනි නෑනේ මේක
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,දැන් ලොවෙත් නෑනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,දෙන්නේ නෑනේ දොස්තරලා
+corrected_20.csv,ක්‍රියාකරන්නේ,ක්‍රියා කරන්නේ,train,openslr,ඔවුන් ක්‍රියාකරන්නේ මන්දගාමීවය.
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,අඳින්නේ පෙන්නන්න නම් බැලුවට වැරැද්දක් නෑනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,youtube,සතියක් එහෙම නැවතිලා හිටියා එක දිගට. ඉතින් අම්මිත් ආවා තනියට. ඒ කාලේ අපේ ගෙදර බබාලා නෑනේ
+corrected_20.csv,තියෙනවනේ,තියෙනව නේ,train,bizbrains,"අතාරිනවා, ආයේ ඉතින් පරණ පුරුදු බැනලා ඉවර වෙලා, මොන මේවද රටත් හරියන්නේ නෑ right මේ රට 70 වසරක සාපය මොකක්ද තව තියෙනවනේ වචන set එකක් තියෙනවනේ, 2600 ක සාපය 76 වසරක මේක, එහෙම කියලා වැඩේ අතෑරල ඉවර වෙලා මේකත් කරලා අතේ තියෙන සල්ලි ටිකත නැති කරගන්න එක තමයි කරන්නේ. හැබැයි මම හිතන්නේ motivation එකත් එක්කම අපිට තියෙන්න ඕන සියට 90 ක් විතර වැඩිපුර තියෙන්න ඕන"
+corrected_20.csv,එකනේ,එක නේ,train,bizbrains,"ඔයා අරවයි ඉස්සෙල්ලා කියපූ motivation videos වගේ තමයි ඕක, ඒ කියන්නේ motivation video එක කියන්නේ කොහේ හරි ගිහිල්ලා business කරන එකනේ"
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,නෙගෙටිව් රිසල්ට් එකක් එන්නේ නෑනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,ඇටයක්වත් හම්බවෙන්නේ නෑනේ
+corrected_20.csv,නැහැනේ,නැහැ නේ,train,openslr,අද මන් එක නේ නැහැනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,එච්චර ලොකුවට ඇඩ් යන්නේ නෑනේ මචන්.
+corrected_20.csv,නෑනේ,නෑ නේ,train,bizbrains,ඌ කිසිම වෙලාවක වෙන product එකක brand එකක් endorse කරන්නෑ. මොකද ඔයාට ඒවා endorse කරලා ඒවා ඊට පස්සේ ඒ ගොල්ල කරන දේවල් controllable නෑනේ right ඒක හන්දා අනිත් products කොයිවෙලාවකවත්
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,ඇනිමේෂන් නම් අතාරින්නෙ නෑනේ
+corrected_20.csv,කරනවනේ,කරනව නේ,train,openslr,කටු කන බලු රැළ රෙද්දෙ එල්ලිලා බාධා කරනවනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,තාම කවුරුත් ම දන්නේ නෑනේ
+corrected_20.csv,නෙමෙයිනේ,නෙමෙයි නේ,train,openslr,කට කහනවට නෙමෙයිනේ
+corrected_20.csv,දන්නවනේ,දන්නව නේ,train,openslr,එතනින් පස්සේ වෙච්ච හැම දේම ඔයා දන්නවනේ
+corrected_20.csv,නැහැනේ,නැහැ නේ,train,openslr,නිකන්වත් විමසුවේ නැහැනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,youtube,කිසි දේකට බය වෙන්න එපා මල්ලි. මං අර උදෙත් කතා කලේ මල්ලි අර ඇත්තමද කියන්නේ කියලා බලගන්න. අවුලක් නෑනේ
+corrected_20.csv,නැහැනේ,නැහැ නේ,train,openslr,අපේ රාජකාරියට වේලාවක් නැහැනේ කියමින් සිනාසුනෙමි.
+corrected_20.csv,තියෙනවනේ,තියෙනව නේ,train,youtube,google වල තිබිච්ච knowledge graph එක තියෙනවනේ ඒකේ බලනවා ඔයාගේ ratings
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,එහෙම දැක්කේ නෑනේ
+corrected_20.csv,දන්නෑනේ,දන්නෑ නේ,train,youtube,AI ගියාම වැඩේ තව සවුත්තු වෙනවද දන්නෑනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,පාරේ යන සිරිතක් නෑනේ
+corrected_20.csv,නෙමෙයිනේ,නෙමෙයි නේ,train,youtube,මෙහෙමයි දේශපාලනය කියලා කියන්නේ පාර්ලිමේන්තු බලයවත් ජනාධිපතිධූරය පමණක් නෙමෙයිනේ
+corrected_20.csv,නැහැනේ,නැහැ නේ,train,openslr,අප සභාවක කතා කරන්නේ නැහැනේ
+corrected_20.csv,උනේ,වුණේ,train,bizbrains,මට ඇත්තටම ඕන උනේ මේ එකෙන් දැනගන්න කතා කරපු මාතෘකා ටික ගැන. ඒ කියන්නේ ගේමක් ගහනවා කියන්නේ මොකක්ද ඇත්තටම? අපි හැමෝම කිව්වට
+corrected_20.csv,උනේ,වුණේ,train,youtube,the next part is so unexpected අපි මේ හම්බ උනේ මීට දවස් පහකට විතර කලින්
+corrected_20.csv,නෑනේ,නෑ නේ,train,linga,ඔතන අමුතු කතන්දරයක් නෑනේ
+corrected_20.csv,තියෙනවනේ,තියෙනව නේ,train,openslr,යන්ත්‍ර මන්ත්‍ර ගැන අහලා තියෙනවනේ
+corrected_20.csv,දන්නවනේ,දන්නව නේ,train,youtube,sanitary pads එහෙම නැත්නම් washroom යන්න හරි clean තැනක් clean තැනක් කියන්නේ ඕගොල්ලෙ දන්නවනේ මිනිස්සු ඉන්දියාවෙ ඉඳන් අප්‍රිකාව වෙනකන් මිනිස්සු විදිනවනෙ දුක හරි තැනක් නෑ
+corrected_20.csv,එකනේ,එක නේ,train,youtube,"how can this be දැන් for an example, දැන් අපි කියමු communication එකනේ වැදගත් වෙන්නේ කියන එක, උඩින් communicate වෙන්න ඕන down the line ඔක්කොම යන්න ඕන කියන එක."
+corrected_20.csv,නෙමෙයිනේ,නෙමෙයි නේ,train,openslr,ධර්ම සාකච්චාවකට නෙමෙයිනේ
+corrected_20.csv,තියනවනේ,තියනව නේ,train,openslr,අර කියමනක් තියනවනේ
+corrected_20.csv,අඩුගානේ,අඩු ගාණේ,train,youtube,එතකොට අඩුගානේ 20 වත් මෙහෙන් යන්න වෙනවා. එතකොට මේ අරුගම්බේ ප්‍රශ්නේ ආවේ
+corrected_20.csv,බෑනේ,බෑ නේ,train,openslr,ඒත් දැන් එහෙම බෑනේ
+corrected_20.csv,ක්‍රියාකරන්නේ,ක්‍රියා කරන්නේ,train,openslr,ඉතින් අපි කෙසේද උන්වහන්සෙගේ දහමට අනුව ක්‍රියාකරන්නේ
+corrected_20.csv,උනේ,වුණේ,train,youtube,අන්න ඒක කරන්න කියන අදහස දෙන්න තමයි මට මේ vlog එක කරන්න ඕන උනේ I hope I make sense
+corrected_20.csv,නැහැනේ,නැහැ නේ,train,openslr,කියලා තවත් අමුතුවෙන් කියන්න ඕන නැහැනේ
+corrected_20.csv,හදනවනේ,හදනව නේ,train,youtube,ඔයා ටක් ගලපු සාක්කුවෙන් phone එක අරගෙන calculator on කරලා එක ගාන හදනවනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,මට බුදුගුණ පිහිටන්නේ නෑනේ කියන ගැටලුව ගොඩකට තියෙනවා.
+corrected_20.csv,එකනේ,එක නේ,train,bizbrains,account එකනේ තියෙන්නේ. එතකොට emergency fund එකක්. මාස 3ක 4ක emergency fund එකක් තමන්ට
+corrected_20.csv,නෑනේ,නෑ නේ,train,bizbrains,උනන්දු වෙලා තමන්ගේ වැඩ කටයුතු එ research එක තමන්ගෙන් වෙන්ඩ ඕනේ එහෙම නොවුණොත් අමාරුවෙ වැටෙන්න තියෙන chance එකක් තියෙනව මොකද එතකොට තමන් මේ touch එකේ නෑනේ මෙ වැඩේ
+corrected_20.csv,නැහැනේ,නැහැ නේ,train,openslr,තාම කිව්වේ නැහැනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,දෙවැනි නෑනේ මේක
+corrected_20.csv,නෑනේ,නෑ නේ,train,youtube,පෘථිවි වාසීන්. දැන් මම හිතන් හිටියට වැඩක් නෑනේ ඒක කෝටියක් වටිනවාඅ කියලා. පෘථිවි වාසීනුත් හිතන්න ඕන. දැනගන්න ඕනෑ. පෘථිවි වාසීනුත් මුලින්ම දැනගන්න ඕන. පස්සේ ඒගොල්ලොත් එකඟ වෙන්න ඕන
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,අමුතුවෙන් කියන්න අවශ්‍ය නෑනේ
+corrected_20.csv,තියෙනවනේ,තියෙනව නේ,train,openslr,අහලා තියෙනවනේ කොවුර් හොල්මන්
+corrected_20.csv,කරනවනේ,කරනව නේ,train,bizbrains,ඒ හැම කම්පැණියකටම ඉනනවනෙ audit firm එකක් ඉන්නවනෙ audit කරනවනේ independent opinion එකක් දෙනවනෙ audit opinion එක unmodified clean opinion එකක්ද එහෙම නැත්නම් ඒකේ මොකක් හරි ප්‍රශ්න auditor අරන් ඇවිල්ලා තියෙනවද
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,උඹ සෑහෙන කාලෙකින් සිංදුවක් ගැන දැම්මේ නෑනේ
+corrected_20.csv,තියෙනවනේ,තියෙනව නේ,train,bizbrains,"එහෙම නැත්නම් කියන එකක් තමයි මේ, මට මේ, මගෙ කොම්පැණිය තියෙනවනේ insurance එක. ඒක තියෙනව ඒ ඇති.Office එකෙන් දාපු Insurance එක තියෙනව මට ඒ හන්දා ඒක ඇති."
+corrected_20.csv,නැහැනේ,නැහැ නේ,train,openslr,පරක්කු කරන එක හරි නැහැනේ
+corrected_20.csv,වැරැද්දක්නේ,වැරැද්දක් නේ,train,openslr,ඔයාත් වැරැද්දක්නේ කරලා තියෙන්නේ නේද?
+corrected_20.csv,තියෙනවනේ,තියෙනව නේ,train,youtube,බෝ ටෝක්ස්ද මොකක්ද මං දන්නේ නෑ මං දන්නේ ඒ දෙක විතරද කොහෙද එහෙම තියෙනවනේ ගොඩ technology ලස්සන වෙන්න පාවිච්චි කරන
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,අපි තොපේ මිලේච්චකම හොයන්න එන්නේ නෑනේ
+corrected_20.csv,උනේ,වුණේ,train,youtube,right මම shock උනේ 2017දී
+corrected_20.csv,එකානේ,එකා නේ,train,youtube,ඇන්තනී අයියා කිවුවා අපි හොඳම එකානේ බුකියේ තුණ්ඩු ලියන්න දාලා තියෙන්නේ කියලා
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,කොපියට මැච් වෙන්නේ නෑනේ
+corrected_20.csv,තියෙනවානේ,තියෙනවා නේ,train,openslr,මේක පිටිපස්සෙන් මම ගෙනාපු දෙයක් තියෙනවානේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,youtube,ඊට පස්සේ continue මේ වගේ නාවොත් ඉතින් ආයේ කෝ අපිට එහෙම එකක් ආවේ නෑනේ කියලා එහෙම කලබල වෙන්න ඕන්නෑ ඔය යන විදියට යන්න මං මේ කියන විදියට ඉස්සරහට යන්න
+corrected_20.csv,අහුවුනේ,අහු වුණේ,train,openslr,එක වසර හොඳ වෙලාවට දුරියන් ගෙඩි කාටවත් අහුවුනේ නැත්තේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,ඕකේ අපට වාහන නෑනේ
+corrected_20.csv,උනේ,වුණේ,train,youtube,"පොන්ඩුකල්චේනෛ, අකුරානෛ සහ මුරුත්තානෛ ඇතුළු ප්‍රදේශ රැසක ගමනාගමන කටයුතු අඩාල උනේ මාදුරු ඔය පිටාර ගැලීමෙන්."
+corrected_20.csv,නෑනේ,නෑ නේ,train,bizbrains,දැන් අපි ඒ වගේ කතා ගොඩක් වෙලාවට අහන් නෑනේ ඒ කියන්නේ දැන් ඇත්තටම business එකේ ගේම ගහන්නේ ඔය ඔයා කියපු කට්ටිය ඒ කියන්නේ යමක්
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,එහෙම අඳින්න කියලා නෑනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,සිතියමේ පෙන්නන්නේ නෑනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,ඇඟට දැනෙන්නේ නෑනේ ද?
+corrected_20.csv,නෑනේ,නෑ නේ,train,youtube,මේකේ වෙන්නේ මොකද්ද කියලා අමුතුවෙන් කියන්න ඕනේ නෑනේ අපි මොකක් හරි text එකක් ටයිප් කරහම
+corrected_20.csv,තියෙනවානේ,තියෙනවා නේ,train,openslr,මොකද බුද්ධ දේශනාවේ තියෙනවානේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,ඇඟට දැනෙන්නේ නෑනේ ද?
+corrected_20.csv,නෑනේ,නෑ නේ,train,youtube,කාටවත් vpn පාවිච්චි කරන එක තහනම් කරන්න පුළුවන් කමක් නෑනේ ඒ නිසා මේ විදියේ copyright violation සිද්ධ වෙන එකත්
+corrected_20.csv,නෑනේ,නෑ නේ,train,youtube,මේක තමයි situation එක give me a think එයා හිතනවා ඔයා වෙනුවෙන් එතකොට emotional intelligence එක්කම process වෙන් නෑනේ දැන් what do you think about that
+corrected_20.csv,නෙමෙයිනේ,නෙමෙයි නේ,train,openslr,එකට කෑවත් බොක්ක වෙනස් කියන්නේ කටකහනවට නෙමෙයිනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,ජීවත් වෙන එකේ වරදක් නෑනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,තාම කවුරුත් ම දන්නේ නෑනේ
+corrected_20.csv,දන්නවනේ,දන්නව නේ,train,bizbrains,"ඒක ඔයාට කාලයක් ගියාම ඇඟට ආවට පස්සේ ඔයාට තේරෙනවා නම් ඒසෙක් එක ගහගෙන යනවා කියලා, එතකොට ඔයා ඒකට leverage ඒ පැත්තට ඔයා skew කරන එක හොඳයි portfolio එක. ඒක ඔයා දන්නවනේ කතාව. හැබැයි ආරම්භකයා, වැඩේ පටන් ගන්න"
+corrected_20.csv,නැහැනේ,නැහැ නේ,train,openslr,ඔය වගේ දේවල් වෙන්නේ නැහැනේ නේද.
+corrected_20.csv,නෑනේ,නෑ නේ,train,bizbrains,තාම ඔයාට ලොකු risk එකක් ගන්න බෑ සල්ලි නැති වීම සම්බන්ධව මොකද ඔයා ගාව ලොකු සල්ලියක් නෑනේ තාම අනිත් පැත්තෙන් ඔයාගේ credit card එක ඇරියස් මම මේ කියන්නේ මම මේ extreme scenario එක කියන්නේ
+corrected_20.csv,කරනවනේ,කරනව නේ,train,openslr,හෙනට උදවු උපකාර කරනවනේ අප්පා.
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,අමුතුවෙන් කියන්න ඕනේ නෑනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,කිව්වට වැඩක් නෑනේ බන්
+corrected_20.csv,උනේ,වුණේ,train,youtube,ඕගොල්ලොන්ටට මතක ඇති අර වඳුරෙක් පැනලා current ගියා. අපිට එහෙම උනේ current වැඩි වෙලා
+corrected_20.csv,තියෙනවානේ,තියෙනවා නේ,train,openslr,මොකද බුද්ධ දේශනාවේ තියෙනවානේ
+corrected_20.csv,නෙමෙයිනේ,නෙමෙයි නේ,train,youtube,පේරදෙණිය විශ්ව විද්‍යාල ශිෂ්‍ය නායක ආවා. එතකොට රාජපක්ෂ පවුල සම්බන්ධව. රාජපක්ෂ පවුල් එහෙම නෙමෙයිනේ
+corrected_20.csv,නෙමෙයිනේ,නෙමෙයි නේ,train,openslr,නෙමෙයිනේ වෙන්නේ
+corrected_20.csv,තියෙනවනේ,තියෙනව නේ,train,bizbrains,ඉතින් මේක ප්‍රශ්නයක් නෑනේ ඉතිං life insurance දාගෙන තියෙනවා කියන්නේ health එකක් දාගෙන තියෙනවා කියන්නේ ඕන වෙලාවක තමන්ගේ premium එක අනුව policy එක අනුව ඉතින් මිලියන දෙක තුනක තියෙනවනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,bizbrains,ඉතින් මේක ප්‍රශ්නයක් නෑනේ ඉතිං life insurance දාගෙන තියෙනවා කියන්නේ health එකක් දාගෙන තියෙනවා කියන්නේ ඕන වෙලාවක තමන්ගේ premium එක අනුව policy එක අනුව ඉතින් මිලියන දෙක තුනක තියෙනවනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,ඇටයක්වත් හම්බවෙන්නේ නෑනේ
+corrected_20.csv,නැහැනේ,නැහැ නේ,train,openslr,නිකන්වත් විමසුවේ නැහැනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,යාළුවෙක් වෙන්න ඕන නෑනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,මට මේක බැලුවද කියලා මතක නෑනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,මොකද රූපවාහිනියට මූණ දාගන්නවා කියලා නෑනේ ඉඳලා හිටලාවත්.
+corrected_20.csv,වැටහුනේ,වැටහුණේ,train,linga,ඒ උතුම් ධර්මයේ අර්ථ වැටහුනේ නැහැ.
+corrected_20.csv,උනේ,වුණේ,train,youtube,රට බොහෝ දෙනා බලාපොරොත්තු වෙන්න ඇතිනෙ මේකත් වැටෙයි කියලා ඊළග කාලේ. නමුත් එහෙම උනේ නෑ.
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,ඊට පස්සේ කවුරුත් එන්නේ නෑනේ ඔයා හොයාගෙන
+corrected_20.csv,ගැනනේ,ගැන නේ,train,bizbrains,"ඒක තමයි difference එක. ඒ brand එක position කරපු විදිය. brand එක position කරපු විදිය. ඉතින් brand එක හදද්දි ඔය strategy එකේ, අපි අර strategy එක ගැනනේ කතා කර කර ආවේ, strategy එකේ රවී තව තියෙන්න ඕන අර personal branding අපි වෙනම අරන්"
+corrected_20.csv,නැහැනේ,නැහැ නේ,train,openslr,සඳහන් කරන්න බැරි කමක් නැහැනේ
+corrected_20.csv,නැහැනේ,නැහැ නේ,train,openslr,මැති ඇමති වරුන්ට කුට්ටියක් කන්න විදිහක් නැහැනේ
+corrected_20.csv,දන්නවනේ,දන්නව නේ,train,openslr,අපි දන්නවනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,ඕන වෙන එකක් නෑනේ කකා
+corrected_20.csv,උනේ,වුණේ,train,youtube,එක පාරක් timeout එකක් අරගෙන ගිහින් බැල්කනි එකට ගිහිල්ලා සිගරට් එකක් ගහලා එනවා. පස්සේ media අහනවා මොකද ඔයාට ඒ උනේ කියලා. එයා කියනවා
+corrected_20.csv,උනේ,වුණේ,train,openslr,මට මතක් උනේ
+corrected_20.csv,නැහැනේ,නැහැ නේ,train,openslr,කෝ මම එහෙම දෙයක් කියලා නැහැනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,ඒත් එහෙම කරලා තේරුමක් නෑනේ
+corrected_20.csv,තියෙනවනේ,තියෙනව නේ,train,openslr,යන්ත්‍ර මන්ත්‍ර ගැන අහලා තියෙනවනේ
+corrected_20.csv,ක්‍රියාකරන්නේ,ක්‍රියා කරන්නේ,train,openslr,ව්‍යවසායකත්වය ඇති කරන්නට හේතු වන ආකාරයට ක්‍රියාකරන්නේ නැත.
+corrected_20.csv,නැහැනේ,නැහැ නේ,train,openslr,හැදුවේ කවුද කියන්න දන්නේ නැහැනේ
+corrected_20.csv,දන්නවනේ,දන්නව නේ,train,bizbrains,ඔයා දන්නවනේ පිටකොටුවේ ඔය ගොඩක් කඩ වල wire ඇදලා තියෙන විදිය. Wire එහෙන් ගිහිල්ලා මෙහෙන් ගිහිල්ලා අර මේ. මං දවසක් ඔය ගිය වෙලාවක දැක්කා
+corrected_20.csv,එනවනේ,එනව නේ,train,bizbrains,idea එකක් එනවනේ right ඔයාට portfolio එකක් build කරනකොට රවී ඒක හැම වෙලේම අපි කියන්නේ portfolio එකක් build කරන්න. ඒ කියන්නේ ආයෝජන කලඹක්
+corrected_20.csv,විතරයිනේ,විතරයි නේ,train,youtube,වර්තමාන පාර්ලිමේන්තුව වඩා වෙනස් අද නම් තියෙන්නේ එක මණ්ඩලයක් නෙ නියෝජිත මන්ත්‍රී මණ්ඩලයක් විතරයිනේ හැබැයි මේ සෝල්බරි ආණ්ඩුක්‍රමය යටතේ
+corrected_20.csv,තියෙනවනේ,තියෙනව නේ,train,bizbrains,දාන ප්‍රශ්නවලින් comments වල දාන ප්‍රශ්නවලින් whatsapp එකෙන් අහන ප්‍රශ්නවලින් සමහර වෙලාවට අපිට හිතෙනව අම්මා මෙහෙම කෑල්ලකුත් තියෙනවනේ මේකේ අන්ඩ ඒකයි ඒක එහෙම එකක් අපි කතා කරමුනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,දෙවැනි නෑනේ මේක
+corrected_20.csv,නැහැනේ,නැහැ නේ,train,openslr,මොකද දුර ඉලක්ක දීලා වැඩක් නැහැනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,යාළුවෙක් වෙන්න ඕන නෑනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,එහෙම අඳින්න කියලා නෑනේ
+corrected_20.csv,නෑනේ,නෑ නේ,train,openslr,උඹ සාහසික නෑනේ නේද?
+corrected_20.csv,නෑනේ,නෑ නේ,train,youtube,නේද අපි දැන් කවුරුත් මේ කැලයට ගිහිල්ලා සතෙක් දඩයම් කරන්න මහන්සි වෙන්නේ නෑනේ
+corrected_20.csv,කියනවානේ,කියනවා නේ,validation,youtube,"කියනවානේ පිංවතුනි මකබෑවියන්, ගැලවියන්, හැප්පියන්, පොඩි වෙයන්, කැඩියන්, බිඳියන්, විනාස වෙයන්"
+corrected_20.csv,උනේ,වුණේ,validation,youtube,කවුද මේ ඇඩොල්ෆ් හිට්ලර් කොහොමද adolf hitler ඇති උනේ ඊට කලින් අපි බලමු ඔහුගෙ ලමාකාලය ඔහුගේ උපත මොන වගේද කියලා
+corrected_20.csv,නැහැනේ,නැහැ නේ,validation,youtube,මේ categories දෙකට එන subjects ටික මම description එකේ දාලා තියන්නම් නැත්නම් ඔයාලට වීඩියෝ එක බැලුවා කියලා මතක හිටින්නේ නැහැනේ
+corrected_20.csv,නෑනේ,නෑ නේ,validation,youtube,"ආන් අවදානම ගන්නවා, කිසි ලැජ්ජ බයක් නෑනේ මේ පොඩි එවුන්ට කවදාවත් ඒවා කරන්න එපා මොකක් හරි වුනහම පුතේ"
+corrected_20.csv,නෑනේ,නෑ නේ,validation,youtube,අපි අලුතෙන් කරපිංචා කඩල ගන්න කොට පිටරට ඉන්නේ දුවලට නම් හරි දුක ඇති නේ ඒ කොල්ලන්ට නෑනේ
+corrected_20.csv,නැහැනේ,නැහැ නේ,validation,youtube,මොකද එහෙම නැත්නම් ඔයාලගේ z score එක එහෙම හැදෙන්නේ නැහැනේ ගොඩක් උඩ රෑන්ක් එකකට එන්න බැහැනෙ
+corrected_20.csv,නෑනේ,නෑ නේ,validation,youtube,මම කහ දානවා එතකොට ලස්සන පාටක් එන නිසා මතක තියාගන්න ඉස්සර කාලේ ඉතින් කහකුඩු තිබූන් නෑනේ
+corrected_20.csv,පේනවනේ,පේනව නේ,validation,youtube,දැන් ඔයගොල්ලන්ට පේනවනේ මේක දැන් වේලිලා තියෙන්නේ යාන්තං
+corrected_20.csv,කියනවනේ,කියනව නේ,validation,youtube,දරුවෝ හදලා වඩලා කසාදෙත් කවුද කරලා දෙන්න ඕන ? ලැජ්ජා නැතුව අම්මලා කියනවනේ
+corrected_20.csv,නැහැනේ,නැහැ නේ,validation,bizbrains,මේ අපි අපි මේ කතා කරන කාලයේ දී මාර විදියට එළියට ආව ඒ කියන්නේ අපි අපි හිතු වේ නැහැ සමහර සමහර ලොකු brands වල ඒ කියන්නේ owners ල කවුරුත් එළියේ හිටියේ නැහැනේ brand එක තිබ්බා owner ට යටින් හිටපු අය යම් පිරිසක් එළියේ
+corrected_20.csv,නෑනේ,නෑ නේ,validation,bizbrains,"තියෙන වෙලාවේ, තියෙන වෙලාවේ එතකොට එකක් කියලත් නෙවෙයි, නිකන් නිකන් කිව්වට මේක සිද්ධාලේප , සිද්ධාලේප කිව්වහම සිද්ධාලේප මං ගාවට ඇවිල්ලා මේක සිද්ධාලේප කැඩුම් බිදුම් වලට මොනවද මේ ඇගේ අමාරුවට හොඳයි අරෙහෙ මෙහේ කිව්වමහම මං කොයි වෙලාවෙවත් ඕක බලන්නේ නෑනේ කැඩුම් බිදුම් කියලා හැබැයි අර යට අවශ්‍යතාවය තියෙන වෙලාවට target group එකට දාලා test කරාට පස්සේ ආයේ එතනින් අයේ එතනින් පස්සේ කතා නෑ."
+corrected_20.csv,නෑනේ,නෑ නේ,validation,bizbrains,cafe එක දාන්න එපැයි වෙන කරන්න දෙයක් නෑනේ කොහොමද ඒක වෙනස් කරලා දාන්නේ මොකක්ද මොකක්ද එකක් පාවිච්චි ගන්න strategy එක
+corrected_20.csv,එකනේ,එක නේ,validation,bizbrains,මමද බිල්ගේට්ස්ද කවුද අදාළ නෑ equal stage එකනේ අපි ඉන්නේ අපි හැමෝම stage එකේ ඉන්නේ පටන් ගන්න තියෙන්නේ එකම තැනකින් කාටවත් එහෙම වෙනසක් දැනෙන්නෙත් නෑ වෙනසක් කරන්නේත් නෑ වෙනසක් කරන්න හේතු
+corrected_20.csv,කරනවනේ,කරනව නේ,validation,bizbrains,ඔළුවේ වැඩ කරනවනේ එකක් අනිවාර්යෙන් මොකද ඕක අපි මේ හංගල ගහන්න ඕන කතාවක් නෙමෙයි වාහනයට වාහනේ brand එකට demand එකක් තියෙනවා. එතකොට ඔයා life එකේ achievement එකක් කරලා
+corrected_20.csv,නැහැනේ,නැහැ නේ,validation,openslr,සර්ච් ෆැටිලිටීස් හෙම දීලා නැහැනේ
+corrected_20.csv,නෑනේ,නෑ නේ,validation,openslr,බලලා නෑනේ
+corrected_20.csv,නෑනේ,නෑ නේ,validation,openslr,ඉස්සර තිබුණා අපරාධ ස්වභාවයේ නීතියක් දැන නෑනේ
+corrected_20.csv,නෑනේ,නෑ නේ,validation,openslr,අපි කවදාවත් කියන්නේ නෑනේ
+corrected_20.csv,තියෙනවනේ,තියෙනව නේ,validation,openslr,අර කතාවක් තියෙනවනේ අයියේ
+corrected_20.csv,නෑනේ,නෑ නේ,validation,openslr,දන්නේ නෑනේ
+corrected_20.csv,නෑනේ,නෑ නේ,validation,openslr,ඉතිං අපේ රටේ ඔය දෙකෙන් ම මේ කටයුත්ත වෙන්නේ ම නෑනේ
+corrected_20.csv,නෑනේ,නෑ නේ,validation,openslr,ඔහොම වෙන්නේ නෑනේ
+corrected_20.csv,නෑනේ,නෑ නේ,validation,openslr,ආසාවට හිටියේ නෑනේ
+corrected_20.csv,නෑනේ,නෑ නේ,validation,openslr,ආයි ඉතින් කියන්න දෙයක් නෑනේ
+corrected_20.csv,නෑනේ,නෑ නේ,validation,openslr,ඉතිං අපේ රටේ ඔය දෙකෙන් ම මේ කටයුත්ත වෙන්නේ ම නෑනේ
+corrected_20.csv,නෑනේ,නෑ නේ,validation,openslr,මොකද ගහේ නැගලා හිටපු එකා ව නයිටා දන්නේ නෑනේ
+corrected_20.csv,නැහැනේ,නැහැ නේ,validation,openslr,කියලා ඔයාලට අමුතුවෙන් කියන්න ඕන නැහැනේ
+corrected_20.csv,නැහැනේ,නැහැ නේ,validation,openslr,අනිවාර්යයෙන් ම බලන්න ඕනා කියලා නැහැනේ මචෝ.
+corrected_20.csv,නෑනේ,නෑ නේ,test,linga,ඉතිරි දවස්කෙනෙක් එක්ක එකතු වුණාට කමක් නෑනේ
+corrected_20.csv,යනවානේ,යනවා නේ,test,youtube,එතකොට ඇයි ඉතින් ගාමිණී ඔය නිඝණ්ඨනාථපුත්ත කියන්නේ බහුල බහුල වශයෙන් කරනකොට ඒ අනුව යනවානේ කියලා
+corrected_20.csv,නෑනේ,නෑ නේ,test,youtube,උඹ ඒ පැත්තටම ගියාද? ඕ. කඩයක් නෑනේ මේ ලගපාත. මේ වගේ තව ගේට්ටුවක් තියෙනවද එහාට වෙන්න. ලොකු ගේට්ටුවක්. මොනවත් තිබ්බේ නෑ.
+corrected_20.csv,නෑනේ,නෑ නේ,test,youtube,drinks දෙකක්. ඔව් මම කිව්වේ නෑනේ අපි මේ කොහෙද ඉන්නේ කියලා. අපි ආවේ pettah වල තියෙන real silk කියන
+corrected_20.csv,උනේ,වුණේ,test,bizbrains,ඒකෙදි Hard decision ගන්නව. අනිත් එක ඒ ඔයා එවන සල්ලි කොහෙටද වියදම් උනේ කියලා අහන්න ඔයාට අයිතියක්
+corrected_20.csv,කියලනේ,කියල නේ,test,bizbrains,කරන්න කිසි දෙයක් නෑනේ. අපි කියනවා නේ මුකුත් resource එකක් නෑ. මඩ ගොඩක කියලනේ ඉතින් කියන්නේ. මඩ ගොඩක් මඩ වගුරක් කියලනේ කිව්වේ ඒ කාලේ. ඉතින් resource එකක්
+corrected_20.csv,අඩුමගානේ,අඩුම ගාණේ,test,bizbrains,"අම්මා තාත්තා හෝ, අඩුමගානේ දරු මල්ලෝ හෝ නෑදෑයෝ බලාපොරොත්තු වෙන්නේ මේක run කරවන්නත් වෙනවා! මෙතන අපි ඒ උනාට හිරවෙන කෑල්ලක්"
+corrected_20.csv,තියනවනේ,තියනව නේ,test,openslr,ඇත්තක් තියනවනේ මල්ලි.
+corrected_20.csv,නෑනේ,නෑ නේ,test,openslr,ඉතිං මාර්කට් වෙන්නේ නැති දේවල් දීලා වැඩකුත් නෑනේ
+corrected_20.csv,නෑනේ,නෑ නේ,test,openslr,එකට මුකුත් නෑනේ
+corrected_20.csv,නෑනේ,නෑ නේ,test,openslr,මට මුකුත් මතක නෑනේ
+corrected_20.csv,නැහැනේ,නැහැ නේ,test,openslr,මොකද අපි එහෙම දැකලා නැහැනේ
+corrected_20.csv,නෑනේ,නෑ නේ,test,openslr,ඔලු ගෙඩියක් හැදුවේ නෑනේ
+corrected_20.csv,තියනවනේ,තියනව නේ,test,openslr,ඇත්තක් තියනවනේ මල්ලි.
+corrected_20.csv,දන්නවනේ,දන්නව නේ,test,openslr,ඔබ දන්නවනේ කැලිෆෝනියාවේ විශේෂයෙන් ම
+corrected_20.csv,නෑනේ,නෑ නේ,test,openslr,කරන්න ඉස්සෙල්ලා අයිතිකාරයා ගාවට යන්නේ නෑනේ
+corrected_20.csv,නෑනේ,නෑ නේ,test,openslr,ඒත් තාම මුකුත් වුණේ නෑනේ චමිලා
+corrected_20.csv,උනේ,වුණේ,test,openslr,මොකද ඔයා එක පාරට වෙනස් උනේ
+corrected_20.csv,එකනේ,එක නේ,test,openslr,කියන එකනේ ප්‍රශ්නේ.
+corrected_20.csv,නැහැනේ,නැහැ නේ,test,openslr,එකක් දෙකක් ඈරෙන්න ගොඩක් ඒවා දන්නේ නැහැනේ
+corrected_20.csv,තියනවනේ,තියනව නේ,test,openslr,ඇත්තක් තියනවනේ මල්ලි.
+corrected_20.csv,නෙමෙයිනේ,නෙමෙයි නේ,test,openslr,පෙනු ම විතරක් නෙමෙයිනේ නැද්ද?

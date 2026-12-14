@@ -1,0 +1,338 @@
+﻿source_file,row_index,source_dataset,error_type,missed_pairs,text_original,text_corrected,suggested_correction
+test_transcripts_corrected.csv,338,bizbrains,rakaranshaya_spelling,ශ්‍රි -> ශ්‍රී,"උදාහරණයක් කියන්නම්. 96 world cup එක දිනපු ශ්‍රි ලංකා කණ්ඩායම, 99 world cup එකේ first round එකෙන්ම එළියේ.","උදාහරණයක් කියන්නම්. 96 world cup එක දිනපු ශ්‍රි ලංකා කණ්ඩායම, 99 world cup එකේ first round එකෙන් ම එළියේ.","උදාහරණයක් කියන්නම්. 96 world cup එක දිනපු ශ්‍රී ලංකා කණ්ඩායම, 99 world cup එකේ first round එකෙන් ම එළියේ."
+test_transcripts_corrected.csv,1261,openslr,particle_spacing_yanshaya_like,කරන්නන්ය -> කරන්නන් ය,රූගත කරන්නන්ය කියලා.,රූගත කරන්නන්ය කියලා.,රූගත කරන්නන් ය කියලා.
+test_transcripts_corrected.csv,1460,openslr,particle_spacing_yanshaya_like,වෙනස්ය -> වෙනස් ය,දකින ක්‍රමය අපි දකින ක්‍රමයට වඩා බොහෝ වෙනස්ය,දකින ක්‍රමය අපි දකින ක්‍රමයට වඩා බොහෝ වෙනස්ය,දකින ක්‍රමය අපි දකින ක්‍රමයට වඩා බොහෝ වෙනස් ය
+test_transcripts_corrected.csv,1825,openslr,particle_spacing_yanshaya_like,සඳහන්ය. -> සඳහන් ය.,තිබූ බවද සඳහන්ය.,තිබූ බව ද සඳහන්ය.,තිබූ බව ද සඳහන් ය.
+test_transcripts_corrected.csv,2814,openslr,rakaranshaya_spelling,ශ්‍රි -> ශ්‍රී,ඉදිරියේ දී ශ්‍රි ලංකාවේ වෛද්‍යවරුන්,ඉදිරියේ දී ශ්‍රි ලංකාවේ වෛද්‍යවරුන්,ඉදිරියේ දී ශ්‍රී ලංකාවේ වෛද්‍යවරුන්
+test_transcripts_corrected.csv,3949,openslr,particle_spacing_yanshaya_like,ලක්‍ෂණත්ය. -> ලක්‍ෂණත් ය.,ලක්‍ෂණත්ය.,ලක්‍ෂණත්ය.,ලක්‍ෂණත් ය.
+test_transcripts_corrected.csv,3985,openslr,rakaranshaya_typo,මෙච්ච්රයි -> මෙච්චරයි,අන්තිමට කියන්නේ මෙච්ච්රයි,අන්තිමට කියන්නේ මෙච්ච්රයි,අන්තිමට කියන්නේ මෙච්චරයි
+test_transcripts_corrected.csv,3997,openslr,particle_spacing_yanshaya_like,ප්‍රමාණවත්ය. -> ප්‍රමාණවත් ය.,එය ප්‍රමාණවත්ය.,එය ප්‍රමාණවත්ය.,එය ප්‍රමාණවත් ය.
+test_transcripts_corrected.csv,4258,openslr,particle_spacing_yanshaya_like,පිරිස්ය. -> පිරිස් ය.,මෙම පරතරය පියවා දෙනුයේ පිටරටවලට ගොස් වහල් සේවයේ නිරත වන පිරිස්ය.,මෙම පරතරය පියවා දෙනුයේ පිටරටවලට ගොස් වහල් සේවයේ නිරත වන පිරිස්ය.,මෙම පරතරය පියවා දෙනුයේ පිටරටවලට ගොස් වහල් සේවයේ නිරත වන පිරිස් ය.
+test_transcripts_corrected.csv,4344,openslr,particle_spacing_yanshaya_like,එක්වෙමින්ය. -> එක්වෙමින් ය.,ප්‍රධාන ආරාධිතයා ලෙස එක්වෙමින්ය.,ප්‍රධාන ආරාධිතයා ලෙස එක්වෙමින්ය.,ප්‍රධාන ආරාධිතයා ලෙස එක්වෙමින් ය.
+test_transcripts_corrected.csv,4750,openslr,yanshaya_typo,සෙල්ලිප්යක් -> සෙල්ලිපියක්,මෙහි සෙල්ලිප්යක් පිහිටුවා ඇත.,මෙහි සෙල්ලිප්යක් පිහිටුවා ඇත.,මෙහි සෙල්ලිපියක් පිහිටුවා ඇත.
+test_transcripts_corrected.csv,5262,openslr,particle_spacing_yanshaya_like,ඉංග්‍රීසීන්ය. -> ඉංග්‍රීසීන් ය.,ඉංග්‍රීසීන්ය.,ඉංග්‍රීසීන්ය.,ඉංග්‍රීසීන් ය.
+test_transcripts_corrected.csv,5425,openslr,particle_spacing_yanshaya_like,පින්කම්ය. -> පින්කම් ය.,සලකන පින්කම්ය.,සලකන පින්කම්ය.,සලකන පින්කම් ය.
+test_transcripts_corrected.csv,7299,openslr,particle_spacing_yanshaya_like,තහනම්ය -> තහනම් ය,එම භූමිය තුළ සතුන් දඩයම් කිරීම සපුරා තහනම්ය,එම භූමිය තුළ සතුන් දඩයම් කිරීම සපුරා තහනම්ය,එම භූමිය තුළ සතුන් දඩයම් කිරීම සපුරා තහනම් ය
+test_transcripts_corrected.csv,7557,openslr,particle_spacing_yanshaya_like,හිමියන්ය. -> හිමියන් ය.,"රත්ගම, සිරි චූල සුමන හිමියන්ය.","රත්ගම, සිරි චූල සුමන හිමියන්ය.","රත්ගම, සිරි චූල සුමන හිමියන් ය."
+test_transcripts_corrected.csv,7668,openslr,particle_spacing_yanshaya_like,වැදගත්ය. -> වැදගත් ය.,අතිශයින් වැදගත්ය.,අතිශයින් වැදගත්ය.,අතිශයින් වැදගත් ය.
+test_transcripts_corrected.csv,8298,openslr,particle_spacing_yanshaya_like,පුවතක්ය -> පුවතක් ය,මා ඔබට ලියන්නේ එවැනි කතා පුවතක්ය,මා ඔබට ලියන්නේ එවැනි කතා පුවතක්ය,මා ඔබට ලියන්නේ එවැනි කතා පුවතක් ය
+test_transcripts_corrected.csv,8324,openslr,particle_spacing_yanshaya_like,ග්‍රන්ථයන්ය. -> ග්‍රන්ථයන් ය.,එකී සාහිත්‍ය ග්‍රන්ථයන්ය.,එකී සාහිත්‍ය ග්‍රන්ථයන්ය.,එකී සාහිත්‍ය ග්‍රන්ථයන් ය.
+test_transcripts_corrected.csv,8403,openslr,rakaranshaya_missing_zwj,ක්රිස්තුස්වහන්සේගේ -> ක්‍රිස්තුස්වහන්සේගේ,ක්රිස්තුස්වහන්සේගේ දෙවෙනි පෑමිනීමයි,ක්රිස්තුස්වහන්සේගේ දෙවෙනි පෑමිනීමයි,ක්‍රිස්තුස්වහන්සේගේ දෙවෙනි පෑමිනීමයි
+test_transcripts_corrected.csv,8582,openslr,particle_spacing_yanshaya_like,තත්ත්වයන්ය. -> තත්ත්වයන් ය.,ඉලක්ක ඔස්සේ හඹා ගොස් ඉටු කරගත නොහැකි තත්ත්වයන්ය.,ඉලක්ක ඔස්සේ හඹා ගොස් ඉටු කරගත නොහැකි තත්ත්වයන්ය.,ඉලක්ක ඔස්සේ හඹා ගොස් ඉටු කරගත නොහැකි තත්ත්වයන් ය.
+test_transcripts_corrected.csv,8625,openslr,particle_spacing_yanshaya_like,දෙවියන්ය -> දෙවියන් ය,ජනතාවගේ පිහිටට සිටින්නේ එම දෙවියන්ය,ජනතාවගේ පිහිටට සිටින්නේ එම දෙවියන්ය,ජනතාවගේ පිහිටට සිටින්නේ එම දෙවියන් ය
+test_transcripts_corrected.csv,9827,openslr,particle_spacing_yanshaya_like,දීමෙන්ය. -> දීමෙන් ය.,බෞද්ධ ආර්ථික චින්තනය හා සමාජීය දියුණුව ඇති කළ හැකිවනුයේ පුද්ගල ආර්ථික දියුණුව සලසා දීමෙන්ය.,බෞද්ධ ආර්ථික චින්තනය හා සමාජීය දියුණුව ඇති කළ හැකිවනුයේ පුද්ගල ආර්ථික දියුණුව සලසා දීමෙන්ය.,බෞද්ධ ආර්ථික චින්තනය හා සමාජීය දියුණුව ඇති කළ හැකිවනුයේ පුද්ගල ආර්ථික දියුණුව සලසා දීමෙන් ය.
+test_transcripts_corrected.csv,10522,openslr,particle_spacing_yanshaya_like,ග්‍රන්ථයන්ය. -> ග්‍රන්ථයන් ය.,එකී සාහිත්‍ය ග්‍රන්ථයන්ය.,එකී සාහිත්‍ය ග්‍රන්ථයන්ය.,එකී සාහිත්‍ය ග්‍රන්ථයන් ය.
+test_transcripts_corrected.csv,10536,openslr,particle_spacing_yanshaya_like,තත්ත්වයන්ය. -> තත්ත්වයන් ය.,ඉලක්ක ඔස්සේ හඹා ගොස් ඉටු කරගත නොහැකි තත්ත්වයන්ය.,ඉලක්ක ඔස්සේ හඹා ගොස් ඉටු කරගත නොහැකි තත්ත්වයන්ය.,ඉලක්ක ඔස්සේ හඹා ගොස් ඉටු කරගත නොහැකි තත්ත්වයන් ය.
+test_transcripts_corrected.csv,10790,openslr,particle_spacing_yanshaya_like,රුචිකත්වයන්ය -> රුචිකත්වයන් ය,ගැටුම පිළිබඳ රුචිකත්වයන්ය,ගැටුම පිළිබඳ රුචිකත්වයන්ය,ගැටුම පිළිබඳ රුචිකත්වයන් ය
+test_transcripts_corrected.csv,10803,openslr,particle_spacing_yanshaya_like,වීමත්ය. -> වීමත් ය.,නොමැති වීමත්ය.,නොමැති වීමත්ය.,නොමැති වීමත් ය.
+test_transcripts_corrected.csv,10840,openslr,particle_spacing_yanshaya_like,සඳහන්ය -> සඳහන් ය,අතීතයේ දී ඉනා බෙහෙත් කැවූ බව සඳහන්ය,අතීතයේ දී ඉනා බෙහෙත් කැවූ බව සඳහන්ය,අතීතයේ දී ඉනා බෙහෙත් කැවූ බව සඳහන් ය
+test_transcripts_corrected.csv,11414,openslr,particle_spacing_yanshaya_like,වැදගත්ය. -> වැදගත් ය.,මහා දේවාලය අතිශය වැදගත්ය.,මහා දේවාලය අතිශය වැදගත්ය.,මහා දේවාලය අතිශය වැදගත් ය.
+test_transcripts_corrected.csv,11835,openslr,particle_spacing_yanshaya_like,කොල්ලකෑම්ය -> කොල්ලකෑම් ය,සොරකම් හා කොල්ලකෑම්ය,සොරකම් හා කොල්ලකෑම්ය,සොරකම් හා කොල්ලකෑම් ය
+test_transcripts_corrected.csv,11853,openslr,particle_spacing_yanshaya_like,පුවතක්ය -> පුවතක් ය,මා ඔබට ලියන්නේ එවැනි කතා පුවතක්ය,මා ඔබට ලියන්නේ එවැනි කතා පුවතක්ය,මා ඔබට ලියන්නේ එවැනි කතා පුවතක් ය
+test_transcripts_corrected.csv,11929,openslr,particle_spacing_yanshaya_like,තැබීමත්ය. -> තැබීමත් ය.,ආරම්භක දිනය හිසට තැබීමත්ය.,ආරම්භක දිනය හිසට තැබීමත්ය.,ආරම්භක දිනය හිසට තැබීමත් ය.
+test_transcripts_corrected.csv,12709,openslr,yanshaya_typo,බුද්ධ්යක් -> බුද්ධියක්,මොකද කකාට වගේ උසස් බුද්ධ්යක් හැමෝට ම නැතුව ඇතිනෙ,මොකද කකාට වගේ උසස් බුද්ධ්යක් හැමෝට ම නැතුව ඇතිනෙ,මොකද කකාට වගේ උසස් බුද්ධියක් හැමෝට ම නැතුව ඇතිනෙ
+test_transcripts_corrected.csv,12750,openslr,particle_spacing_yanshaya_like,දෙවියන්ය -> දෙවියන් ය,ජනතාවගේ පිහිටට සිටින්නේ එම දෙවියන්ය,ජනතාවගේ පිහිටට සිටින්නේ එම දෙවියන්ය,ජනතාවගේ පිහිටට සිටින්නේ එම දෙවියන් ය
+test_transcripts_corrected.csv,13383,openslr,yanshaya_missing_zwj,උද්යෝගයෙන් -> උද්‍යෝගයෙන්,උනන්දුවෙන් උද්යෝගයෙන් යුතු ව කරගෙන යා හැක.,උනන්දුවෙන් උද්යෝගයෙන් යුතු ව කරගෙන යා හැක.,උනන්දුවෙන් උද්‍යෝගයෙන් යුතු ව කරගෙන යා හැක.
+test_transcripts_corrected.csv,13665,openslr,particle_spacing_yanshaya_like,නිර්මාණයන්ය -> නිර්මාණයන් ය,නූතන ඉංජිනේරුවන් මවිත කරවන නිර්මාණයන්ය,නූතන ඉංජිනේරුවන් මවිත කරවන නිර්මාණයන්ය,නූතන ඉංජිනේරුවන් මවිත කරවන නිර්මාණයන් ය
+test_transcripts_corrected.csv,13735,openslr,particle_spacing_yanshaya_like,දේවල්ය. -> දේවල් ය.,ලංකාවේ පුරවැසියන් අත්දකින දේවල්ය.,ලංකාවේ පුරවැසියන් අත්දකින දේවල්ය.,ලංකාවේ පුරවැසියන් අත්දකින දේවල් ය.
+test_transcripts_corrected.csv,15355,openslr,particle_spacing_yanshaya_like,ප්‍රබෝධවත්ය. -> ප්‍රබෝධවත් ය.,ඇසෙන සතර දිග්භාගය ම ප්‍රබෝධවත්ය.,ඇසෙන සතර දිග්භාගය ම ප්‍රබෝධවත්ය.,ඇසෙන සතර දිග්භාගය ම ප්‍රබෝධවත් ය.
+test_transcripts_corrected.csv,15792,openslr,particle_spacing_yanshaya_like,ගැනීමටත්ය. -> ගැනීමටත් ය.,තේරුම් ගැනීමටත්ය.,තේරුම් ගැනීමටත්ය.,තේරුම් ගැනීමටත් ය.
+validation_transcripts_corrected.csv,251,youtube,rakaranshaya_typo,ස්ර්ච් -> සර්ච්,ඒ විතරක් නෙවෙයි මිත්‍රවරුනෙ රොකට් විද්‍යාව කියලා කියන එක මේ පිළිබඳව අපි කලින් සයන්ස් ස්ර්ච් එකක් කරලා තියෙනවා අමරිකාව රොකට් විද්‍යාව දියුණු කරන්නේ ජර්මානු රොකට් විද්‍යාඥයෝ,ඒ විතරක් නෙවෙයි මිත්‍රවරුනෙ රොකට් විද්‍යාව කියලා කියන එක මේ පිළිබඳව අපි කලින් සයන්ස් ස්ර්ච් එකක් කරලා තියෙනවා අමරිකාව රොකට් විද්‍යාව දියුණු කරන්නේ ජර්මානු රොකට් විද්‍යාඥයෝ,ඒ විතරක් නෙවෙයි මිත්‍රවරුනෙ රොකට් විද්‍යාව කියලා කියන එක මේ පිළිබඳව අපි කලින් සයන්ස් සර්ච් එකක් කරලා තියෙනවා අමරිකාව රොකට් විද්‍යාව දියුණු කරන්නේ ජර්මානු රොකට් විද්‍යාඥයෝ
+validation_transcripts_corrected.csv,987,openslr,particle_spacing_yanshaya_like,විශාරදයන්ය. -> විශාරදයන් ය.,මැදි වී කතා කරන්නේ නීති විශාරදයන්ය.,මැදි වී කතා කරන්නේ නීති විශාරදයන්ය.,මැදි වී කතා කරන්නේ නීති විශාරදයන් ය.
+validation_transcripts_corrected.csv,1006,openslr,particle_spacing_yanshaya_like,යහපත්ය. -> යහපත් ය.,එක සේ යහපත්ය.,එක සේ යහපත්ය.,එක සේ යහපත් ය.
+validation_transcripts_corrected.csv,1716,openslr,particle_spacing_yanshaya_like,වැදගත්ය. -> වැදගත් ය.,මඳක් සොයා බැලීම වැදගත්ය.,මඳක් සොයා බැලීම වැදගත්ය.,මඳක් සොයා බැලීම වැදගත් ය.
+validation_transcripts_corrected.csv,2053,openslr,particle_spacing_yanshaya_like,වෙනස්ය -> වෙනස් ය,ඊට ඉඳුරා ම වෙනස්ය,ඊට ඉඳුරා ම වෙනස්ය,ඊට ඉඳුරා ම වෙනස් ය
+validation_transcripts_corrected.csv,2087,openslr,particle_spacing_yanshaya_like,ලබමින්ය. -> ලබමින් ය.,අසනීප තත්ත්වයේ විදෙස් රෝහලක ප්‍රතිකාර ලබමින්ය.,අසනීප තත්ත්වයේ විදෙස් රෝහලක ප්‍රතිකාර ලබමින්ය.,අසනීප තත්ත්වයේ විදෙස් රෝහලක ප්‍රතිකාර ලබමින් ය.
+validation_transcripts_corrected.csv,2128,openslr,rakaranshaya_missing_zwj,ෆ්රෑන්ක්ලින් -> ෆ්‍රෑන්ක්ලින්,බෙන්ජමින් ෆ්රෑන්ක්ලින් විසින් අකුණු සන්නායකය නිපදවීමෙන් අනතුරු ව,බෙන්ජමින් ෆ්රෑන්ක්ලින් විසින් අකුණු සන්නායකය නිපදවීමෙන් අනතුරු ව,බෙන්ජමින් ෆ්‍රෑන්ක්ලින් විසින් අකුණු සන්නායකය නිපදවීමෙන් අනතුරු ව
+validation_transcripts_corrected.csv,3295,openslr,particle_spacing_yanshaya_like,ඇතුළත්ය -> ඇතුළත් ය,කිරිපිටි චීස් බටර් ආදියේ ඇතුළත්ය,කිරිපිටි චීස් බටර් ආදියේ ඇතුළත්ය,කිරිපිටි චීස් බටර් ආදියේ ඇතුළත් ය
+validation_transcripts_corrected.csv,3454,openslr,particle_spacing_yanshaya_like,මව්පියන්ය -> මව්පියන් ය,දරුවෝ නිසා ම හැපෙන දරුවෝ නිසා ම විඳවන මව්පියන්ය,දරුවෝ නිසා ම හැපෙන දරුවෝ නිසා ම විඳවන මව්පියන්ය,දරුවෝ නිසා ම හැපෙන දරුවෝ නිසා ම විඳවන මව්පියන් ය
+validation_transcripts_corrected.csv,3515,openslr,particle_spacing_yanshaya_like,යහපත්ය. -> යහපත් ය.,රැකියා අපේක්ෂිත අයට ද යහපත්ය.,රැකියා අපේක්ෂිත අයට ද යහපත්ය.,රැකියා අපේක්ෂිත අයට ද යහපත් ය.
+validation_transcripts_corrected.csv,3667,openslr,particle_spacing_yanshaya_like,තවුසන්ය. -> තවුසන් ය.,කොණ්ඩඤ්ඤ ආදී පස්වග තවුසන්ය.,කොණ්ඩඤ්ඤ ආදී පස්වග තවුසන්ය.,කොණ්ඩඤ්ඤ ආදී පස්වග තවුසන් ය.
+validation_transcripts_corrected.csv,4260,openslr,rakaranshaya_missing_zwj,පියෙද්රා -> පියෙද්‍රා,හරියට සරගෝසාවේ පිලාර් පියෙද්රා,හරියට සරගෝසාවේ පිලාර් පියෙද්රා,හරියට සරගෝසාවේ පිලාර් පියෙද්‍රා
+validation_transcripts_corrected.csv,4658,openslr,particle_spacing_yanshaya_like,අයත්ය. -> අයත් ය.,කළා හා වාස්තු විද්‍යාත්මක අංශවල උදාහරණ ඊට අයත්ය.,කළා හා වාස්තු විද්‍යාත්මක අංශවල උදාහරණ ඊට අයත්ය.,කළා හා වාස්තු විද්‍යාත්මක අංශවල උදාහරණ ඊට අයත් ය.
+validation_transcripts_corrected.csv,5243,openslr,rakaranshaya_typo,වීර්රයෙනුත් -> වීරයෙනුත්,අධිෂ්ඨානයෙනුත් වීර්රයෙනුත් යුක්ත ව,අධිෂ්ඨානයෙනුත් වීර්රයෙනුත් යුක්ත ව,අධිෂ්ඨානයෙනුත් වීරයෙනුත් යුක්ත ව
+validation_transcripts_corrected.csv,5704,openslr,particle_spacing_yanshaya_like,රොබර්ට්ස්ය -> රොබර්ට්ස් ය,ඇයගේ උපන් නම වූයේ මාග්‍රට් හිල්ඩා රොබර්ට්ස්ය,ඇයගේ උපන් නම වූයේ මාග්‍රට් හිල්ඩා රොබර්ට්ස්ය,ඇයගේ උපන් නම වූයේ මාග්‍රට් හිල්ඩා රොබර්ට්ස් ය
+validation_transcripts_corrected.csv,6532,openslr,particle_spacing_yanshaya_like,සඳහන්ය. -> සඳහන් ය.,ඉතිහාස මූලාශ්‍රවල සඳහන්ය.,ඉතිහාස මූලාශ්‍රවල සඳහන්ය.,ඉතිහාස මූලාශ්‍රවල සඳහන් ය.
+validation_transcripts_corrected.csv,6737,openslr,particle_spacing_yanshaya_like,යහපත්ය. -> යහපත් ය.,අවධානයකින් සිටීම යහපත්ය.,අවධානයකින් සිටීම යහපත්ය.,අවධානයකින් සිටීම යහපත් ය.
+validation_transcripts_corrected.csv,7193,openslr,particle_spacing_yanshaya_like,කෘතීන්ය. -> කෘතීන් ය.,ලංකා වැදි පරපුර ගැන ලියූ කෘතීන්ය.,ලංකා වැදි පරපුර ගැන ලියූ කෘතීන්ය.,ලංකා වැදි පරපුර ගැන ලියූ කෘතීන් ය.
+validation_transcripts_corrected.csv,7435,openslr,yanshaya_typo,දෙය්යො -> දෙයියො,මේව දෙය්යො හීනෙන් කියපු බෙහෙත්,මේව දෙය්යො හීනෙන් කියපු බෙහෙත්,මේව දෙයියො හීනෙන් කියපු බෙහෙත්
+validation_transcripts_corrected.csv,7532,openslr,particle_spacing_yanshaya_like,යොග්‍යත්වයක්ය. -> යොග්‍යත්වයක් ය.,දැක්වීමේ ඇති යොග්‍යත්වයක්ය.,දැක්වීමේ ඇති යොග්‍යත්වයක්ය.,දැක්වීමේ ඇති යොග්‍යත්වයක් ය.
+validation_transcripts_corrected.csv,7588,openslr,particle_spacing_yanshaya_like,පමණක්ය -> පමණක් ය,පොත්වලින් පමණක්ය කියා දෙයක්,පොත්වලින් පමණක්ය කියා දෙයක්,පොත්වලින් පමණක් ය කියා දෙයක්
+validation_transcripts_corrected.csv,7709,openslr,yanshaya_missing_zwj,උද්යෝගිමත් -> උද්‍යෝගිමත්,උද්යෝගිමත් කළා,උද්යෝගිමත් කළා,උද්‍යෝගිමත් කළා
+validation_transcripts_corrected.csv,8282,openslr,particle_spacing_yanshaya_like,සඳහන්ය. -> සඳහන් ය.,දීඝනිකාය බ්‍රහ්මජාල සුත්‍රයෙහි ද සඳහන්ය.,දීඝනිකාය බ්‍රහ්මජාල සුත්‍රයෙහි ද සඳහන්ය.,දීඝනිකාය බ්‍රහ්මජාල සුත්‍රයෙහි ද සඳහන් ය.
+validation_transcripts_corrected.csv,8474,openslr,particle_spacing_yanshaya_like,තරම්ය. -> තරම් ය.,ඇතැම් ගම්මානවලට රාජ්‍ය නිලධාරීන් ආවේ ගියෙවත් නැති තරම්ය.,ඇතැම් ගම්මානවලට රාජ්‍ය නිලධාරීන් ආවේ ගියෙවත් නැති තරම්ය.,ඇතැම් ගම්මානවලට රාජ්‍ය නිලධාරීන් ආවේ ගියෙවත් නැති තරම් ය.
+validation_transcripts_corrected.csv,8673,openslr,yanshaya_missing_zwj,ව්යාප්තවාදයට -> ව්‍යාප්තවාදයට,මුස්ලිම් ව්යාප්තවාදයට දිය හැකි පණිවිඩය,මුස්ලිම් ව්යාප්තවාදයට දිය හැකි පණිවිඩය,මුස්ලිම් ව්‍යාප්තවාදයට දිය හැකි පණිවිඩය
+validation_transcripts_corrected.csv,8679,openslr,yanshaya_missing_zwj,උද්යෝගයකින් -> උද්‍යෝගයකින්,තුලා ඔබ වෙනදාට වඩා උද්යෝගයකින්,තුලා ඔබ වෙනදාට වඩා උද්යෝගයකින්,තුලා ඔබ වෙනදාට වඩා උද්‍යෝගයකින්
+validation_transcripts_corrected.csv,8692,openslr,particle_spacing_yanshaya_like,පෙන්වාදීමටත්ය. -> පෙන්වාදීමටත් ය.,වන ප්‍රතිපදාව පෙන්වාදීමටත්ය.,වන ප්‍රතිපදාව පෙන්වාදීමටත්ය.,වන ප්‍රතිපදාව පෙන්වාදීමටත් ය.
+validation_transcripts_corrected.csv,8896,openslr,particle_spacing_yanshaya_like,වසරක්ය. -> වසරක් ය.,එය ද විනාශ වීමට ඉඩ ඇති වසරක්ය.,එය ද විනාශ වීමට ඉඩ ඇති වසරක්ය.,එය ද විනාශ වීමට ඉඩ ඇති වසරක් ය.
+validation_transcripts_corrected.csv,9219,openslr,particle_spacing_yanshaya_like,ජාතිකයන්ය. -> ජාතිකයන් ය.,මුස්ලිම් ජාතිකයන්ය.,මුස්ලිම් ජාතිකයන්ය.,මුස්ලිම් ජාතිකයන් ය.
+validation_transcripts_corrected.csv,9419,openslr,particle_spacing_yanshaya_like,තුළින්ය. -> තුළින් ය.,මේ චින්තන ක්‍රියාවලිය තුළින්ය.,මේ චින්තන ක්‍රියාවලිය තුළින්ය.,මේ චින්තන ක්‍රියාවලිය තුළින් ය.
+validation_transcripts_corrected.csv,10368,openslr,particle_spacing_yanshaya_like,යහපත්ය. -> යහපත් ය.,රැකියා අපේක්ෂිත අයට ද යහපත්ය.,රැකියා අපේක්ෂිත අයට ද යහපත්ය.,රැකියා අපේක්ෂිත අයට ද යහපත් ය.
+validation_transcripts_corrected.csv,10689,openslr,particle_spacing_yanshaya_like,වැදගත්ය. -> වැදගත් ය.,සප්ත අපරිහානීය ධර්ම සමගිය සම්බන්ධයෙන් ඉතා වැදගත්ය.,සප්ත අපරිහානීය ධර්ම සමගිය සම්බන්ධයෙන් ඉතා වැදගත්ය.,සප්ත අපරිහානීය ධර්ම සමගිය සම්බන්ධයෙන් ඉතා වැදගත් ය.
+validation_transcripts_corrected.csv,11139,openslr,particle_spacing_yanshaya_like,මළවුන්ය. -> මළවුන් ය.,යකුන් නම් වූ මිනිස් පිරිස ඇදහුයේ මළවුන්ය.,යකුන් නම් වූ මිනිස් පිරිස ඇදහුයේ මළවුන්ය.,යකුන් නම් වූ මිනිස් පිරිස ඇදහුයේ මළවුන් ය.
+validation_transcripts_corrected.csv,11418,openslr,particle_spacing_yanshaya_like,කාන්තාවන්ය -> කාන්තාවන් ය,භක්තිමත් මුස්ලිම් කාන්තාවන්ය,භක්තිමත් මුස්ලිම් කාන්තාවන්ය,භක්තිමත් මුස්ලිම් කාන්තාවන් ය
+validation_transcripts_corrected.csv,11424,openslr,particle_spacing_yanshaya_like,සමත්ය. -> සමත් ය.,විස්තර වශයෙන් අවබෝධ කර ගැනීමට සමත්ය.,විස්තර වශයෙන් අවබෝධ කර ගැනීමට සමත්ය.,විස්තර වශයෙන් අවබෝධ කර ගැනීමට සමත් ය.
+validation_transcripts_corrected.csv,11581,openslr,particle_spacing_yanshaya_like,යහපත්ය. -> යහපත් ය.,එක සේ යහපත්ය.,එක සේ යහපත්ය.,එක සේ යහපත් ය.
+validation_transcripts_corrected.csv,12149,openslr,particle_spacing_yanshaya_like,මුහුණුවරකින්ය -> මුහුණුවරකින් ය,ආගමික මුහුණුවරකින්ය,ආගමික මුහුණුවරකින්ය,ආගමික මුහුණුවරකින් ය
+validation_transcripts_corrected.csv,12445,openslr,particle_spacing_yanshaya_like,සඳහන්ය. -> සඳහන් ය.,ඉතිහාස මූලාශ්‍රවල සඳහන්ය.,ඉතිහාස මූලාශ්‍රවල සඳහන්ය.,ඉතිහාස මූලාශ්‍රවල සඳහන් ය.
+validation_transcripts_corrected.csv,12867,openslr,particle_spacing_yanshaya_like,කාන්තාවන්ය. -> කාන්තාවන් ය.,නැඹුරු වන්නේ විවාහක කාන්තාවන්ය.,නැඹුරු වන්නේ විවාහක කාන්තාවන්ය.,නැඹුරු වන්නේ විවාහක කාන්තාවන් ය.
+validation_transcripts_corrected.csv,12933,openslr,particle_spacing_yanshaya_like,යහපත්ය -> යහපත් ය,සීලයත් ඉතාම යහපත්ය,සීලයත් ඉතාම යහපත්ය,සීලයත් ඉතාම යහපත් ය
+validation_transcripts_corrected.csv,13440,openslr,particle_spacing_yanshaya_like,කිරීමත්ය -> කිරීමත් ය,අවශ්‍ය අනෙකුත් සාරාංශ ආදිය සකස් කිරීමත්ය,අවශ්‍ය අනෙකුත් සාරාංශ ආදිය සකස් කිරීමත්ය,අවශ්‍ය අනෙකුත් සාරාංශ ආදිය සකස් කිරීමත් ය
+validation_transcripts_corrected.csv,13997,openslr,particle_spacing_yanshaya_like,ගල්තලාවක්ය -> ගල්තලාවක් ය,අව්වක් වැටුණා නම් ඒ මහ ගල්තලාවක්ය,අව්වක් වැටුණා නම් ඒ මහ ගල්තලාවක්ය,අව්වක් වැටුණා නම් ඒ මහ ගල්තලාවක් ය
+train_transcripts_corrected.csv,13,openslr,particle_spacing_yanshaya_like,ඩග්ලස්ය -> ඩග්ලස් ය,එය මුලින් ම සැලසුම් කල නිර්මාණ ශිල්පයා වන්නේ ජේම්ස් ඩග්ලස්ය,එය මුලින් ම සැලසුම් කල නිර්මාණ ශිල්පයා වන්නේ ජේම්ස් ඩග්ලස්ය,එය මුලින් ම සැලසුම් කල නිර්මාණ ශිල්පයා වන්නේ ජේම්ස් ඩග්ලස් ය
+train_transcripts_corrected.csv,190,openslr,particle_spacing_yanshaya_like,ඉමහත්ය. -> ඉමහත් ය.,අනෙකුත් බොහෝ විෂයන්වලට වඩා ඉමහත්ය.,අනෙකුත් බොහෝ විෂයන්වලට වඩා ඉමහත්ය.,අනෙකුත් බොහෝ විෂයන්වලට වඩා ඉමහත් ය.
+train_transcripts_corrected.csv,201,openslr,rakaranshaya_missing_zwj,ප්රොපා -> ප්‍රොපා,අපේ නලින් ප්රොපා,අපේ නලින් ප්රොපා,අපේ නලින් ප්‍රොපා
+train_transcripts_corrected.csv,454,openslr,particle_spacing_yanshaya_like,වැදගත්ය -> වැදගත් ය,විමසා බැලීම වැදගත්ය,විමසා බැලීම වැදගත්ය,විමසා බැලීම වැදගත් ය
+train_transcripts_corrected.csv,1275,openslr,particle_spacing_yanshaya_like,තරම්ය -> තරම් ය,වර්තමාන පරපුර දන්නා නැති තරම්ය,වර්තමාන පරපුර දන්නා නැති තරම්ය,වර්තමාන පරපුර දන්නා නැති තරම් ය
+train_transcripts_corrected.csv,2636,openslr,particle_spacing_yanshaya_like,භික්ෂූන්ය -> භික්ෂූන් ය,උපසම්පදා වී දසවසරක් ඉක්ම වූ භික්ෂූන්ය,උපසම්පදා වී දසවසරක් ඉක්ම වූ භික්ෂූන්ය,උපසම්පදා වී දසවසරක් ඉක්ම වූ භික්ෂූන් ය
+train_transcripts_corrected.csv,2928,openslr,particle_spacing_yanshaya_like,ගථාවන්ය -> ගථාවන් ය,එක්කොට වදාරණ ලද ගථාවන්ය,එක්කොට වදාරණ ලද ගථාවන්ය,එක්කොට වදාරණ ලද ගථාවන් ය
+train_transcripts_corrected.csv,4757,openslr,particle_spacing_yanshaya_like,සුනිල්ය. -> සුනිල් ය.,වයසක ම මිත්තරයා සුනිල්ය.,වයසක ම මිත්තරයා සුනිල්ය.,වයසක ම මිත්තරයා සුනිල් ය.
+train_transcripts_corrected.csv,6061,openslr,yanshaya_typo,අය්යේ -> අයියේ,තෑන්ක්ස් විකී අය්යේ මැක්සා ෆිල්ම් එකක්,තෑන්ක්ස් විකී අය්යේ මැක්සා ෆිල්ම් එකක්,තෑන්ක්ස් විකී අයියේ මැක්සා ෆිල්ම් එකක්
+train_transcripts_corrected.csv,6076,openslr,yanshaya_typo,ලොතරැය්යක් -> ලොතරැයියක්,ලොතරැය්යක් ඇදෙනකල් බලා ඉන්ට බෑ.,ලොතරැය්යක් ඇදෙනකල් බලා ඉන්ට බෑ.,ලොතරැයියක් ඇදෙනකල් බලා ඉන්ට බෑ.
+train_transcripts_corrected.csv,6330,openslr,particle_spacing_yanshaya_like,අයත්ය. -> අයත් ය.,එකී බලයට නව තාක්‍ෂණයේ දැනුම ද අයත්ය.,එකී බලයට නව තාක්‍ෂණයේ දැනුම ද අයත්ය.,එකී බලයට නව තාක්‍ෂණයේ දැනුම ද අයත් ය.
+train_transcripts_corrected.csv,6471,openslr,particle_spacing_yanshaya_like,වෙනස්ය. -> වෙනස් ය.,ඊට වඩා හාත්පසින් ම වෙනස්ය.,ඊට වඩා හාත්පසින් ම වෙනස්ය.,ඊට වඩා හාත්පසින් ම වෙනස් ය.
+train_transcripts_corrected.csv,6500,openslr,particle_spacing_yanshaya_like,වෙනස්ය. -> වෙනස් ය.,මෙම දුම්රිය බිම් ගෙවල් මුහුණත් එකිනෙකට වෙනස්ය.,මෙම දුම්රිය බිම් ගෙවල් මුහුණත් එකිනෙකට වෙනස්ය.,මෙම දුම්රිය බිම් ගෙවල් මුහුණත් එකිනෙකට වෙනස් ය.
+train_transcripts_corrected.csv,6540,openslr,particle_spacing_yanshaya_like,තරම්ය -> තරම් ය,වර්තමාන පරපුර දන්නා නැති තරම්ය,වර්තමාන පරපුර දන්නා නැති තරම්ය,වර්තමාන පරපුර දන්නා නැති තරම් ය
+train_transcripts_corrected.csv,7060,openslr,particle_spacing_yanshaya_like,යහපත්ය -> යහපත් ය,අධ්‍යාපන කටයුතුවලට යහපත්ය,අධ්‍යාපන කටයුතුවලට යහපත්ය,අධ්‍යාපන කටයුතුවලට යහපත් ය
+train_transcripts_corrected.csv,7192,openslr,yanshaya_typo,අය්යේ -> අයියේ,අනේ අය්යේ වෙන්න පුළුවන්.,අනේ අය්යේ වෙන්න පුළුවන්.,අනේ අයියේ වෙන්න පුළුවන්.
+train_transcripts_corrected.csv,7432,openslr,particle_spacing_yanshaya_like,සඳහන්ය -> සඳහන් ය,එය බුදු වරයකුට පමණක් කළ හැකි දෙයක් බවද සඳහන්ය,එය බුදු වරයකුට පමණක් කළ හැකි දෙයක් බව ද සඳහන්ය,එය බුදු වරයකුට පමණක් කළ හැකි දෙයක් බව ද සඳහන් ය
+train_transcripts_corrected.csv,8157,openslr,particle_spacing_yanshaya_like,පමණක්ය -> පමණක් ය,වෙඩි තැබීම සඳහා පමණක්ය,වෙඩි තැබීම සඳහා පමණක්ය,වෙඩි තැබීම සඳහා පමණක් ය
+train_transcripts_corrected.csv,8763,openslr,particle_spacing_yanshaya_like,ඇතුළත්ය. -> ඇතුළත් ය.,මේ සූත්‍රයේ ඇතුළත්ය.,මේ සූත්‍රයේ ඇතුළත්ය.,මේ සූත්‍රයේ ඇතුළත් ය.
+train_transcripts_corrected.csv,9011,openslr,particle_spacing_yanshaya_like,මහත්ය -> මහත් ය,කතෝලික රජයේ නිලධාරීන් ගණන අති මහත්ය,කතෝලික රජයේ නිලධාරීන් ගණන අති මහත්ය,කතෝලික රජයේ නිලධාරීන් ගණන අති මහත් ය
+train_transcripts_corrected.csv,9790,openslr,particle_spacing_yanshaya_like,වෙනස්ය -> වෙනස් ය,ඇතිවෙන හැමීමට වෙනස්ය,ඇතිවෙන හැමීමට වෙනස්ය,ඇතිවෙන හැමීමට වෙනස් ය
+train_transcripts_corrected.csv,11017,openslr,particle_spacing_yanshaya_like,කාර්යාලයෙන්ය -> කාර්යාලයෙන් ය,නිකුත් කරනුයේ උද්‍යාන කාර්යාලයෙන්ය,නිකුත් කරනුයේ උද්‍යාන කාර්යාලයෙන්ය,නිකුත් කරනුයේ උද්‍යාන කාර්යාලයෙන් ය
+train_transcripts_corrected.csv,11432,openslr,rephaya_extra_zwj,අයිශ්වර්‍යා -> අයිශ්වර්යා,අයිශ්වර්‍යා වගේ ඉංග්‍රිසි ගුරුතුමියක්,අයිශ්වර්‍යා වගේ ඉංග්‍රිසි ගුරුතුමියක්,අයිශ්වර්යා වගේ ඉංග්‍රිසි ගුරුතුමියක්
+train_transcripts_corrected.csv,11703,openslr,particle_spacing_yanshaya_like,ඇනීමෙන්ය. -> ඇනීමෙන් ය.,එම කාන්තාවගේ සිරුරේ තිස්පොළකට පමණ උල් පිහියකින් ඇනීමෙන්ය.,එම කාන්තාවගේ සිරුරේ තිස්පොළකට පමණ උල් පිහියකින් ඇනීමෙන්ය.,එම කාන්තාවගේ සිරුරේ තිස්පොළකට පමණ උල් පිහියකින් ඇනීමෙන් ය.
+train_transcripts_corrected.csv,12515,openslr,particle_spacing_yanshaya_like,භාෂිතයන්ය. -> භාෂිතයන් ය.,ඇතැම් සූත්‍ර දේශනා ශ්‍රාවක භාෂිතයන්ය.,ඇතැම් සූත්‍ර දේශනා ශ්‍රාවක භාෂිතයන්ය.,ඇතැම් සූත්‍ර දේශනා ශ්‍රාවක භාෂිතයන් ය.
+train_transcripts_corrected.csv,12621,openslr,particle_spacing_yanshaya_like,විස්තරයන්ය. -> විස්තරයන් ය.,ශ්‍රී ලාංකික වංශකථා විස්තරයන්ය.,ශ්‍රී ලාංකික වංශකථා විස්තරයන්ය.,ශ්‍රී ලාංකික වංශකථා විස්තරයන් ය.
+train_transcripts_corrected.csv,12632,openslr,yanshaya_missing_zwj,උද්යෝගයෙන් -> උද්‍යෝගයෙන්,උනන්දුවෙන් උද්යෝගයෙන් මේවායේ නිරත විය හැක,උනන්දුවෙන් උද්යෝගයෙන් මේවායේ නිරත විය හැක,උනන්දුවෙන් උද්‍යෝගයෙන් මේවායේ නිරත විය හැක
+train_transcripts_corrected.csv,12794,openslr,rephaya_extra_zwj,ආචර්‍ය්‍යය -> ආචාර්ය,විද්‍යාර්තියෙක් වන ආචර්‍ය්‍යය එ,විද්‍යාර්තියෙක් වන ආචර්‍ය්‍යය එ,විද්‍යාර්තියෙක් වන ආචාර්ය එ
+train_transcripts_corrected.csv,12859,openslr,particle_spacing_yanshaya_like,විස්තරයන්ය. -> විස්තරයන් ය.,ශ්‍රී ලාංකික වංශකථා විස්තරයන්ය.,ශ්‍රී ලාංකික වංශකථා විස්තරයන්ය.,ශ්‍රී ලාංකික වංශකථා විස්තරයන් ය.
+train_transcripts_corrected.csv,13172,openslr,rakaranshaya_spelling,ශ්‍රි -> ශ්‍රී,ශ්‍රි ලංකාවේ ඒවා සිංහල පත්තරේත්,ශ්‍රි ලංකාවේ ඒවා සිංහල පත්තරේත්,ශ්‍රී ලංකාවේ ඒවා සිංහල පත්තරේත්
+train_transcripts_corrected.csv,13407,openslr,particle_spacing_yanshaya_like,වටිනාකම්ය -> වටිනාකම් ය,හැදියාව සහ ගුණගරුක බව යන වටිනාකම්ය,හැදියාව සහ ගුණගරුක බව යන වටිනාකම්ය,හැදියාව සහ ගුණගරුක බව යන වටිනාකම් ය
+train_transcripts_corrected.csv,13654,openslr,particle_spacing_yanshaya_like,වැදගත්ය. -> වැදගත් ය.,වාසය කරන නිවසේ යහ පැවැත් ම ඉතා වැදගත්ය.,වාසය කරන නිවසේ යහ පැවැත් ම ඉතා වැදගත්ය.,වාසය කරන නිවසේ යහ පැවැත් ම ඉතා වැදගත් ය.
+train_transcripts_corrected.csv,13784,openslr,particle_spacing_yanshaya_like,කාර්යාලයෙන්ය -> කාර්යාලයෙන් ය,නිකුත් කරනුයේ උද්‍යාන කාර්යාලයෙන්ය,නිකුත් කරනුයේ උද්‍යාන කාර්යාලයෙන්ය,නිකුත් කරනුයේ උද්‍යාන කාර්යාලයෙන් ය
+train_transcripts_corrected.csv,13791,openslr,yanshaya_missing_zwj,අද්යාත්මික -> අධ්‍යාත්මික,අද්යාත්මික වශයෙන් ගත්තාම,අද්යාත්මික වශයෙන් ගත්තාම,අධ්‍යාත්මික වශයෙන් ගත්තාම
+train_transcripts_corrected.csv,14287,openslr,particle_spacing_yanshaya_like,වැදගත්ය. -> වැදගත් ය.,"සත්‍යවාදී වීම, අතිශයින් වැදගත්ය.","සත්‍යවාදී වීම, අතිශයින් වැදගත්ය.","සත්‍යවාදී වීම, අතිශයින් වැදගත් ය."
+train_transcripts_corrected.csv,14956,openslr,yanshaya_typo,කොච්ච්යට -> කොච්චියට,එකම දොරකින් කොච්ච්යට නගින්න තිබ්බා,එකම දොරකින් කොච්ච්යට නගින්න තිබ්බා,එකම දොරකින් කොච්චියට නගින්න තිබ්බා
+train_transcripts_corrected.csv,15307,openslr,particle_spacing_yanshaya_like,කාර්යාලයෙන්ය -> කාර්යාලයෙන් ය,නිකුත් කරනුයේ උද්‍යාන කාර්යාලයෙන්ය,නිකුත් කරනුයේ උද්‍යාන කාර්යාලයෙන්ය,නිකුත් කරනුයේ උද්‍යාන කාර්යාලයෙන් ය
+train_transcripts_corrected.csv,15634,openslr,particle_spacing_yanshaya_like,සඳහන්ය. -> සඳහන් ය.,අථර්ව වේදයේ සඳහන්ය.,අථර්ව වේදයේ සඳහන්ය.,අථර්ව වේදයේ සඳහන් ය.
+train_transcripts_corrected.csv,16091,openslr,particle_spacing_yanshaya_like,ගස්ය -> ගස් ය,අඩිපාර දෙපැත්තේ ද උස් පඳුරු ය ලන්ද ය ගස්ය,අඩිපාර දෙපැත්තේ ද උස් පඳුරු ය ලන්ද ය ගස්ය,අඩිපාර දෙපැත්තේ ද උස් පඳුරු ය ලන්ද ය ගස් ය
+train_transcripts_corrected.csv,17213,openslr,particle_spacing_yanshaya_like,මොඩරේටඩ්ය -> මොඩරේටඩ් ය,ඒ කියන්නේ කමෙන්ට්ස් ආ මොඩරේටඩ්ය,ඒ කියන්නේ කමෙන්ට්ස් ආ මොඩරේටඩ්ය,ඒ කියන්නේ කමෙන්ට්ස් ආ මොඩරේටඩ් ය
+train_transcripts_corrected.csv,17260,openslr,particle_spacing_yanshaya_like,පිරිපුන්ය. -> පිරිපුන් ය.,අර්ථයෙන් පිරිපුන්ය.,අර්ථයෙන් පිරිපුන්ය.,අර්ථයෙන් පිරිපුන් ය.
+train_transcripts_corrected.csv,17316,openslr,particle_spacing_yanshaya_like,අතිමහත්ය. -> අතිමහත් ය.,සිදුවූවායයි කියන විනාශය ද අතිමහත්ය.,සිදුවූවායයි කියන විනාශය ද අතිමහත්ය.,සිදුවූවායයි කියන විනාශය ද අතිමහත් ය.
+train_transcripts_corrected.csv,17413,openslr,particle_spacing_yanshaya_like,යහපත්ය. -> යහපත් ය.,ආර්ථිකය ඉතා යහපත්ය.,ආර්ථිකය ඉතා යහපත්ය.,ආර්ථිකය ඉතා යහපත් ය.
+train_transcripts_corrected.csv,17466,openslr,particle_spacing_yanshaya_like,පමණක්ය. -> පමණක් ය.,පරිචිත්ත විජානණ ඤානයෙන් පමණක්ය.,පරිචිත්ත විජානණ ඤානයෙන් පමණක්ය.,පරිචිත්ත විජානණ ඤානයෙන් පමණක් ය.
+train_transcripts_corrected.csv,18414,openslr,particle_spacing_yanshaya_like,දැන්ය. -> දැන් ය.,දේවදත්ත හිමියන්ට කල්පනා වන්නේ දැන්ය.,දේවදත්ත හිමියන්ට කල්පනා වන්නේ දැන්ය.,දේවදත්ත හිමියන්ට කල්පනා වන්නේ දැන් ය.
+train_transcripts_corrected.csv,18422,openslr,particle_spacing_yanshaya_like,පොහොසත්ය -> පොහොසත් ය,එමෙන් ම පොල් වතුර ආහාරමය තන්තු වලින් ද පොහොසත්ය,එමෙන් ම පොල් වතුර ආහාරමය තන්තු වලින් ද පොහොසත්ය,එමෙන් ම පොල් වතුර ආහාරමය තන්තු වලින් ද පොහොසත් ය
+train_transcripts_corrected.csv,18459,openslr,particle_spacing_yanshaya_like,වදන්ය -> වදන් ය,කල්ච්ර්ඩ් හා සිවිලයිස්ඩ් වදන්ය,කල්ච්ර්ඩ් හා සිවිලයිස්ඩ් වදන්ය,කල්ච්ර්ඩ් හා සිවිලයිස්ඩ් වදන් ය
+train_transcripts_corrected.csv,18461,openslr,particle_spacing_yanshaya_like,ලෙසත්ය -> ලෙසත් ය,ඒ සඳහා දිනයක් හා වේලාවක් ලබාදෙන ලෙසත්ය,ඒ සඳහා දිනයක් හා වේලාවක් ලබාදෙන ලෙසත්ය,ඒ සඳහා දිනයක් හා වේලාවක් ලබාදෙන ලෙසත් ය
+train_transcripts_corrected.csv,18867,openslr,particle_spacing_yanshaya_like,වැදගත්ය -> වැදගත් ය,විමසා බැලීම වැදගත්ය,විමසා බැලීම වැදගත්ය,විමසා බැලීම වැදගත් ය
+train_transcripts_corrected.csv,19190,openslr,yanshaya_typo,අය්යලාට -> අයියලාට,අපේ ඉන්න අය්යලාට,අපේ ඉන්න අය්යලාට,අපේ ඉන්න අයියලාට
+train_transcripts_corrected.csv,19791,openslr,rakaranshaya_missing_zwj,ෆ්රොෆයිල් -> ප්‍රොෆයිල්,ෆ්රොෆයිල් එකක් හදාගන්නට උවමනාවක් නැති නිසාද?,ෆ්රොෆයිල් එකක් හදාගන්නට උවමනාවක් නැති නිසාද?,ප්‍රොෆයිල් එකක් හදාගන්නට උවමනාවක් නැති නිසාද?
+train_transcripts_corrected.csv,20008,openslr,particle_spacing_yanshaya_like,තුන්වැදෑරුම්ය. -> තුන්වැදෑරුම් ය.,තුන්වැදෑරුම්ය.,තුන්වැදෑරුම්ය.,තුන්වැදෑරුම් ය.
+train_transcripts_corrected.csv,20287,openslr,particle_spacing_yanshaya_like,වෙනස්ය. -> වෙනස් ය.,මුද්‍රාවෙන් වෙනස්ය.,මුද්‍රාවෙන් වෙනස්ය.,මුද්‍රාවෙන් වෙනස් ය.
+train_transcripts_corrected.csv,20741,openslr,particle_spacing_yanshaya_like,ගොස්ය. -> ගොස් ය.,ඇගේ හොඳ පණ ගොස්ය.,ඇගේ හොඳ පණ ගොස්ය.,ඇගේ හොඳ පණ ගොස් ය.
+train_transcripts_corrected.csv,20892,openslr,particle_spacing_yanshaya_like,වෙනස්ය. -> වෙනස් ය.,පාත්‍ර පරිහරණය ඊට හාත්පසින් ම වෙනස්ය.,පාත්‍ර පරිහරණය ඊට හාත්පසින් ම වෙනස්ය.,පාත්‍ර පරිහරණය ඊට හාත්පසින් ම වෙනස් ය.
+train_transcripts_corrected.csv,21841,openslr,particle_spacing_yanshaya_like,ගමන්ය. -> ගමන් ය.,ඇයගේ මුහුණට ළංවෙන ගමන්ය.,ඇයගේ මුහුණට ළංවෙන ගමන්ය.,ඇයගේ මුහුණට ළංවෙන ගමන් ය.
+train_transcripts_corrected.csv,21999,openslr,rakaranshaya_missing_zwj,යුක්රේනයේ -> යුක්‍රේනයේ,උතුරු යුක්රේනයේ සාමකාමී උද්ඝෝෂණ,උතුරු යුක්රේනයේ සාමකාමී උද්ඝෝෂණ,උතුරු යුක්‍රේනයේ සාමකාමී උද්ඝෝෂණ
+train_transcripts_corrected.csv,22301,openslr,particle_spacing_yanshaya_like,ගොලයින්ය -> ගොලයින් ය,ආක්‍රමිකයන් සහ ඔවුන්ගේ ගොලයින්ය,ආක්‍රමිකයන් සහ ඔවුන්ගේ ගොලයින්ය,ආක්‍රමිකයන් සහ ඔවුන්ගේ ගොලයින් ය
+train_transcripts_corrected.csv,22343,openslr,particle_spacing_yanshaya_like,නාහිමියන්ය -> නාහිමියන් ය,ශාස්ත්‍රපති මාහල්ලේ විපුලතිස්ස නාහිමියන්ය,ශාස්ත්‍රපති මාහල්ලේ විපුලතිස්ස නාහිමියන්ය,ශාස්ත්‍රපති මාහල්ලේ විපුලතිස්ස නාහිමියන් ය
+train_transcripts_corrected.csv,23230,openslr,particle_spacing_yanshaya_like,තරම්ය. -> තරම් ය.,සිදු වන විමර්ශන ක්‍රියාවලියක් නැති තරම්ය.,සිදු වන විමර්ශන ක්‍රියාවලියක් නැති තරම්ය.,සිදු වන විමර්ශන ක්‍රියාවලියක් නැති තරම් ය.
+train_transcripts_corrected.csv,23447,openslr,particle_spacing_yanshaya_like,ගැනීමටත්ය. -> ගැනීමටත් ය.,ඒ සඳහා ඔවුන්ගේ නිල ආශීර්වාදය ලබා ගැනීමටත්ය.,ඒ සඳහා ඔවුන්ගේ නිල ආශීර්වාදය ලබා ගැනීමටත්ය.,ඒ සඳහා ඔවුන්ගේ නිල ආශීර්වාදය ලබා ගැනීමටත් ය.
+train_transcripts_corrected.csv,23971,openslr,rakaranshaya_missing_zwj,ඩ්රැකියුලාගේ -> ඩ්‍රැකියුලාගේ,ඩ්රැකියුලාගේ මනාලියෝ,ඩ්රැකියුලාගේ මනාලියෝ,ඩ්‍රැකියුලාගේ මනාලියෝ
+train_transcripts_corrected.csv,24041,openslr,particle_spacing_yanshaya_like,වෙනස්ය. -> වෙනස් ය.,යන්නෙන් වෙනස්ය.,යන්නෙන් වෙනස්ය.,යන්නෙන් වෙනස් ය.
+train_transcripts_corrected.csv,24521,openslr,particle_spacing_yanshaya_like,සටන්කරුවන්ය -> සටන්කරුවන් ය,අධික පැරණි සටන්කරුවන්ය,අධික පැරණි සටන්කරුවන්ය,අධික පැරණි සටන්කරුවන් ය
+train_transcripts_corrected.csv,25031,openslr,particle_spacing_yanshaya_like,වැදගත්ය. -> වැදගත් ය.,අවධානය යොමු කිරිම ඉතා වැදගත්ය.,අවධානය යොමු කිරිම ඉතා වැදගත්ය.,අවධානය යොමු කිරිම ඉතා වැදගත් ය.
+train_transcripts_corrected.csv,25439,openslr,yanshaya_missing_zwj,විද්යාලෙකට -> විද්‍යාලෙකට,විශ්ව විද්යාලෙකට දාගත්තොත් ඇති කියලා.,විශ්ව විද්යාලෙකට දාගත්තොත් ඇති කියලා.,විශ්ව විද්‍යාලෙකට දාගත්තොත් ඇති කියලා.
+train_transcripts_corrected.csv,25581,openslr,particle_spacing_yanshaya_like,වැදගත්ය. -> වැදගත් ය.,කල්පනාකාරී වීම ද වැදගත්ය.,කල්පනාකාරී වීම ද වැදගත්ය.,කල්පනාකාරී වීම ද වැදගත් ය.
+train_transcripts_corrected.csv,26801,openslr,particle_spacing_yanshaya_like,මෙතැනින්ය -> මෙතැනින් ය,ප්‍රතික්ෂේප වන්නේ මෙතැනින්ය,ප්‍රතික්ෂේප වන්නේ මෙතැනින්ය,ප්‍රතික්ෂේප වන්නේ මෙතැනින් ය
+train_transcripts_corrected.csv,27422,openslr,particle_spacing_yanshaya_like,විසින්ය -> විසින් ය,අධ්‍යක්ෂ ජෙනරාල් ඩී.සී.ඒ. ගුණවර්ධන විසින්ය,අධ්‍යක්ෂ ජෙනරාල් ඩී.සී.ඒ. ගුණවර්ධන විසින්ය,අධ්‍යක්ෂ ජෙනරාල් ඩී.සී.ඒ. ගුණවර්ධන විසින් ය
+train_transcripts_corrected.csv,28769,openslr,particle_spacing_yanshaya_like,අතිමහත්ය. -> අතිමහත් ය.,දන්න මට දැනෙන පිළිකුල ද අතිමහත්ය.,දන්න මට දැනෙන පිළිකුල ද අතිමහත්ය.,දන්න මට දැනෙන පිළිකුල ද අතිමහත් ය.
+train_transcripts_corrected.csv,29025,openslr,particle_spacing_yanshaya_like,රටවල්ය. -> රටවල් ය.,තුරන් කොට ඇති රටවල්ය.,තුරන් කොට ඇති රටවල්ය.,තුරන් කොට ඇති රටවල් ය.
+train_transcripts_corrected.csv,29085,openslr,particle_spacing_yanshaya_like,එවුන්ය. -> එවුන් ය.,හරියට කරගන්න බැරි එවුන්ය.,හරියට කරගන්න බැරි එවුන්ය.,හරියට කරගන්න බැරි එවුන් ය.
+train_transcripts_corrected.csv,30354,openslr,particle_spacing_yanshaya_like,සඳහන්ය -> සඳහන් ය,මුහුදු ජලය පැමිණි බව සඳහන්ය,මුහුදු ජලය පැමිණි බව සඳහන්ය,මුහුදු ජලය පැමිණි බව සඳහන් ය
+train_transcripts_corrected.csv,30885,openslr,particle_spacing_yanshaya_like,ප්‍රයෝජනයන්ය. -> ප්‍රයෝජනයන් ය.,අටපිරිකරෙහි ඇති ප්‍රයෝජනයන්ය.,අටපිරිකරෙහි ඇති ප්‍රයෝජනයන්ය.,අටපිරිකරෙහි ඇති ප්‍රයෝජනයන් ය.
+train_transcripts_corrected.csv,31179,openslr,yanshaya_typo,අය්යේ -> අයියේ,නේද අය්යේ,නේද අය්යේ,නේද අයියේ
+train_transcripts_corrected.csv,31300,openslr,particle_spacing_yanshaya_like,විසින්ය -> විසින් ය,අධ්‍යක්ෂ ජෙනරාල් ඩී.සී.ඒ. ගුණවර්ධන විසින්ය,අධ්‍යක්ෂ ජෙනරාල් ඩී.සී.ඒ. ගුණවර්ධන විසින්ය,අධ්‍යක්ෂ ජෙනරාල් ඩී.සී.ඒ. ගුණවර්ධන විසින් ය
+train_transcripts_corrected.csv,31643,openslr,particle_spacing_yanshaya_like,නැවතීමත්ය. -> නැවතීමත් ය.,ඇතැම් ඉඳිකිරීම් අතරමඟ නැවතීමත්ය.,ඇතැම් ඉඳිකිරීම් අතරමඟ නැවතීමත්ය.,ඇතැම් ඉඳිකිරීම් අතරමඟ නැවතීමත් ය.
+train_transcripts_corrected.csv,32023,openslr,particle_spacing_yanshaya_like,දේවල්ය. -> දේවල් ය.,කතන්දරකාරයා නමැති මා මැවූ චරිතයට අදාළ දේවල්ය.,කතන්දරකාරයා නමැති මා මැවූ චරිතයට අදාළ දේවල්ය.,කතන්දරකාරයා නමැති මා මැවූ චරිතයට අදාළ දේවල් ය.
+train_transcripts_corrected.csv,32327,openslr,particle_spacing_yanshaya_like,රත්රන්ය. -> රත්රන් ය.,"එම ආවාසයේ බිත්ති, වහල, ජනේල, රත්රන්ය.","එම ආවාසයේ බිත්ති, වහල, ජනේල, රත්රන්ය.","එම ආවාසයේ බිත්ති, වහල, ජනේල, රත්රන් ය."
+train_transcripts_corrected.csv,32433,openslr,particle_spacing_yanshaya_like,ආහාරයන්ය. -> ආහාරයන් ය.,ඇපල් මාංශ පළතුරු ධාන්‍ය යනු මිනිස් පරිභෝජනයට ද ලබාගන්නා ආහාරයන්ය.,ඇපල් මාංශ පළතුරු ධාන්‍ය යනු මිනිස් පරිභෝජනයට ද ලබාගන්නා ආහාරයන්ය.,ඇපල් මාංශ පළතුරු ධාන්‍ය යනු මිනිස් පරිභෝජනයට ද ලබාගන්නා ආහාරයන් ය.
+train_transcripts_corrected.csv,32925,openslr,rakaranshaya_missing_zwj,බ්රේක් -> බ්‍රේක්,බලන්න මෝඩකමට බ්රේක් නෑ,බලන්න මෝඩකමට බ්රේක් නෑ,බලන්න මෝඩකමට බ්‍රේක් නෑ
+train_transcripts_corrected.csv,33193,openslr,particle_spacing_yanshaya_like,ලාංකිකයන්ය -> ලාංකිකයන් ය,පසු ව බලයට පත්වූයේ මේ ලාංකිකයන්ය,පසු ව බලයට පත්වූයේ මේ ලාංකිකයන්ය,පසු ව බලයට පත්වූයේ මේ ලාංකිකයන් ය
+train_transcripts_corrected.csv,33260,openslr,particle_spacing_yanshaya_like,පිපාසයත්ය -> පිපාසයත් ය,ඉගෙනීමට ඇති පිපාසයත්ය,ඉගෙනීමට ඇති පිපාසයත්ය,ඉගෙනීමට ඇති පිපාසයත් ය
+train_transcripts_corrected.csv,33647,openslr,particle_spacing_yanshaya_like,සතුන්ය. -> සතුන් ය.,අලි කොටි වලසුන් මුවන් කිඹුලන් ආදී සතුන්ය.,අලි කොටි වලසුන් මුවන් කිඹුලන් ආදී සතුන්ය.,අලි කොටි වලසුන් මුවන් කිඹුලන් ආදී සතුන් ය.
+train_transcripts_corrected.csv,33657,openslr,particle_spacing_yanshaya_like,ගොස්ය. -> ගොස් ය.,ඇගේ හොඳ පණ ගොස්ය.,ඇගේ හොඳ පණ ගොස්ය.,ඇගේ හොඳ පණ ගොස් ය.
+train_transcripts_corrected.csv,33734,openslr,particle_spacing_yanshaya_like,වැදගත්ය. -> වැදගත් ය.,අර්ථය දැන ගැනීම වැදගත්ය.,අර්ථය දැන ගැනීම වැදගත්ය.,අර්ථය දැන ගැනීම වැදගත් ය.
+train_transcripts_corrected.csv,34732,openslr,rakaranshaya_missing_zwj,ප්රෝපා -> ප්‍රෝපා,නලින් පරෝපා සහ අපේ කාලෝ ප්රෝපා,නලින් පරෝපා සහ අපේ කාලෝ ප්රෝපා,නලින් පරෝපා සහ අපේ කාලෝ ප්‍රෝපා
+train_transcripts_corrected.csv,34943,openslr,particle_spacing_yanshaya_like,වැදගත්ය -> වැදගත් ය,ඒ තරමට ම වැදගත්ය,ඒ තරමට ම වැදගත්ය,ඒ තරමට ම වැදගත් ය
+train_transcripts_corrected.csv,35053,openslr,yanshaya_missing_zwj,අධ්යානපනයකින් -> අධ්‍යාපනයකින්,එහෙව් අධ්යානපනයකින්,එහෙව් අධ්යානපනයකින්,එහෙව් අධ්‍යාපනයකින්
+train_transcripts_corrected.csv,35250,openslr,particle_spacing_yanshaya_like,වැදගත්ය. -> වැදගත් ය.,වංශකථා දෙක ම අපට ඉතා වැදගත්ය.,වංශකථා දෙක ම අපට ඉතා වැදගත්ය.,වංශකථා දෙක ම අපට ඉතා වැදගත් ය.
+train_transcripts_corrected.csv,35744,openslr,particle_spacing_yanshaya_like,වෙනස්ය. -> වෙනස් ය.,මෙම දුම්රිය බිම් ගෙවල් මුහුණත් එකිනෙකට වෙනස්ය.,මෙම දුම්රිය බිම් ගෙවල් මුහුණත් එකිනෙකට වෙනස්ය.,මෙම දුම්රිය බිම් ගෙවල් මුහුණත් එකිනෙකට වෙනස් ය.
+train_transcripts_corrected.csv,35778,openslr,particle_spacing_yanshaya_like,සඳහන්ය. -> සඳහන් ය.,මුහුද ගොඩ ගැලූ බව සඳහන්ය.,මුහුද ගොඩ ගැලූ බව සඳහන්ය.,මුහුද ගොඩ ගැලූ බව සඳහන් ය.
+train_transcripts_corrected.csv,35785,openslr,particle_spacing_yanshaya_like,අදහස්ය. -> අදහස් ය.,පිවිතුරු අදහස්ය.,පිවිතුරු අදහස්ය.,පිවිතුරු අදහස් ය.
+train_transcripts_corrected.csv,35870,openslr,particle_spacing_yanshaya_like,බැවින්ය. -> බැවින් ය.,ප්‍රාර්ථනා කළ බැවින්ය.,ප්‍රාර්ථනා කළ බැවින්ය.,ප්‍රාර්ථනා කළ බැවින් ය.
+train_transcripts_corrected.csv,36856,openslr,particle_spacing_yanshaya_like,ඇතිනම්ය. -> ඇතිනම් ය.,එසේ නොවී එය ගල් ගැසී ඇතිනම්ය.,එසේ නොවී එය ගල් ගැසී ඇතිනම්ය.,එසේ නොවී එය ගල් ගැසී ඇතිනම් ය.
+train_transcripts_corrected.csv,36889,openslr,particle_spacing_yanshaya_like,සඳහන්ය -> සඳහන් ය,මුහුදු ජලය පැමිණි බව සඳහන්ය,මුහුදු ජලය පැමිණි බව සඳහන්ය,මුහුදු ජලය පැමිණි බව සඳහන් ය
+train_transcripts_corrected.csv,37054,openslr,particle_spacing_yanshaya_like,අහින්සකයින්ය -> අහින්සකයින් ය,හොඳ ම ගොදුර වී ඇත්තේ මේ අහින්සකයින්ය,හොඳ ම ගොදුර වී ඇත්තේ මේ අහින්සකයින්ය,හොඳ ම ගොදුර වී ඇත්තේ මේ අහින්සකයින් ය
+train_transcripts_corrected.csv,37441,openslr,particle_spacing_yanshaya_like,යහපත්ය -> යහපත් ය,අධ්‍යාපන කටයුතුවල නිරත දරු දැරියන්ට යහපත්ය,අධ්‍යාපන කටයුතුවල නිරත දරු දැරියන්ට යහපත්ය,අධ්‍යාපන කටයුතුවල නිරත දරු දැරියන්ට යහපත් ය
+train_transcripts_corrected.csv,37883,openslr,particle_spacing_yanshaya_like,වෙනස්ය. -> වෙනස් ය.,මුද්‍රාවෙන් වෙනස්ය.,මුද්‍රාවෙන් වෙනස්ය.,මුද්‍රාවෙන් වෙනස් ය.
+train_transcripts_corrected.csv,38057,openslr,particle_spacing_yanshaya_like,යහපත්ය. -> යහපත් ය.,ඔබ වහන්සේගේ දේශනය ඉතා යහපත්ය.,ඔබ වහන්සේගේ දේශනය ඉතා යහපත්ය.,ඔබ වහන්සේගේ දේශනය ඉතා යහපත් ය.
+train_transcripts_corrected.csv,38725,openslr,particle_spacing_yanshaya_like,නිදසුන්ය. -> නිදසුන් ය.,ආදී ඔහුගේ ගීත ඊට සැපයිය හැති හොඳ නිදසුන්ය.,ආදී ඔහුගේ ගීත ඊට සැපයිය හැති හොඳ නිදසුන්ය.,ආදී ඔහුගේ ගීත ඊට සැපයිය හැති හොඳ නිදසුන් ය.
+train_transcripts_corrected.csv,39213,openslr,particle_spacing_yanshaya_like,ගොස්ය. -> ගොස් ය.,සිල් මුදවා තම තමන්ගේ නිවෙස් බලා ගොස්ය.,සිල් මුදවා තම තමන්ගේ නිවෙස් බලා ගොස්ය.,සිල් මුදවා තම තමන්ගේ නිවෙස් බලා ගොස් ය.
+train_transcripts_corrected.csv,39543,openslr,particle_spacing_yanshaya_like,මුරගල්ය. -> මුරගල් ය.,මීළඟට හමුවන්නේ පුන්කලස් සහිත මුරගල්ය.,මීළඟට හමුවන්නේ පුන්කලස් සහිත මුරගල්ය.,මීළඟට හමුවන්නේ පුන්කලස් සහිත මුරගල් ය.
+train_transcripts_corrected.csv,39988,openslr,rephaya_extra_zwj,ආචර්‍ය්‍යය -> ආචාර්ය,විද්‍යාර්තියෙක් වන ආචර්‍ය්‍යය එ,විද්‍යාර්තියෙක් වන ආචර්‍ය්‍යය එ,විද්‍යාර්තියෙක් වන ආචාර්ය එ
+train_transcripts_corrected.csv,40093,openslr,particle_spacing_yanshaya_like,වෙනස්ය. -> වෙනස් ය.,ඊට වඩා හාත්පසින් ම වෙනස්ය.,ඊට වඩා හාත්පසින් ම වෙනස්ය.,ඊට වඩා හාත්පසින් ම වෙනස් ය.
+train_transcripts_corrected.csv,40501,openslr,particle_spacing_yanshaya_like,බලවත්ය. -> බලවත් ය.,කොටියාගේ ප්‍රතිප්‍රහාරය ද බලවත්ය.,කොටියාගේ ප්‍රතිප්‍රහාරය ද බලවත්ය.,කොටියාගේ ප්‍රතිප්‍රහාරය ද බලවත් ය.
+train_transcripts_corrected.csv,40688,openslr,particle_spacing_yanshaya_like,ආරාමයන්ය -> ආරාමයන් ය,මෙහෙණින් වහන්සේලා සඳහා ඉදිකළ ආරාමයන්ය,මෙහෙණින් වහන්සේලා සඳහා ඉදිකළ ආරාමයන්ය,මෙහෙණින් වහන්සේලා සඳහා ඉදිකළ ආරාමයන් ය
+train_transcripts_corrected.csv,41455,openslr,particle_spacing_yanshaya_like,පොරවල්ය -> පොරවල් ය,අරන් යන පොරවල්ය යනාදී යෙදුම්,අරන් යන පොරවල්ය යනාදී යෙදුම්,අරන් යන පොරවල් ය යනාදී යෙදුම්
+train_transcripts_corrected.csv,41956,openslr,rakaranshaya_missing_zwj,ප්රස්නයක් -> ප්‍රශ්නයක්,කාල්ටන් පෙර පාසැලේ ළමුන්ට කිසි ප්රස්නයක් නැත.,කාල්ටන් පෙර පාසැලේ ළමුන්ට කිසි ප්රස්නයක් නැත.,කාල්ටන් පෙර පාසැලේ ළමුන්ට කිසි ප්‍රශ්නයක් නැත.
+train_transcripts_corrected.csv,41976,openslr,particle_spacing_yanshaya_like,අකුසල්ය. -> අකුසල් ය.,යන අකුසල්ය.,යන අකුසල්ය.,යන අකුසල් ය.
+train_transcripts_corrected.csv,42651,openslr,particle_spacing_yanshaya_like,මිනිසෙක්ය -> මිනිසෙක් ය,මිනිසෙක්ය කියා.,මිනිසෙක්ය කියා.,මිනිසෙක් ය කියා.
+train_transcripts_corrected.csv,42977,openslr,particle_spacing_yanshaya_like,ගොස්ය. -> ගොස් ය.,ඇගේ හොඳ පණ ගොස්ය.,ඇගේ හොඳ පණ ගොස්ය.,ඇගේ හොඳ පණ ගොස් ය.
+train_transcripts_corrected.csv,43124,openslr,particle_spacing_yanshaya_like,වැදගත්ය -> වැදගත් ය,විමසා බැලීම වැදගත්ය,විමසා බැලීම වැදගත්ය,විමසා බැලීම වැදගත් ය
+train_transcripts_corrected.csv,43338,openslr,particle_spacing_yanshaya_like,බැවින්ය. -> බැවින් ය.,ප්‍රාර්ථනා කළ බැවින්ය.,ප්‍රාර්ථනා කළ බැවින්ය.,ප්‍රාර්ථනා කළ බැවින් ය.
+train_transcripts_corrected.csv,43535,openslr,rakaranshaya_typo,කොච්ච්රක් -> කොච්චරක්,කොච්ච්රක් සල්ලි දාන්න පුළුවන්ද කියලා,කොච්ච්රක් සල්ලි දාන්න පුළුවන් ද කියලා,කොච්චරක් සල්ලි දාන්න පුළුවන් ද කියලා
+train_transcripts_corrected.csv,44007,openslr,particle_spacing_yanshaya_like,කාන්තාවන්ය. -> කාන්තාවන් ය.,රැකවල්ලන්ගේ කාන්තාවන්ය.,රැකවල්ලන්ගේ කාන්තාවන්ය.,රැකවල්ලන්ගේ කාන්තාවන් ය.
+train_transcripts_corrected.csv,44172,openslr,particle_spacing_yanshaya_like,භාෂිතයන්ය. -> භාෂිතයන් ය.,ඇතැම් සූත්‍ර දේශනා ශ්‍රාවක භාෂිතයන්ය.,ඇතැම් සූත්‍ර දේශනා ශ්‍රාවක භාෂිතයන්ය.,ඇතැම් සූත්‍ර දේශනා ශ්‍රාවක භාෂිතයන් ය.
+train_transcripts_corrected.csv,44865,openslr,particle_spacing_yanshaya_like,අවසන්ය. -> අවසන් ය.,මෙම ධර්මතාවයට අනුව කල්ප විනාශයක් සිදුවීමට අදාළ වන්නා වූ හේතූන් මේ වන විට සකස් කර අවසන්ය.,මෙම ධර්මතාවයට අනුව කල්ප විනාශයක් සිදුවීමට අදාළ වන්නා වූ හේතූන් මේ වන විට සකස් කර අවසන්ය.,මෙම ධර්මතාවයට අනුව කල්ප විනාශයක් සිදුවීමට අදාළ වන්නා වූ හේතූන් මේ වන විට සකස් කර අවසන් ය.
+train_transcripts_corrected.csv,44995,openslr,particle_spacing_yanshaya_like,පාමින්ය. -> පාමින් ය.,ප්‍රේතයකුගේ ස්වභාවය විදහා පාමින්ය.,ප්‍රේතයකුගේ ස්වභාවය විදහා පාමින්ය.,ප්‍රේතයකුගේ ස්වභාවය විදහා පාමින් ය.
+train_transcripts_corrected.csv,46379,openslr,yanshaya_missing_zwj,සත්යක්මවේ. -> සත්‍යයක් ම වේ.,පරම සත්යක්මවේ.,පරම සත්යක්මවේ.,පරම සත්‍යයක් ම වේ.
+train_transcripts_corrected.csv,46466,openslr,particle_spacing_yanshaya_like,පිරිපුන්ය. -> පිරිපුන් ය.,අර්ථයෙන් පිරිපුන්ය.,අර්ථයෙන් පිරිපුන්ය.,අර්ථයෙන් පිරිපුන් ය.
+train_transcripts_corrected.csv,46864,openslr,rakaranshaya_spelling,ශ්‍රි -> ශ්‍රී,ශ්‍රි ලංකා ජනතාවට ද මතු දිනක,ශ්‍රි ලංකා ජනතාවට ද මතු දිනක,ශ්‍රී ලංකා ජනතාවට ද මතු දිනක
+train_transcripts_corrected.csv,46918,openslr,particle_spacing_yanshaya_like,සූදානම්ය. -> සූදානම් ය.,අවර ගිරෙන් බැස යන්නට සූදානම්ය.,අවර ගිරෙන් බැස යන්නට සූදානම්ය.,අවර ගිරෙන් බැස යන්නට සූදානම් ය.
+train_transcripts_corrected.csv,48040,openslr,particle_spacing_yanshaya_like,දේවල්ය -> දේවල් ය,මට ඕනා දේවල්ය,මට ඕනා දේවල්ය,මට ඕනා දේවල් ය
+train_transcripts_corrected.csv,48044,openslr,particle_spacing_yanshaya_like,බාධාවන්ය. -> බාධාවන් ය.,මේ සියළු නීවරණ නිවනට බාධාවන්ය.,මේ සියළු නීවරණ නිවනට බාධාවන්ය.,මේ සියළු නීවරණ නිවනට බාධාවන් ය.
+train_transcripts_corrected.csv,48397,openslr,yanshaya_typo,කොච්ච්යට -> කොච්චියට,එකම දොරකින් කොච්ච්යට නගින්න තිබ්බා,එකම දොරකින් කොච්ච්යට නගින්න තිබ්බා,එකම දොරකින් කොච්චියට නගින්න තිබ්බා
+train_transcripts_corrected.csv,49777,openslr,particle_spacing_yanshaya_like,වෙනස්ය. -> වෙනස් ය.,ඊට වඩා හාත්පසින් ම වෙනස්ය.,ඊට වඩා හාත්පසින් ම වෙනස්ය.,ඊට වඩා හාත්පසින් ම වෙනස් ය.
+train_transcripts_corrected.csv,50594,openslr,particle_spacing_yanshaya_like,එවුන්ය. -> එවුන් ය.,හරියට කරගන්න බැරි එවුන්ය.,හරියට කරගන්න බැරි එවුන්ය.,හරියට කරගන්න බැරි එවුන් ය.
+train_transcripts_corrected.csv,50922,openslr,particle_spacing_yanshaya_like,නිදසුන්ය. -> නිදසුන් ය.,මැදිරිගිරිය පිළිම අනාබද්ධ ප්‍රතිමාවන්ට නිදසුන්ය.,මැදිරිගිරිය පිළිම අනාබද්ධ ප්‍රතිමාවන්ට නිදසුන්ය.,මැදිරිගිරිය පිළිම අනාබද්ධ ප්‍රතිමාවන්ට නිදසුන් ය.
+train_transcripts_corrected.csv,51546,openslr,yanshaya_missing_zwj,අනිත්යවාදයට -> අනිත්‍යවාදයට,අපේ අනිත්යවාදයට සියළු දේ වෙනස් වේ,අපේ අනිත්යවාදයට සියළු දේ වෙනස් වේ,අපේ අනිත්‍යවාදයට සියළු දේ වෙනස් වේ
+train_transcripts_corrected.csv,52339,openslr,particle_spacing_yanshaya_like,බවත්ය. -> බවත් ය.,එසේ විශ්වාස නොකෙරෙන බවත්ය.,එසේ විශ්වාස නොකෙරෙන බවත්ය.,එසේ විශ්වාස නොකෙරෙන බවත් ය.
+train_transcripts_corrected.csv,52647,openslr,particle_spacing_yanshaya_like,සටන්කරුවන්ය -> සටන්කරුවන් ය,අධික පැරණි සටන්කරුවන්ය,අධික පැරණි සටන්කරුවන්ය,අධික පැරණි සටන්කරුවන් ය
+train_transcripts_corrected.csv,54017,openslr,particle_spacing_yanshaya_like,යහපත්ය. -> යහපත් ය.,ගැමි ජනතාවගේ ආර්ථික පසුබිම ද යහපත්ය.,ගැමි ජනතාවගේ ආර්ථික පසුබිම ද යහපත්ය.,ගැමි ජනතාවගේ ආර්ථික පසුබිම ද යහපත් ය.
+train_transcripts_corrected.csv,55001,openslr,particle_spacing_yanshaya_like,මස්ය -> මස් ය,විශේෂය වන්නේ ද ගව මස්ය,විශේෂය වන්නේ ද ගව මස්ය,විශේෂය වන්නේ ද ගව මස් ය
+train_transcripts_corrected.csv,55088,openslr,particle_spacing_yanshaya_like,සඳහන්ය. -> සඳහන් ය.,තවත් ඉතිහාස ග්‍රන්ථවල සඳහන්ය.,තවත් ඉතිහාස ග්‍රන්ථවල සඳහන්ය.,තවත් ඉතිහාස ග්‍රන්ථවල සඳහන් ය.
+train_transcripts_corrected.csv,55237,openslr,particle_spacing_yanshaya_like,සඳහන්ය -> සඳහන් ය,එය බුදු වරයකුට පමණක් කළ හැකි දෙයක් බවද සඳහන්ය,එය බුදු වරයකුට පමණක් කළ හැකි දෙයක් බව ද සඳහන්ය,එය බුදු වරයකුට පමණක් කළ හැකි දෙයක් බව ද සඳහන් ය
+train_transcripts_corrected.csv,55677,openslr,particle_spacing_yanshaya_like,යහපත්ය. -> යහපත් ය.,ධනය මෙම වසර ලැබීම් අතින් යහපත්ය.,ධනය මෙම වසර ලැබීම් අතින් යහපත්ය.,ධනය මෙම වසර ලැබීම් අතින් යහපත් ය.
+train_transcripts_corrected.csv,56178,openslr,particle_spacing_yanshaya_like,ප්‍රමාණවත්ය. -> ප්‍රමාණවත් ය.,ගබඩා කර ගැනීමට ප්‍රමාණවත්ය.,ගබඩා කර ගැනීමට ප්‍රමාණවත්ය.,ගබඩා කර ගැනීමට ප්‍රමාණවත් ය.
+train_transcripts_corrected.csv,56283,openslr,yanshaya_typo,අය්යේ -> අයියේ,නේද අය්යේ,නේද අය්යේ,නේද අයියේ
+train_transcripts_corrected.csv,56419,openslr,particle_spacing_yanshaya_like,යහපත්ය. -> යහපත් ය.,රැකියාවල නියුතු අයට යහපත්ය.,රැකියාවල නියුතු අයට යහපත්ය.,රැකියාවල නියුතු අයට යහපත් ය.
+train_transcripts_corrected.csv,57195,openslr,particle_spacing_yanshaya_like,තරම්ය -> තරම් ය,මංසන්ධි කොහේවත් නැති තරම්ය,මංසන්ධි කොහේවත් නැති තරම්ය,මංසන්ධි කොහේවත් නැති තරම් ය
+train_transcripts_corrected.csv,57204,openslr,particle_spacing_yanshaya_like,ඇත්තන්ය. -> ඇත්තන් ය.,නායක ඌරුවරිගේ වන්නියලැ ඇත්තන්ය.,නායක ඌරුවරිගේ වන්නියලැ ඇත්තන්ය.,නායක ඌරුවරිගේ වන්නියලැ ඇත්තන් ය.
+train_transcripts_corrected.csv,57419,openslr,particle_spacing_yanshaya_like,යහපත්ය -> යහපත් ය,සමාධිය ඉතාම යහපත්ය,සමාධිය ඉතාම යහපත්ය,සමාධිය ඉතාම යහපත් ය
+train_transcripts_corrected.csv,57919,openslr,rakaranshaya_typo,සුප්ර්නැචුරල් -> සුපර්නැචුරල්,අද සුප්ර්නැචුරල් එකත් එක්ක,අද සුප්ර්නැචුරල් එකත් එක්ක,අද සුපර්නැචුරල් එකත් එක්ක
+train_transcripts_corrected.csv,57937,openslr,yanshaya_missing_zwj,මාධ්යවක් -> මාධ්‍යයක්,අන්තර්ජාලය කියන්නේ ලෝක මාධ්යවක් කියලා කියනව නේ,අන්තර්ජාලය කියන්නේ ලෝක මාධ්යවක් කියලා කියනවා නේ,අන්තර්ජාලය කියන්නේ ලෝක මාධ්‍යයක් කියලා කියනවා නේ
+train_transcripts_corrected.csv,58641,openslr,particle_spacing_yanshaya_like,සඳහන්ය -> සඳහන් ය,මුහුද ගොඩ ගැලූ බව මහාවංශයේ සඳහන්ය,මුහුද ගොඩ ගැලූ බව මහාවංශයේ සඳහන්ය,මුහුද ගොඩ ගැලූ බව මහාවංශයේ සඳහන් ය
+train_transcripts_corrected.csv,58904,openslr,particle_spacing_yanshaya_like,වැදගත්ය. -> වැදගත් ය.,"සත්‍යවාදී වීම, අතිශයින් වැදගත්ය.","සත්‍යවාදී වීම, අතිශයින් වැදගත්ය.","සත්‍යවාදී වීම, අතිශයින් වැදගත් ය."
+train_transcripts_corrected.csv,60039,openslr,particle_spacing_yanshaya_like,බවත්ය. -> බවත් ය.,එසේ විශ්වාස නොකෙරෙන බවත්ය.,එසේ විශ්වාස නොකෙරෙන බවත්ය.,එසේ විශ්වාස නොකෙරෙන බවත් ය.
+train_transcripts_corrected.csv,61005,openslr,particle_spacing_yanshaya_like,යහපත්ය. -> යහපත් ය.,මිල මුදල් ලැබීම අතින් යහපත්ය.,මිල මුදල් ලැබීම අතින් යහපත්ය.,මිල මුදල් ලැබීම අතින් යහපත් ය.
+train_transcripts_corrected.csv,61861,openslr,rakaranshaya_missing_zwj,ප්රාප්ත -> ප්‍රාප්ත,ඉන්පසු භවංග ප්රාප්ත වේ,ඉන්පසු භවංග ප්රාප්ත වේ,ඉන්පසු භවංග ප්‍රාප්ත වේ
+train_transcripts_corrected.csv,62097,openslr,particle_spacing_yanshaya_like,ගොසින්ය. -> ගොසින් ය.,බොඳ වී ගොසින්ය.,බොඳ වී ගොසින්ය.,බොඳ වී ගොසින් ය.
+train_transcripts_corrected.csv,62760,openslr,particle_spacing_yanshaya_like,වැදගත්ය -> වැදගත් ය,යෝජනා රටට ඉතාමත් වැදගත්ය,යෝජනා රටට ඉතාමත් වැදගත්ය,යෝජනා රටට ඉතාමත් වැදගත් ය
+train_transcripts_corrected.csv,62966,openslr,yanshaya_missing_zwj,උද්යෝග -> උද්‍යෝග,උද්යෝග පාඨය වුණේ,උද්යෝග පාඨය වුණේ,උද්‍යෝග පාඨය වුණේ
+train_transcripts_corrected.csv,63174,openslr,particle_spacing_yanshaya_like,ආහාරයන්ය. -> ආහාරයන් ය.,ඇපල් මාංශ පළතුරු ධාන්‍ය යනු මිනිස් පරිභෝජනයට ද ලබාගන්නා ආහාරයන්ය.,ඇපල් මාංශ පළතුරු ධාන්‍ය යනු මිනිස් පරිභෝජනයට ද ලබාගන්නා ආහාරයන්ය.,ඇපල් මාංශ පළතුරු ධාන්‍ය යනු මිනිස් පරිභෝජනයට ද ලබාගන්නා ආහාරයන් ය.
+train_transcripts_corrected.csv,63533,openslr,rakaranshaya_missing_zwj,ප්රෝපා -> ප්‍රෝපා,නලින් පරෝපා සහ අපේ කාලෝ ප්රෝපා,නලින් පරෝපා සහ අපේ කාලෝ ප්රෝපා,නලින් පරෝපා සහ අපේ කාලෝ ප්‍රෝපා
+train_transcripts_corrected.csv,63911,openslr,particle_spacing_yanshaya_like,අකුසල්ය. -> අකුසල් ය.,යන අකුසල්ය.,යන අකුසල්ය.,යන අකුසල් ය.
+train_transcripts_corrected.csv,63920,openslr,particle_spacing_yanshaya_like,වැදගත්ය -> වැදගත් ය,සිහියට නඟා ගැනීම වැදගත්ය,සිහියට නඟා ගැනීම වැදගත්ය,සිහියට නඟා ගැනීම වැදගත් ය
+train_transcripts_corrected.csv,64127,openslr,particle_spacing_yanshaya_like,යහපත්ය. -> යහපත් ය.,අද දින රැකියා කටයුතුවලට යහපත්ය.,අද දින රැකියා කටයුතුවලට යහපත්ය.,අද දින රැකියා කටයුතුවලට යහපත් ය.
+train_transcripts_corrected.csv,65054,openslr,particle_spacing_yanshaya_like,ඇත්තන්ය. -> ඇත්තන් ය.,නායක ඌරුවරිගේ වන්නියලැ ඇත්තන්ය.,නායක ඌරුවරිගේ වන්නියලැ ඇත්තන්ය.,නායක ඌරුවරිගේ වන්නියලැ ඇත්තන් ය.
+train_transcripts_corrected.csv,65352,openslr,particle_spacing_yanshaya_like,මිනිසෙක්ය -> මිනිසෙක් ය,මිනිසෙක්ය කියා.,මිනිසෙක්ය කියා.,මිනිසෙක් ය කියා.
+train_transcripts_corrected.csv,65594,openslr,particle_spacing_yanshaya_like,වැදගත්ය. -> වැදගත් ය.,අවධානය යොමු කිරීම වැදගත්ය.,අවධානය යොමු කිරීම වැදගත්ය.,අවධානය යොමු කිරීම වැදගත් ය.
+train_transcripts_corrected.csv,65977,openslr,particle_spacing_yanshaya_like,වෙනස්ය. -> වෙනස් ය.,මෙම දුම්රිය බිම් ගෙවල් මුහුණත් එකිනෙකට වෙනස්ය.,මෙම දුම්රිය බිම් ගෙවල් මුහුණත් එකිනෙකට වෙනස්ය.,මෙම දුම්රිය බිම් ගෙවල් මුහුණත් එකිනෙකට වෙනස් ය.
+train_transcripts_corrected.csv,66124,openslr,particle_spacing_yanshaya_like,සම්පත්ය. -> සම්පත් ය.,පහළ කොත්මලා ජලාශය වැනි මෙරට ජාතික සම්පත්ය.,පහළ කොත්මලා ජලාශය වැනි මෙරට ජාතික සම්පත්ය.,පහළ කොත්මලා ජලාශය වැනි මෙරට ජාතික සම්පත් ය.
+train_transcripts_corrected.csv,66520,openslr,particle_spacing_yanshaya_like,පොරවල්ය -> පොරවල් ය,අරන් යන පොරවල්ය යනාදී යෙදුම්,අරන් යන පොරවල්ය යනාදී යෙදුම්,අරන් යන පොරවල් ය යනාදී යෙදුම්
+train_transcripts_corrected.csv,67516,openslr,particle_spacing_yanshaya_like,අම්බලමක්ය -> අම්බලමක් ය,අම්බලමක්ය කියන්නේ පුරාණ ලංකාවේ පැවති,අම්බලමක්ය කියන්නේ පුරාණ ලංකාවේ පැවති,අම්බලමක් ය කියන්නේ පුරාණ ලංකාවේ පැවති
+train_transcripts_corrected.csv,68570,openslr,particle_spacing_yanshaya_like,වෙනස්ය. -> වෙනස් ය.,පාත්‍ර පරිහරණය ඊට හාත්පසින් ම වෙනස්ය.,පාත්‍ර පරිහරණය ඊට හාත්පසින් ම වෙනස්ය.,පාත්‍ර පරිහරණය ඊට හාත්පසින් ම වෙනස් ය.
+train_transcripts_corrected.csv,68735,openslr,particle_spacing_yanshaya_like,වැදගත්ය -> වැදගත් ය,විමසා බැලීම වැදගත්ය,විමසා බැලීම වැදගත්ය,විමසා බැලීම වැදගත් ය
+train_transcripts_corrected.csv,69282,openslr,particle_spacing_yanshaya_like,වැව්ය. -> වැව් ය.,මෙම අනවසර පතල් සැබැවින් ම පතල් නොව මහ වැව්ය.,මෙම අනවසර පතල් සැබැවින් ම පතල් නොව මහ වැව්ය.,මෙම අනවසර පතල් සැබැවින් ම පතල් නොව මහ වැව් ය.
+train_transcripts_corrected.csv,69558,openslr,particle_spacing_yanshaya_like,අදහසින්ය. -> අදහසින් ය.,අසරණයකු වශයෙන් කවරකුට හෝ පිළිසරණක් වන අදහසින්ය.,අසරණයකු වශයෙන් කවරකුට හෝ පිළිසරණක් වන අදහසින්ය.,අසරණයකු වශයෙන් කවරකුට හෝ පිළිසරණක් වන අදහසින් ය.
+train_transcripts_corrected.csv,70187,openslr,yanshaya_missing_zwj,නීත්යානුකූලව -> නීත්‍යානුකූලව,ඉවත් කරන ලෙස නීත්යානුකූලව,ඉවත් කරන ලෙස නීත්යානුකූලව,ඉවත් කරන ලෙස නීත්‍යානුකූලව
+train_transcripts_corrected.csv,70335,openslr,particle_spacing_yanshaya_like,සම්පත්ය. -> සම්පත් ය.,පහළ කොත්මලා ජලාශය වැනි මෙරට ජාතික සම්පත්ය.,පහළ කොත්මලා ජලාශය වැනි මෙරට ජාතික සම්පත්ය.,පහළ කොත්මලා ජලාශය වැනි මෙරට ජාතික සම්පත් ය.
+train_transcripts_corrected.csv,71108,openslr,particle_spacing_yanshaya_like,සඳහන්ය -> සඳහන් ය,මහාවංසයේ සඳහන්ය,මහාවංසයේ සඳහන්ය,මහාවංසයේ සඳහන් ය
+train_transcripts_corrected.csv,71561,openslr,particle_spacing_yanshaya_like,තරම්ය. -> තරම් ය.,තවත් නැති තරම්ය.,තවත් නැති තරම්ය.,තවත් නැති තරම් ය.
+train_transcripts_corrected.csv,71639,openslr,particle_spacing_yanshaya_like,ඇතුළත්ය. -> ඇතුළත් ය.,කිසිඳු අඩුවකින් තොරව ම දේශනාවල ඇතුළත්ය.,කිසිඳු අඩුවකින් තොරව ම දේශනාවල ඇතුළත්ය.,කිසිඳු අඩුවකින් තොරව ම දේශනාවල ඇතුළත් ය.
+train_transcripts_corrected.csv,72037,openslr,yanshaya_missing_zwj,උද්යෝගයෙන් -> උද්‍යෝගයෙන්,මේ වසරේදි ඔබ උද්යෝගයෙන් ක්‍රියාශූරත්වයෙන් කටයුතු කරමින්,මේ වසරේදි ඔබ උද්යෝගයෙන් ක්‍රියාශූරත්වයෙන් කටයුතු කරමින්,මේ වසරේදි ඔබ උද්‍යෝගයෙන් ක්‍රියාශූරත්වයෙන් කටයුතු කරමින්
+train_transcripts_corrected.csv,73078,openslr,particle_spacing_yanshaya_like,යහපත්ය -> යහපත් ය,අධ්‍යාපන කටයුතුවල නිරත දරු දැරියන්ට යහපත්ය,අධ්‍යාපන කටයුතුවල නිරත දරු දැරියන්ට යහපත්ය,අධ්‍යාපන කටයුතුවල නිරත දරු දැරියන්ට යහපත් ය
+train_transcripts_corrected.csv,74434,openslr,particle_spacing_yanshaya_like,බැවින්ය. -> බැවින් ය.,ප්‍රාර්ථනා කළ බැවින්ය.,ප්‍රාර්ථනා කළ බැවින්ය.,ප්‍රාර්ථනා කළ බැවින් ය.
+train_transcripts_corrected.csv,74858,openslr,particle_spacing_yanshaya_like,ගොසින්ය. -> ගොසින් ය.,බොඳ වී ගොසින්ය.,බොඳ වී ගොසින්ය.,බොඳ වී ගොසින් ය.
+train_transcripts_corrected.csv,75340,openslr,rephaya_extra_zwj,අයිශ්වර්‍යා -> අයිශ්වර්යා,අයිශ්වර්‍යා වගේ ඉංග්‍රිසි ගුරුතුමියක්,අයිශ්වර්‍යා වගේ ඉංග්‍රිසි ගුරුතුමියක්,අයිශ්වර්යා වගේ ඉංග්‍රිසි ගුරුතුමියක්
+train_transcripts_corrected.csv,75446,openslr,yanshaya_typo,අය්යේ -> අයියේ,තෑන්ක්ස් විකී අය්යේ මැක්සා ෆිල්ම් එකක්,තෑන්ක්ස් විකී අය්යේ මැක්සා ෆිල්ම් එකක්,තෑන්ක්ස් විකී අයියේ මැක්සා ෆිල්ම් එකක්
+train_transcripts_corrected.csv,75859,openslr,yanshaya_missing_zwj,අමනුෂ්යාගේ -> අමනුෂ්‍යයාගේ,අමනුෂ්යාගේ බලය වැඩිනම්,අමනුෂ්යාගේ බලය වැඩිනම්,අමනුෂ්‍යයාගේ බලය වැඩිනම්
+train_transcripts_corrected.csv,76706,openslr,particle_spacing_yanshaya_like,පුරුෂයින්ය -> පුරුෂයින් ය,එතැන ගන්නේ නූගතුන් හා මෝඝ පුරුෂයින්ය,එතැන ගන්නේ නූගතුන් හා මෝඝ පුරුෂයින්ය,එතැන ගන්නේ නූගතුන් හා මෝඝ පුරුෂයින් ය
+train_transcripts_corrected.csv,76893,openslr,particle_spacing_yanshaya_like,බවත්ය -> බවත් ය,තමන් විශ්වාස කරන බවත්ය,තමන් විශ්වාස කරන බවත්ය,තමන් විශ්වාස කරන බවත් ය
+train_transcripts_corrected.csv,77332,openslr,particle_spacing_yanshaya_like,වැදගත්ය. -> වැදගත් ය.,ශ්‍රී ලාංකේය බෞද්ධයනට අන් හැම උත්සවයකට ම වඩා වැදගත්ය.,ශ්‍රී ලාංකේය බෞද්ධයනට අන් හැම උත්සවයකට ම වඩා වැදගත්ය.,ශ්‍රී ලාංකේය බෞද්ධයනට අන් හැම උත්සවයකට ම වඩා වැදගත් ය.
+train_transcripts_corrected.csv,77444,openslr,particle_spacing_yanshaya_like,වැව්ය. -> වැව් ය.,මෙම අනවසර පතල් සැබැවින් ම පතල් නොව මහ වැව්ය.,මෙම අනවසර පතල් සැබැවින් ම පතල් නොව මහ වැව්ය.,මෙම අනවසර පතල් සැබැවින් ම පතල් නොව මහ වැව් ය.
+train_transcripts_corrected.csv,77775,openslr,particle_spacing_yanshaya_like,වැදගත්ය -> වැදගත් ය,මෙකී ගැටළු මගහරවා ගැනීම වෙනුවෙන් වැදගත්ය,මෙකී ගැටළු මගහරවා ගැනීම වෙනුවෙන් වැදගත්ය,මෙකී ගැටළු මගහරවා ගැනීම වෙනුවෙන් වැදගත් ය
+train_transcripts_corrected.csv,77937,openslr,rakaranshaya_missing_zwj,යුක්රේන -> යුක්‍රේන,යුරෝපයට සහයෝගය දක්වන යුක්රේන රජය,යුරෝපයට සහයෝගය දක්වන යුක්රේන රජය,යුරෝපයට සහයෝගය දක්වන යුක්‍රේන රජය
+train_transcripts_corrected.csv,78044,openslr,particle_spacing_yanshaya_like,ශාලාවන්ය. -> ශාලාවන් ය.,"මුල්ම ස්ථානය වූයේ, ධර්ම ශාලාවන්ය.","මුල්ම ස්ථානය වූයේ, ධර්ම ශාලාවන්ය.","මුල්ම ස්ථානය වූයේ, ධර්ම ශාලාවන් ය."
+train_transcripts_corrected.csv,78277,openslr,particle_spacing_yanshaya_like,බවත්ය. -> බවත් ය.,එවන් මවාපාන ලද චරිත හමු නොවන බවත්ය.,එවන් මවාපාන ලද චරිත හමු නොවන බවත්ය.,එවන් මවාපාන ලද චරිත හමු නොවන බවත් ය.
+train_transcripts_corrected.csv,78547,openslr,particle_spacing_yanshaya_like,වැදගත්ය -> වැදගත් ය,අධ්‍යයනය කිරීම වැදගත්ය,අධ්‍යයනය කිරීම වැදගත්ය,අධ්‍යයනය කිරීම වැදගත් ය
+train_transcripts_corrected.csv,78679,openslr,particle_spacing_yanshaya_like,තරම්ය -> තරම් ය,උගේ සිරුරේ දිග පළල සෙන්ටිමීටර් දහයක් තරම්ය,උගේ සිරුරේ දිග පළල සෙන්ටිමීටර් දහයක් තරම්ය,උගේ සිරුරේ දිග පළල සෙන්ටිමීටර් දහයක් තරම් ය
+train_transcripts_corrected.csv,78760,openslr,particle_spacing_yanshaya_like,ප්‍රමාණවත්ය -> ප්‍රමාණවත් ය,බස් රථයකට ගොඩවුවත් ප්‍රමාණවත්ය,බස් රථයකට ගොඩවුවත් ප්‍රමාණවත්ය,බස් රථයකට ගොඩවුවත් ප්‍රමාණවත් ය
+train_transcripts_corrected.csv,79284,openslr,particle_spacing_yanshaya_like,සිත්ය. -> සිත් ය.,මාර්ග සිත්ය.,මාර්ග සිත්ය.,මාර්ග සිත් ය.
+train_transcripts_corrected.csv,79880,openslr,particle_spacing_yanshaya_like,බුද්ධිමත්ය. -> බුද්ධිමත් ය.,අතිශයෙන් බුද්ධිමත්ය.,අතිශයෙන් බුද්ධිමත්ය.,අතිශයෙන් බුද්ධිමත් ය.
+train_transcripts_corrected.csv,80051,openslr,particle_spacing_yanshaya_like,අදහසින්ය. -> අදහසින් ය.,අසරණයකු වශයෙන් කවරකුට හෝ පිළිසරණක් වන අදහසින්ය.,අසරණයකු වශයෙන් කවරකුට හෝ පිළිසරණක් වන අදහසින්ය.,අසරණයකු වශයෙන් කවරකුට හෝ පිළිසරණක් වන අදහසින් ය.
+train_transcripts_corrected.csv,80287,openslr,particle_spacing_yanshaya_like,යහපත්ය. -> යහපත් ය.,ආර්ථිකය ඉතා යහපත්ය.,ආර්ථිකය ඉතා යහපත්ය.,ආර්ථිකය ඉතා යහපත් ය.
+train_transcripts_corrected.csv,83741,openslr,particle_spacing_yanshaya_like,වැදගත්ය. -> වැදගත් ය.,"සත්‍යවාදී වීම, අතිශයින් වැදගත්ය.","සත්‍යවාදී වීම, අතිශයින් වැදගත්ය.","සත්‍යවාදී වීම, අතිශයින් වැදගත් ය."
+train_transcripts_corrected.csv,84127,openslr,particle_spacing_yanshaya_like,සඳහන්ය. -> සඳහන් ය.,අථර්ව වේදයේ සඳහන්ය.,අථර්ව වේදයේ සඳහන්ය.,අථර්ව වේදයේ සඳහන් ය.
+train_transcripts_corrected.csv,84139,openslr,particle_spacing_yanshaya_like,බවත්ය. -> බවත් ය.,කෙරීගෙන යන බවත්ය.,කෙරීගෙන යන බවත්ය.,කෙරීගෙන යන බවත් ය.
+train_transcripts_corrected.csv,85050,openslr,particle_spacing_yanshaya_like,දේශනාවන්ය. -> දේශනාවන් ය.,සංග්‍රහ වී ඇති දේශනාවන්ය.,සංග්‍රහ වී ඇති දේශනාවන්ය.,සංග්‍රහ වී ඇති දේශනාවන් ය.
+train_transcripts_corrected.csv,85160,openslr,yanshaya_typo,අය්යේ -> අයියේ,අනේ අය්යේ වෙන්න පුළුවන්.,අනේ අය්යේ වෙන්න පුළුවන්.,අනේ අයියේ වෙන්න පුළුවන්.
+train_transcripts_corrected.csv,85190,openslr,particle_spacing_yanshaya_like,අතිමහත්ය. -> අතිමහත් ය.,සිදුවූවායයි කියන විනාශය ද අතිමහත්ය.,සිදුවූවායයි කියන විනාශය ද අතිමහත්ය.,සිදුවූවායයි කියන විනාශය ද අතිමහත් ය.
+train_transcripts_corrected.csv,85358,openslr,yanshaya_typo,බ්යිබලයේ -> බයිබලයේ,එමෙන් ම ඔබ බ්යිබලයේ වචන සමඟ,එමෙන් ම ඔබ බ්යිබලයේ වචන සමඟ,එමෙන් ම ඔබ බයිබලයේ වචන සමඟ
+train_transcripts_corrected.csv,85725,openslr,particle_spacing_yanshaya_like,ප්‍රීතිමත්ය. -> ප්‍රීතිමත් ය.,ආර්ථික තත්ත්වය යහපත් වන අතර ගෘහ ජීවිතය ප්‍රීතිමත්ය.,ආර්ථික තත්ත්වය යහපත් වන අතර ගෘහ ජීවිතය ප්‍රීතිමත්ය.,ආර්ථික තත්ත්වය යහපත් වන අතර ගෘහ ජීවිතය ප්‍රීතිමත් ය.
+train_transcripts_corrected.csv,86396,openslr,particle_spacing_yanshaya_like,වලින්ය. -> වලින් ය.,මිත්‍රත්වයේ කොන්දේසි වලින්ය.,මිත්‍රත්වයේ කොන්දේසි වලින්ය.,මිත්‍රත්වයේ කොන්දේසි වලින් ය.
+train_transcripts_corrected.csv,87005,openslr,particle_spacing_yanshaya_like,සටන්කරුවන්ය -> සටන්කරුවන් ය,අධික පැරණි සටන්කරුවන්ය,අධික පැරණි සටන්කරුවන්ය,අධික පැරණි සටන්කරුවන් ය
+train_transcripts_corrected.csv,87420,openslr,particle_spacing_yanshaya_like,පමණක්ය -> පමණක් ය,වෙඩි තැබීම සඳහා පමණක්ය,වෙඩි තැබීම සඳහා පමණක්ය,වෙඩි තැබීම සඳහා පමණක් ය
+train_transcripts_corrected.csv,87627,openslr,particle_spacing_yanshaya_like,යහපත්ය. -> යහපත් ය.,ගෘහ ජීවිතය යහපත්ය.,ගෘහ ජීවිතය යහපත්ය.,ගෘහ ජීවිතය යහපත් ය.
+train_transcripts_corrected.csv,88077,openslr,particle_spacing_yanshaya_like,විස්තරයන්ය. -> විස්තරයන් ය.,ශ්‍රී ලාංකික වංශකථා විස්තරයන්ය.,ශ්‍රී ලාංකික වංශකථා විස්තරයන්ය.,ශ්‍රී ලාංකික වංශකථා විස්තරයන් ය.
+train_transcripts_corrected.csv,88322,linga,particle_spacing_yanshaya_like,තෙරවරුන්ය. -> තෙරවරුන් ය.,"බුද්ධඝෝෂ, ධර්මපාල, ධර්මගුප්ත හා ගොදත්ත වැනි තෙරවරුන්ය.","බුද්ධඝෝෂ, ධර්මපාල, ධර්මගුප්ත හා ගොදත්ත වැනි තෙරවරුන්ය.","බුද්ධඝෝෂ, ධර්මපාල, ධර්මගුප්ත හා ගොදත්ත වැනි තෙරවරුන් ය."
+train_transcripts_corrected.csv,88331,openslr,particle_spacing_yanshaya_like,ඇතිනම්ය. -> ඇතිනම් ය.,එසේ නොවී එය ගල් ගැසී ඇතිනම්ය.,එසේ නොවී එය ගල් ගැසී ඇතිනම්ය.,එසේ නොවී එය ගල් ගැසී ඇතිනම් ය.
+train_transcripts_corrected.csv,88663,openslr,particle_spacing_yanshaya_like,ශූරින්ය. -> ශූරින් ය.,සිත්තරා වනුයේ මහාචාර්ය ඇල්බට් ධර්මසිරි ශූරින්ය.,සිත්තරා වනුයේ මහාචාර්ය ඇල්බට් ධර්මසිරි ශූරින්ය.,සිත්තරා වනුයේ මහාචාර්ය ඇල්බට් ධර්මසිරි ශූරින් ය.
+train_transcripts_corrected.csv,88761,openslr,particle_spacing_yanshaya_like,වැදගත්ය. -> වැදගත් ය.,ජීවත් වීම ඉතාම වැදගත්ය.,ජීවත් වීම ඉතාම වැදගත්ය.,ජීවත් වීම ඉතාම වැදගත් ය.
+train_transcripts_corrected.csv,88932,openslr,particle_spacing_yanshaya_like,වැදගත්ය. -> වැදගත් ය.,ඉතා වැදගත්ය.,ඉතා වැදගත්ය.,ඉතා වැදගත් ය.
+train_transcripts_corrected.csv,89631,openslr,particle_spacing_yanshaya_like,අදහස්ය. -> අදහස් ය.,පිවිතුරු අදහස්ය.,පිවිතුරු අදහස්ය.,පිවිතුරු අදහස් ය.
+train_transcripts_corrected.csv,90091,openslr,particle_spacing_yanshaya_like,ගැනීමටත්ය. -> ගැනීමටත් ය.,ඇතැම් ලෙඩ සනීප කර ගැනීමටත්ය.,ඇතැම් ලෙඩ සනීප කර ගැනීමටත්ය.,ඇතැම් ලෙඩ සනීප කර ගැනීමටත් ය.
+train_transcripts_corrected.csv,90795,openslr,particle_spacing_yanshaya_like,යහපත්ය. -> යහපත් ය.,රැකියාවල නියුතු අයට යහපත්ය.,රැකියාවල නියුතු අයට යහපත්ය.,රැකියාවල නියුතු අයට යහපත් ය.
+train_transcripts_corrected.csv,91074,openslr,particle_spacing_yanshaya_like,සඳහන්ය -> සඳහන් ය,මුහුදු ජලය පැමිණි බව සඳහන්ය,මුහුදු ජලය පැමිණි බව සඳහන්ය,මුහුදු ජලය පැමිණි බව සඳහන් ය
+train_transcripts_corrected.csv,91593,openslr,particle_spacing_yanshaya_like,සහෝදරවරුන්ය -> සහෝදරවරුන් ය,ඔහුට උදවු කළේ බෝපගේ සහ උයන්ගොඩ සහෝදරවරුන්ය,ඔහුට උදවු කළේ බෝපගේ සහ උයන්ගොඩ සහෝදරවරුන්ය,ඔහුට උදවු කළේ බෝපගේ සහ උයන්ගොඩ සහෝදරවරුන් ය
+train_transcripts_corrected.csv,93088,openslr,particle_spacing_yanshaya_like,තෙවැදෑරුම්ය. -> තෙවැදෑරුම් ය.,තෙවැදෑරුම්ය.,තෙවැදෑරුම්ය.,තෙවැදෑරුම් ය.
+train_transcripts_corrected.csv,93693,openslr,particle_spacing_yanshaya_like,වෙනස්ය. -> වෙනස් ය.,මෙම දුම්රිය බිම් ගෙවල් මුහුණත් එකිනෙකට වෙනස්ය.,මෙම දුම්රිය බිම් ගෙවල් මුහුණත් එකිනෙකට වෙනස්ය.,මෙම දුම්රිය බිම් ගෙවල් මුහුණත් එකිනෙකට වෙනස් ය.
+train_transcripts_corrected.csv,94181,openslr,particle_spacing_yanshaya_like,අවසන්ය -> අවසන් ය,ක්‍රියාත්මක කැර අවසන්ය,ක්‍රියාත්මක කැර අවසන්ය,ක්‍රියාත්මක කැර අවසන් ය
+train_transcripts_corrected.csv,94752,openslr,particle_spacing_yanshaya_like,සඳහන්ය -> සඳහන් ය,එය බුදු වරයකුට පමණක් කළ හැකි දෙයක් බවද සඳහන්ය,එය බුදු වරයකුට පමණක් කළ හැකි දෙයක් බව ද සඳහන්ය,එය බුදු වරයකුට පමණක් කළ හැකි දෙයක් බව ද සඳහන් ය
+train_transcripts_corrected.csv,95438,openslr,rakaranshaya_missing_zwj,යුක්රේනය -> යුක්‍රේනය,අසළ වැසි යුක්රේනය හා සම්බන්ධ ගැටලුව,අසළ වැසි යුක්රේනය හා සම්බන්ධ ගැටලුව,අසළ වැසි යුක්‍රේනය හා සම්බන්ධ ගැටලුව
+train_transcripts_corrected.csv,95518,openslr,particle_spacing_yanshaya_like,වැදගත්ය. -> වැදගත් ය.,උද්දේශික හෙවත් පිළිම පූජාව ද වැදගත්ය.,උද්දේශික හෙවත් පිළිම පූජාව ද වැදගත්ය.,උද්දේශික හෙවත් පිළිම පූජාව ද වැදගත් ය.
+train_transcripts_corrected.csv,95876,openslr,particle_spacing_yanshaya_like,සේවකයන්ය. -> සේවකයන් ය.,මෙබඳු කෘතහස්ත රාජ්‍ය සේවකයන්ය.,මෙබඳු කෘතහස්ත රාජ්‍ය සේවකයන්ය.,මෙබඳු කෘතහස්ත රාජ්‍ය සේවකයන් ය.
+train_transcripts_corrected.csv,96767,openslr,particle_spacing_yanshaya_like,තිබීමෙන්ය -> තිබීමෙන් ය,එහි නිරතවන්නන් තුළ දැඩි උත්සාහය තිබීමෙන්ය,එහි නිරතවන්නන් තුළ දැඩි උත්සාහය තිබීමෙන්ය,එහි නිරතවන්නන් තුළ දැඩි උත්සාහය තිබීමෙන් ය
+train_transcripts_corrected.csv,97283,openslr,particle_spacing_yanshaya_like,යහපත්ය. -> යහපත් ය.,නිරතවූවන්ට යහපත්ය.,නිරතවූවන්ට යහපත්ය.,නිරතවූවන්ට යහපත් ය.
+train_transcripts_corrected.csv,97516,openslr,rakaranshaya_missing_zwj,ඕල්ඩ්රින් -> ඕල්ඩ්‍රින්,එඩ්වින් ඕල්ඩ්රින් පාසලේ දී ඉතා දක්ෂ ශිෂ්‍යයෙක් වූයේ ය,එඩ්වින් ඕල්ඩ්රින් පාසලේ දී ඉතා දක්ෂ ශිෂ්‍යයෙක් වූයේ ය,එඩ්වින් ඕල්ඩ්‍රින් පාසලේ දී ඉතා දක්ෂ ශිෂ්‍යයෙක් වූයේ ය
+train_transcripts_corrected.csv,97524,linga,particle_spacing_yanshaya_like,වෙනස්ය. -> වෙනස් ය.,ඇති විය හැකි තත්ත්වය මෙයට වෙනස්ය.,ඇති විය හැකි තත්ත්වය මෙයට වෙනස්ය.,ඇති විය හැකි තත්ත්වය මෙයට වෙනස් ය.
+train_transcripts_corrected.csv,97607,openslr,particle_spacing_yanshaya_like,දැන්ය. -> දැන් ය.,දේවදත්ත හිමියන්ට කල්පනා වන්නේ දැන්ය.,දේවදත්ත හිමියන්ට කල්පනා වන්නේ දැන්ය.,දේවදත්ත හිමියන්ට කල්පනා වන්නේ දැන් ය.
+train_transcripts_corrected.csv,98867,openslr,particle_spacing_yanshaya_like,ආණ්ඩුවෙන්ය. -> ආණ්ඩුවෙන් ය.,වියදම ආණ්ඩුවෙන්ය.,වියදම ආණ්ඩුවෙන්ය.,වියදම ආණ්ඩුවෙන් ය.
+train_transcripts_corrected.csv,99096,openslr,particle_spacing_yanshaya_like,ක්‍රියාකලාපයන්ය -> ක්‍රියාකලාපයන් ය,ඔවුන්ගේ ක්‍රියාකලාපයන්ය,ඔවුන්ගේ ක්‍රියාකලාපයන්ය,ඔවුන්ගේ ක්‍රියාකලාපයන් ය
+train_transcripts_corrected.csv,99361,openslr,particle_spacing_yanshaya_like,වුවන්ය -> වුවන් ය,අධ්‍යාපනික වශයෙන් කුජිත වුවන්ය,අධ්‍යාපනික වශයෙන් කුජිත වුවන්ය,අධ්‍යාපනික වශයෙන් කුජිත වුවන් ය
+train_transcripts_corrected.csv,99627,openslr,particle_spacing_yanshaya_like,ඇතුලත්ය. -> ඇතුලත් ය.,දෘෂ්ටීන්ගෙන් සමන්විත කතාන්දරක් ඇතුලත්ය.,දෘෂ්ටීන්ගෙන් සමන්විත කතාන්දරක් ඇතුලත්ය.,දෘෂ්ටීන්ගෙන් සමන්විත කතාන්දරක් ඇතුලත් ය.
+train_transcripts_corrected.csv,99859,openslr,particle_spacing_yanshaya_like,තරම්ය. -> තරම් ය.,සිදු වන විමර්ශන ක්‍රියාවලියක් නැති තරම්ය.,සිදු වන විමර්ශන ක්‍රියාවලියක් නැති තරම්ය.,සිදු වන විමර්ශන ක්‍රියාවලියක් නැති තරම් ය.
+train_transcripts_corrected.csv,101281,openslr,particle_spacing_yanshaya_like,අමනුෂ්‍යයයන්ය. -> අමනුෂ්‍යයයන් ය.,මුන් මනුෂ්‍යයන් විනාශ කරන්න ආපු අමනුෂ්‍යයයන්ය.,මුන් මනුෂ්‍යයන් විනාශ කරන්න ආපු අමනුෂ්‍යයයන්ය.,මුන් මනුෂ්‍යයන් විනාශ කරන්න ආපු අමනුෂ්‍යයයන් ය.
+train_transcripts_corrected.csv,101293,openslr,particle_spacing_yanshaya_like,තුළින්ය. -> තුළින් ය.,සමාජ රටාව තුළින්ය.,සමාජ රටාව තුළින්ය.,සමාජ රටාව තුළින් ය.
+train_transcripts_corrected.csv,101420,openslr,particle_spacing_yanshaya_like,පමණක්ය -> පමණක් ය,එසේ වුවහොත් පමණක්ය යන්නයි ඔවුන්ගේ විශ්වාසය.,එසේ වුවහොත් පමණක්ය යන්නයි ඔවුන්ගේ විශ්වාසය.,එසේ වුවහොත් පමණක් ය යන්නයි ඔවුන්ගේ විශ්වාසය.
+train_transcripts_corrected.csv,102500,openslr,particle_spacing_yanshaya_like,අවස්ථාවන්ය -> අවස්ථාවන් ය,අභ්‍යන්තරික සේවාස්ථ පුහුණු අවස්ථාවන්ය,අභ්‍යන්තරික සේවාස්ථ පුහුණු අවස්ථාවන්ය,අභ්‍යන්තරික සේවාස්ථ පුහුණු අවස්ථාවන් ය
+train_transcripts_corrected.csv,102538,openslr,particle_spacing_yanshaya_like,යහපත්ය. -> යහපත් ය.,නිරතවූවන්ට යහපත්ය.,නිරතවූවන්ට යහපත්ය.,නිරතවූවන්ට යහපත් ය.
+train_transcripts_corrected.csv,102661,openslr,particle_spacing_yanshaya_like,යහපත්ය -> යහපත් ය,ශික්‍ෂාපද කැඩීම යහපත්ය යන්න නොවන බව,ශික්‍ෂාපද කැඩීම යහපත්ය යන්න නොවන බව,ශික්‍ෂාපද කැඩීම යහපත් ය යන්න නොවන බව
+train_transcripts_corrected.csv,103491,openslr,particle_spacing_yanshaya_like,සඳහන්ය -> සඳහන් ය,මහාවංසයේ සඳහන්ය,මහාවංසයේ සඳහන්ය,මහාවංසයේ සඳහන් ය
+train_transcripts_corrected.csv,103543,openslr,particle_spacing_yanshaya_like,ලෙසත්ය -> ලෙසත් ය,තමාට ළඟා නො විය හැකි දෙයක් ලෙසත්ය,තමාට ළඟා නො විය හැකි දෙයක් ලෙසත්ය,තමාට ළඟා නො විය හැකි දෙයක් ලෙසත් ය
+train_transcripts_corrected.csv,103615,openslr,particle_spacing_yanshaya_like,අම්බලමක්ය -> අම්බලමක් ය,අම්බලමක්ය කියන්නේ පුරාණ ලංකාවේ පැවති,අම්බලමක්ය කියන්නේ පුරාණ ලංකාවේ පැවති,අම්බලමක් ය කියන්නේ පුරාණ ලංකාවේ පැවති
+train_transcripts_corrected.csv,104069,openslr,particle_spacing_yanshaya_like,වැදගත්ය -> වැදගත් ය,සිහියට නඟා ගැනීම වැදගත්ය,සිහියට නඟා ගැනීම වැදගත්ය,සිහියට නඟා ගැනීම වැදගත් ය
+train_transcripts_corrected.csv,104536,openslr,particle_spacing_yanshaya_like,ගැනීමටත්ය. -> ගැනීමටත් ය.,ඒ සඳහා ඔවුන්ගේ නිල ආශීර්වාදය ලබා ගැනීමටත්ය.,ඒ සඳහා ඔවුන්ගේ නිල ආශීර්වාදය ලබා ගැනීමටත්ය.,ඒ සඳහා ඔවුන්ගේ නිල ආශීර්වාදය ලබා ගැනීමටත් ය.
+train_transcripts_corrected.csv,105576,openslr,particle_spacing_yanshaya_like,වැදගත්ය -> වැදගත් ය,භෞතික වශයෙන් ද එකට සිටීම වැදගත්ය,භෞතික වශයෙන් ද එකට සිටීම වැදගත්ය,භෞතික වශයෙන් ද එකට සිටීම වැදගත් ය
+train_transcripts_corrected.csv,105811,openslr,particle_spacing_yanshaya_like,ප්‍රයෝජනයන්ය. -> ප්‍රයෝජනයන් ය.,අටපිරිකරෙහි ඇති ප්‍රයෝජනයන්ය.,අටපිරිකරෙහි ඇති ප්‍රයෝජනයන්ය.,අටපිරිකරෙහි ඇති ප්‍රයෝජනයන් ය.
+train_transcripts_corrected.csv,105831,openslr,rakaranshaya_typo,කොච්ච්ර -> කොච්චර,හිතන්න කොච්ච්ර අමාරු වෙයිද,හිතන්න කොච්ච්ර අමාරු වෙයි ද,හිතන්න කොච්චර අමාරු වෙයි ද
+train_transcripts_corrected.csv,106126,openslr,particle_spacing_yanshaya_like,ප්‍රමාණවත්ය. -> ප්‍රමාණවත් ය.,එහි සම්බන්ධතාවය පසක් කර ගැනීමට ප්‍රමාණවත්ය.,එහි සම්බන්ධතාවය පසක් කර ගැනීමට ප්‍රමාණවත්ය.,එහි සම්බන්ධතාවය පසක් කර ගැනීමට ප්‍රමාණවත් ය.
+train_transcripts_corrected.csv,106162,openslr,particle_spacing_yanshaya_like,මොලයෙන්ය -> මොලයෙන් ය,ඇස් දෙකක් ඇතත් ලෝකය දැකිය යුත්තේ මොලයෙන්ය,ඇස් දෙකක් ඇතත් ලෝකය දැකිය යුත්තේ මොලයෙන්ය,ඇස් දෙකක් ඇතත් ලෝකය දැකිය යුත්තේ මොලයෙන් ය
+train_transcripts_corrected.csv,106215,openslr,particle_spacing_yanshaya_like,සඳහන්ය -> සඳහන් ය,එය බුදු වරයකුට පමණක් කළ හැකි දෙයක් බවද සඳහන්ය,එය බුදු වරයකුට පමණක් කළ හැකි දෙයක් බව ද සඳහන්ය,එය බුදු වරයකුට පමණක් කළ හැකි දෙයක් බව ද සඳහන් ය
+train_transcripts_corrected.csv,106254,openslr,particle_spacing_yanshaya_like,මස්ය -> මස් ය,විශේෂය වන්නේ ද ගව මස්ය,විශේෂය වන්නේ ද ගව මස්ය,විශේෂය වන්නේ ද ගව මස් ය
+train_transcripts_corrected.csv,106257,openslr,particle_spacing_yanshaya_like,මුරගල්ය. -> මුරගල් ය.,මීළඟට හමුවන්නේ පුන්කලස් සහිත මුරගල්ය.,මීළඟට හමුවන්නේ පුන්කලස් සහිත මුරගල්ය.,මීළඟට හමුවන්නේ පුන්කලස් සහිත මුරගල් ය.
+train_transcripts_corrected.csv,106733,openslr,particle_spacing_yanshaya_like,මුරගල්ය. -> මුරගල් ය.,මීළඟට හමුවන්නේ පුන්කලස් සහිත මුරගල්ය.,මීළඟට හමුවන්නේ පුන්කලස් සහිත මුරගල්ය.,මීළඟට හමුවන්නේ පුන්කලස් සහිත මුරගල් ය.
+train_transcripts_corrected.csv,107056,openslr,particle_spacing_yanshaya_like,ඇතුළත්ය. -> ඇතුළත් ය.,කිසිඳු අඩුවකින් තොරව ම දේශනාවල ඇතුළත්ය.,කිසිඳු අඩුවකින් තොරව ම දේශනාවල ඇතුළත්ය.,කිසිඳු අඩුවකින් තොරව ම දේශනාවල ඇතුළත් ය.

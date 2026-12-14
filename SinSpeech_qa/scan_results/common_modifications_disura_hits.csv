@@ -1,0 +1,39 @@
+rule_file,original_word,corrected_word,split,source_dataset,transcript
+common_modifications_disura.csv,දෙවල්,දේවල්,train,youtube,එතකොට එයාගේ ළමා කාලයේ එහෙම එහෙම ගොඩ දෙවල් political ගොඩ research area ගොඩකට මේක යන්න ඕන
+common_modifications_disura.csv,මෙක,මේක,train,youtube,ඊළඟට අපි බලමු ram එක ගැන මේ වෙනකොට eight GB ram එකක් තමයි ලැප්ටොප් එකක තියෙන අඩුම මට්ටම හැබැයි මෙක එච්චර සාර්ථක විකල්පයක් නෙවෙයි
+common_modifications_disura.csv,තිබුන,තිබුණ,train,youtube,ඉතින් හිතන්නකො web sites කීපයක එකම දේ සම්බන්ධව එකකට එකක් නොගැළපෙන පරස්පර විරෝධී කරුණු තිබුන කියලා
+common_modifications_disura.csv,මිණිමැරුම,මිනීමැරුම,train,openslr,මොහු මෙම මිණිමැරුම සිදු වූ ආකාරය සිතින් මවාගත්
+common_modifications_disura.csv,කලේ,කළේ,train,youtube,එතකොට අපි දන්නවා මිනිස්සු ක්ලික් කලේ කොළ ඇපල් එක කියලා ඔන්න දැන් ඔන්න හොඳයි හැබැයි
+common_modifications_disura.csv,තිබුන,තිබුණ,train,bizbrains,කොහොමද මේ මේ මේක investments කරන්න smartly investments කරන්න කියන එකත් ඇත්තටම අපේ ගොඩක් කට්ටිය අහලා තිබුන මොකද කට්ටිය අහලා තිබුන මේක කොහොමද fixed deposits වල දානවද
+common_modifications_disura.csv,තිබුන,තිබුණ,train,youtube,ps 5 design එකට වඩා මම තාමත් ආසයි ps 4 එකේ තිබුන minimalise සහ compact look එකට
+common_modifications_disura.csv,එත්,ඒත්,train,linga,එත් ඉතින් අපිම ප්‍රශ්න හදාගෙන
+common_modifications_disura.csv,තිබුන,තිබුණ,train,linga,විහිළු කතා තිබුන වැඩසටහන් තිබුනා.
+common_modifications_disura.csv,මෙක,මේක,train,youtube,අණුව ඇතුළේ මෙක සම්බන්ධ වෙන්නේ අණුව ඇතුළේ තමයි මේ බන්ධන hydrogen බන්ධන සකස්වන්නේ
+common_modifications_disura.csv,කලේ,කළේ,train,bizbrains,මිල දී ගන්න එක හරි ආසාවට අපි කරා. මොකද අපි finance degree නෙ කරේ ජයවර්ධනපුර campus එකේ. එතකොට අපි කලේ broker form වලට ගිහිල්ලා brokers ලා ගාව ඉතින් බලාගෙන ඉන්නවා ඉතින් පුළුල් තිරයේ දාලා තියනවා කොටස් මිල මේම යනවා යනවා.
+common_modifications_disura.csv,මෙක,මේක,train,bizbrains,අනිත් කාරණේ personal loan අරන් දැන් සමහර කට්ටියට මෙක හරි ගිහිල්ලා ඇති මගෙන් මේ ළඟදි එක්කෙනෙක් ඇවිල්ලා ඇහුව මේ personal loan එකක් අරන් මේ share market දැම්මොත්
+common_modifications_disura.csv,කලේ,කළේ,train,youtube,කිසි දේකට බය වෙන්න එපා මල්ලි. මං අර උදෙත් කතා කලේ මල්ලි අර ඇත්තමද කියන්නේ කියලා බලගන්න. අවුලක් නෑනේ
+common_modifications_disura.csv,දෙවල්,දේවල්,train,bizbrains,හැබැයි ඉතින් අනූ ගාණක් කියනේ අපිට තව මාර improve වෙන්න දෙවල් තියෙනවා. ඉතින් රට දියුණු කරන්න නම් එතකොට ඒ දර් ශක වල ඉස්සරහට smv හන්දා මේගොල්ලො ගිහිල්ලා තියෙනවා නම් smv දියුණු කිරීම තමයි ලංකාව කරන්න ඕනේ මගේ personal belief එක තමයි
+common_modifications_disura.csv,තිබුන,තිබුණ,train,youtube,එහෙම එකක් නැහැ ඒ විදිහේ policy එකක් තිබුන 2022 23 කාල වල දී
+common_modifications_disura.csv,ත්‍රිමාණ,ත්‍රිමාන,train,youtube,ත්‍රිමාණ හැඩය නැති වීම නැත්නම් වෙනස් වීම අපි දුස්ස්වභාවීකරනය කියලා කියනවා
+common_modifications_disura.csv,ඇමරිකාව,ඇමෙරිකාව,train,youtube,foreign කට්ටිය පිටරට කට්ටිය පිටරට කියන්නේ මෙහෙමයි රටවල් තියෙනව හරිද ඒ කියන්නේ ඇමරිකාව යුරෝපයේ
+common_modifications_disura.csv,මෙක,මේක,train,bizbrains,"මම මේක ගන්නේ මෙක ගොඩ දාගන්න සහ consistently මම මෙකෙ ඉන්නවා. මගේ decision ඔක්කොම data driven තමයි මම ගන්නේ. මම මේ data data data කියලා ඔයාට කියන්නෙම, අපේ තරුණ අයට, මේක බලන්නේ ගොඩක් තරුණ කට්ටිය නේ. තරුණ කට්ටිය decisions ගන්න ඕනම data ත් එක්ක."
+common_modifications_disura.csv,ඇමරිකාව,ඇමෙරිකාව,train,openslr,මුළු ඇමරිකාව ම බියෙන් සලිත කරවන
+common_modifications_disura.csv,කලේ,කළේ,train,bizbrains,"mobile phone එකේ නෙ decisions ගන්නේ. ඉතින් mobile phone එක base කරලා decision ගන්න කෙනෙක්ට ඔයාට business එක පෙන්නෙ නැත්තම් digital space එකේ, digital space එකේ ඔයාට business එක පේන visibility එක ඔයා create කලේ"
+common_modifications_disura.csv,ලස්සනවිත්‍රපටියක්,ලස්සන චිත්‍රපටියක්,train,openslr,ලස්සනවිත්‍රපටියක් ගැනය
+common_modifications_disura.csv,මිණිමැරුම,මිනීමැරුම,train,openslr,මොහු මෙම මිණිමැරුම සිදු වූ ආකාරය සිතින් මවාගත්
+common_modifications_disura.csv,දෙවල්,දේවල්,train,youtube,අපි යන්න ඔන්න මෙන්න තියලා තමයි දෙවල් ටිකක් ලෑස්ති කරගන්නේ. ඉතින් ඒ ගොල්ලෝ එන්ඩ ඕන ඉස්සෙල්ලා. අපි 3 ට යනවා කියන්නේ කට්ටිය 2
+common_modifications_disura.csv,තිබුන,තිබුණ,train,youtube,අර කලින් තිබුන feet දෙකට වඩා ලොකු feet දෙකක් drive එකත් එක්ක එනවා මොකද disk drive එක සෙට් කරාට පස්සේ console එකේ යට කොටසේ මහත වැඩි වෙන නිසා
+common_modifications_disura.csv,කලේ,කළේ,train,youtube,නෑ ඇත්තටම පක්ෂයේ විදේශ ප්‍රතිපත්තිය සකස් කිරීම සම්බන්ධව කණ්ඩායමක් සමඟ කටයුතු කලේ එකට මමත්
+common_modifications_disura.csv,තිබුන,තිබුණ,train,youtube,"10 pro එකේ, Galaxy S24 Ultra එකේ තිබුන විදියේ telephoto lens එකක් ඒවි."
+common_modifications_disura.csv,උබ,උඹ,train,youtube,මට හැමදේටම මහසෝනා වගේ හිටියේ උබ
+common_modifications_disura.csv,ඇමරිකාව,ඇමෙරිකාව,train,youtube,ඒක පැහැදිලි කරගන්න අපි ආයෙමත් ලංකාවම උදාහරණයකට ගනිමුකෝ ඇමරිකාව කියන්නේ මිලියන 340 ක ජනගහනයක් තියෙන රටක්
+common_modifications_disura.csv,දෙවල්,දේවල්,train,youtube,හැබැයි කවුරු හරි කෙනෙක් හිතනවනං මේ කොන්දේසි ශ්‍රී ලංකාවේ අයට අළුත් දෙවල් කියලා
+common_modifications_disura.csv,එත්,ඒත්,train,linga,එත් කොහොමටත් මේක
+common_modifications_disura.csv,කලේ,කළේ,validation,linga,අප ඊළඟට ගමන් කලේ ජල තටාකය වෙතයි
+common_modifications_disura.csv,ඇමරිකාව,ඇමෙරිකාව,validation,youtube,දෙවැනි ලෝක යුද්ධයට පස්සේ නිෂ්පාදනය කරන්නේ ඇමරිකාව
+common_modifications_disura.csv,තිබුන,තිබුණ,validation,youtube,භාවාත්මක ලෙස තමන්ගේ සහකාරිය මත රඳා පවතින විදිහේ පෞරුෂයක් හිට්ලර්ට ඇති වෙන්නේ අර මව සහ පියා අතර තිබුන පෞරුෂයන් දෙකේ
+common_modifications_disura.csv,තත්වයෙන්,තත්ත්වයෙන්,validation,openslr,පැරණි තත්වයෙන් ම අදටත් පවතී.
+common_modifications_disura.csv,කදුලු,කඳුළු,validation,openslr,කදුලු නැතුව හිතින් අඩන එක
+common_modifications_disura.csv,තිබුන,තිබුණ,validation,openslr,ගුප්ත විදියට තිබුන ම
+common_modifications_disura.csv,කදුලු,කඳුළු,test,openslr,ඉකිගගහ කදුලු පෙරාගෙන අඩනවට වඩා අමාරුයි
+common_modifications_disura.csv,භූමියතුලදී,භූමිය තුළ දී,test,openslr,මේ ආශ්‍රම භූමියතුලදී ඉවතලන්නේ

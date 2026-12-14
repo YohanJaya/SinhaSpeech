@@ -1,0 +1,394 @@
+rule_file,original_word,corrected_word,split,source_dataset,transcript
+corrected_31.csv,ක්‍රියාකාරිත්වය,ක්‍රියාකාරීත්වය,train,youtube,ඩොනමෝර් ආණ්ඩුක්‍රම ප්‍රතිසංස්කරණය හරහා දේශපාලන ක්‍රියාකාරිත්වය වැඩි වෙලා ඒ වගේම වාමාංශික ව්‍යාපාර හරහා
+corrected_31.csv,නොවැලැක්විය,නොවැළැක්විය,train,openslr,නොවැලැක්විය හැක්කකි
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,ඌව පළාත් සභා මැතිවරණයේ දී දැකගත හැකිය
+corrected_31.csv,බවය,බව ය,train,openslr,විසි වී ඇති බවය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,ඇස සංවර කර ගත හැකිය
+corrected_31.csv,බවය,බව ය,train,openslr,ලබා දිය යුතු බවය
+corrected_31.csv,බවය,බව ය,train,openslr,වල් වැදී ඇති බව නොදන්නා බවය
+corrected_31.csv,නොවීය,නොවී ය,train,openslr,මුදලක් ද ඔහු අත නොවීය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,ආගමනයට සමාන කළ හැකිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,සිදු විය හැකිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,පෙන්වා දී ම සඳහා ඉදිරිපත් කළ හැකිය
+corrected_31.csv,පැහැදිලිය,පැහැදිලි ය,train,openslr,යුග ජීවිතය අඳුරු කිරීමට හේතු වන බව පැහැදිලිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,රස පූර්ණ කෘතියක් බවත් පෙන්වා දිය හැකිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,හඳුනාගත හැකිය
+corrected_31.csv,විමසීය,විමසී ය,train,openslr,කොහාට ද යන්නේ යනුවෙන් විමසීය
+corrected_31.csv,නොසැලකිලිමත්භාවය,නොසැලකිලිමත් භාවය,train,linga,ඔවුන් තුළ ඒ පිළිබඳ පවතින නොසැලකිලිමත්භාවය නිසාය.
+corrected_31.csv,සිටය,සිට ය,train,openslr,එළඹෙන්නේ සීතාවක යුගයේ සිටය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,හැඳින්වීමට හැකිය
+corrected_31.csv,බලව්‍යූහය,බල ව්‍යූහය,train,linga,අගරජුගේ කේන්ද්‍රීය බලව්‍යූහය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,මින් මැනගත හැකිය
+corrected_31.csv,අවමය,අවම ය,train,youtube,මේ ක්ෂේත්‍රයට අදාළ වෘත්තීය සමිති එක්කත් ඒ කමිටුව සාකච්චා කරා 24ක වැටුප් ගැලවුමකට සීයට විසි හතර තමා අවමය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,තවත් බොහෝ තැන් මෙහි සොයා ගත හැකිය
+corrected_31.csv,බවය,බව ය,train,openslr,වසර දහස් ගණනක් ජීවත් වූ යෝගීන් සිටි බවය
+corrected_31.csv,බවය,බව ය,train,openslr,තමන්ට විසඳුමක් ලබා දිය යුතු බවය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,සිංහරාජයේ දී දැකිය හැකිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,සැලකිය හැකිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,මෙනම් යැයි පෙන්වා දිය හැකිය
+corrected_31.csv,පොලිසිය,පොලීසිය,train,openslr,අධික වේගය අනතුරට හේතු වන්නට ඇති බව පොලිසිය කියයි
+corrected_31.csv,පොලිසිය,පොලීසිය,train,openslr,බදුල්ල පොලිසිය පවසයි
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,අද ද ලොව පුරා රාජ්‍යවලා ද දැකිය හැකිය
+corrected_31.csv,කීවේය,කීවේ ය,train,openslr,සිදු වී ඇති ඇබැද්දිය කීවේය
+corrected_31.csv,බවය,බව ය,train,openslr,වල් වැදී ඇති බව නොදන්නා බවය
+corrected_31.csv,ඥාණය,ඤාණය,train,openslr,බුද්ධාලම්භන පී්‍රතිය සහ බුද්ධ ඥාණය ද
+corrected_31.csv,පංතිය,පන්තිය,train,bizbrains,හරි කැමති ඔයා කිව්ව අර ඉහළ මධ්‍යම පංතිය සහ යමක් කමක් ඉගෙන ගත්තා අපේ කොල්ලො ටික කොල්ලො කෙල්ලො ටික එතකොට එ growth story එකේ remarkable story එකේ part එකක් වෙන්න
+corrected_31.csv,ලැබීය,ලැබී ය,train,openslr,ඇගේ විධිමත් ජීවිතය අවුල් කරනු ලැබීය
+corrected_31.csv,බවය,බව ය,train,openslr,බේරා ගත් බවය හා දිවි හිමියෙන්
+corrected_31.csv,බවය,බව ය,train,openslr,තම රාජධානියෙන් ඉවත් නොවන බවය
+corrected_31.csv,අත්‍යවශ්‍යය,අත්‍යවශ්‍ය ය,train,openslr,අධ්‍යාපනඥයින් විසින් යොමු වීම අත්‍යවශ්‍යය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,රෝගියාට සිහි එළවා විෂ පැතිරීම වළක්වා ගැනීමට හැකිය
+corrected_31.csv,නොවීය,නොවී ය,train,openslr,නැවත ලිවීමට ඔහුට කඩදාසි නොවීය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,නව දෘෂ්ටි කෝණයකින් බැලිය හැකිය
+corrected_31.csv,ගැනීමටය,ගැනීමට ය,train,openslr,අපිට මඩ එන එක වළක්වා ගැනීමටය
+corrected_31.csv,කීවේය,කීවේ ය,train,openslr,ඔහු කීවේය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,නව දෘෂ්ටි කෝණයකින් බැලිය හැකිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,පිරිත් මණ්ඩපවල දැකිය හැකිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,පැහැදිලි පෙනුමක් ලබාගත හැකිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,විනාඩි පහකට වැඩි කාලයක් ජලයේ රැඳී සිටිය හැකිය
+corrected_31.csv,පොලිසිය,පොලීසිය,train,openslr,අධික වේගය අනතුරට හේතු වන්නට ඇති බව පොලිසිය කියයි
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,සංයෝග කරනු ද දැකිය හැකිය
+corrected_31.csv,කියාය,කියා ය,train,openslr,දන්නවද මේ ලෝකේ කැරකෙන්නේ ඉර වටේ කියාය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,හඳුනාගත හැකිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,සම්බුද්ධ ධර්මය පහළ වූ දිනය හැටියට සැලකිය හැකිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,ඉතා ඉහළින් දැකිය හැකිය
+corrected_31.csv,අවශ්‍යය,අවශ්‍ය ය,train,openslr,ඔවුනට අවශ්‍යය වනුයේ ලාභ ඉපැයීම පමණි
+corrected_31.csv,මහද්වීපය,මහාද්වීපය,train,youtube,"උතුරු අත්ලන්තික්, ඒ කියන්නේ ඇමරිකානු මහද්වීපය අවට ප්‍රදේශයේදි අපි කියනවා"
+corrected_31.csv,අවශ්‍යය,අවශ්‍ය ය,train,openslr,කියන්න අවශ්‍යය නැහැනේ
+corrected_31.csv,කීවේය,කීවේ ය,train,openslr,කනට කොඳුරා කුමක්දෝ කීවේය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,නිගමනය කළ හැකිය
+corrected_31.csv,කීවේය,කීවේ ය,train,openslr,පයිප්පයට මොනවාදෝ ඇතුළු කරමින් හෝම්ස් කීවේය
+corrected_31.csv,කීවේය,කීවේ ය,train,openslr,බුදුරජාණන් වහන්සේ වෙත පැමිණ මෙසේ කීවේය
+corrected_31.csv,යුතුය,යුතු ය,train,linga,සජීවී සංකේතයක් බැව් නොවළහා පැවසිය යුතුය
+corrected_31.csv,වූවාය,වූවා ය,train,openslr,නතර වූවාය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,රෝගියාට සිහි එළවා විෂ පැතිරීම වළක්වා ගැනීමට හැකිය
+corrected_31.csv,අධ්‍යනය,අධ්‍යයනය,train,youtube,අපේ ඒ දේ සවිස්තරාත්මකව RNA වල කෘත්‍යයන් අධ්‍යනය කරනවා.
+corrected_31.csv,මඳය,මඳ ය,train,openslr,මඳය වටකුරු ස්වභාවයෙන් යුක්ත විය.
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,උඹගේ ලිපිය සමස්තයක් වශයෙන් පිළිගත හැකිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,තවත් බොහෝ තැන් මෙහි සොයා ගත හැකිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,ප්‍රතිනිර්මාණයක් ද විය හැකිය
+corrected_31.csv,පොලිසිය,පොලීසිය,train,openslr,අනතුර සිදු වී ඇති බව පොලිසිය කියයි.
+corrected_31.csv,කියාය,කියා ය,train,openslr,කිරි ඕනෑ තරම් එයි කියාය
+corrected_31.csv,පොලිසිය,පොලීසිය,train,openslr,හික්කඩුව පොලිසිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,දරන උත්සාහය හඳුනාගත හැකිය
+corrected_31.csv,බවය,බව ය,train,openslr,තමන් ප්‍රතික්ෂේප කරන බවය
+corrected_31.csv,දෙපාර්ශ්වය,දෙපාර්ශවය,train,openslr,රජයේ නීතිඥ ශිෂ්‍ය නායකයෝ දෙපාර්ශ්වය ම ඉන්නවාද?
+corrected_31.csv,මහළුවිය,මහලු විය,train,openslr,තිස් පහෙන් මහළුවිය එනවා කීම නම් විහිළුවක්.
+corrected_31.csv,පොලිසිය,පොලීසිය,train,youtube,මහනුවර ජාතික රෝහලට ඇතුළත් කර තිබෙනවා. නාය යාමේ අවදානමත් සමඟ නිවාස 25 ක ජනතාව ඉවත් කෙරුණේ පොලිසිය සහ යුද හමුදාවේ මැදිහත්වීමෙන්.
+corrected_31.csv,අත්‍යවශ්‍යය,අත්‍යවශ්‍ය ය,train,openslr,එරෙහි ව දැඩි ක්‍රියාමාර්ග ගැනීම ද අත්‍යවශ්‍යය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,අපේක්‍ෂා කළ හැකිය
+corrected_31.csv,පොලිසිය,පොලීසිය,train,openslr,බදුල්ල පොලිසිය විසින් අත්අඩංගුවට ගත් බව
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,කෙනෙකුට ගැටළුවක් ඇති විය හැකිය
+corrected_31.csv,පැහැදිලිය,පැහැදිලි ය,train,openslr,අතිශයින් ම පැහැදිලිය
+corrected_31.csv,රූපලාවන්‍යකරණය,රූපලාවණ්‍යකරණය,train,openslr,නියම රූපලාවන්‍යකරණය යි
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,අපට දැකගත හැකිය
+corrected_31.csv,කළේය,කළේ ය,train,linga,පියනේ වූ ජලය බිඳක් පානය කළේය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,පෙන්වා දී ම සඳහා ඉදිරිපත් කළ හැකිය
+corrected_31.csv,පැහැදිලිය,පැහැදිලි ය,train,openslr,භාවනා ප්‍රගුණ කිරීම බව පැහැදිලිය
+corrected_31.csv,කියාය,කියා ය,train,openslr,මේ පුතු ඇතුන් රෑනක් මැද රජ වේ ය කියාය
+corrected_31.csv,වූවාය,වූවා ය,train,openslr,ගේ පුරා යන්නට වූවාය
+corrected_31.csv,බවය,බව ය,train,openslr,එය රජයේ නීතියට පටහැනි බවය
+corrected_31.csv,ලැබීය,ලැබී ය,train,openslr,උපරිම නවක වදයක් ඔහුට දෙනු ලැබීය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,සිදු විය හැකිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,මේ ගී ජනප්‍රිය වීමට හේතු වූවා විය හැකිය
+corrected_31.csv,අවශ්‍යය,අවශ්‍ය ය,train,openslr,"උත්සාහය, කැපවීම, අවංක බව ආදිය අවශ්‍යය ය."
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,ඉතා ඉහළින් දැකිය හැකිය
+corrected_31.csv,ජිවත්විය,ජිවත් විය,train,openslr,සමගියෙන් ජිවත්විය යුතු බවයි
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,මේ කරුණුවලින් භික්ෂුව කුමන නිකායකට අයත්දැයි දැනගත හැකිය
+corrected_31.csv,පොලිසිය,පොලීසිය,train,youtube,පරික්ෂා කරපු නිල කෙනෙක්. මේ පුද්ගලයන්ව පොලිසිය නිරතුරුවම පරීක්ෂා කරනවා. ඔහුට සතියකට වතාවක්
+corrected_31.csv,දුන්නාය,දුන්නා ය,train,linga,ප්‍රශ්නවලට සවන් දුන්නාය
+corrected_31.csv,ජිවත්විය,ජිවත් විය,train,openslr,සමගියෙන් ජිවත්විය යුතු බවයි
+corrected_31.csv,පොලිසිය,පොලීසිය,train,openslr,මියගොස් ඇති බවද පොලිසිය පැවසුව
+corrected_31.csv,කුටියේය,කුටියේ ය,train,linga,විස්තර කුටියේය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,අද වන විටත් සංඝ සමාජයේ බොහෝ විකෘතීන් දැකිය හැකිය
+corrected_31.csv,නොවීය,නොවී ය,train,openslr,'සුනිල් අයියා ගැන විශේෂයක් නොවීය
+corrected_31.csv,පොලිසිය,පොලීසිය,train,openslr,ඊට අමතර ව මෙහි දී පොලිසිය
+corrected_31.csv,වූවාය,වූවා ය,train,openslr,සමාජයට අත්‍යවශ්‍ය චරිතයක් වූවාය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,ප්‍රබල සමාජ ව්‍යාපාරයක් බවට පත් විය හැකිය
+corrected_31.csv,ප්‍රකටය,ප්‍රකට ය,train,openslr,ප්‍රතිකාර කළ බව ප්‍රකටය
+corrected_31.csv,පැහැදිලිය,පැහැදිලි ය,train,openslr,භාවනා ප්‍රගුණ කිරීම බව පැහැදිලිය
+corrected_31.csv,වූවාය,වූවා ය,train,openslr,නතර වූවාය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,පෙන්වා දිය හැකිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,සැලකිය හැකිය
+corrected_31.csv,පැහැදිලිය,පැහැදිලි ය,train,openslr,භාවනා ප්‍රගුණ කිරීම බව පැහැදිලිය
+corrected_31.csv,තිරණය,තීරණය,train,youtube,ඔය අවුරුදු 50 කියන කතාව එන්නේ පරීක්ෂණ කරන්න තිරණය කිරීම සම්බන්ධයෙන්
+corrected_31.csv,රූපලාවන්‍යකරණය,රූපලාවණ්‍යකරණය,train,openslr,නියම රූපලාවන්‍යකරණය යි
+corrected_31.csv,නොවීය,නොවී ය,train,openslr,මුදලක් ද ඔහු අත නොවීය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,කෙනෙකුට ගැටළුවක් ඇති විය හැකිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,හැඳින්වීමට හැකිය
+corrected_31.csv,අයිය,අයියා,train,openslr,ඇත්තට ම අයිය ද මල්ලි ද කියලා දන්නේ නැති වීම
+corrected_31.csv,නොවීය,නොවී ය,train,openslr,එය සාර්ථක නොවීය
+corrected_31.csv,පොලිසිය,පොලීසිය,train,youtube,පොලිසිය නිවේදනය කළේ ජාතික ජන බලවේගය පාර්ලිමේන්තු මන්ත්‍රී අශෝක රන්වලගේ
+corrected_31.csv,මඳය,මඳ ය,train,openslr,මඳය වටකුරු ස්වභාවයෙන් යුක්ත විය.
+corrected_31.csv,බවය,බව ය,train,openslr,කිරිපිටි කර්මාන්තශාලාවකට පමණක් බවය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,අපේක්‍ෂා කළ හැකිය
+corrected_31.csv,කියාය,කියා ය,train,openslr,කිරි ඕනෑ තරම් එයි කියාය
+corrected_31.csv,පැහැදිලිය,පැහැදිලි ය,train,openslr,බව පැහැදිලිය
+corrected_31.csv,අධ්‍යනය,අධ්‍යයනය,train,youtube,protein සංෂේශනයේදී TRNA වල කාර්යභාරය අපි පැහැදිලිව අධ්‍යනය කරනවා
+corrected_31.csv,නිසාය,නිසා ය,train,linga,ගවේෂකයා පිටුපසට වූයේ ඌ ගැන දන්නා කියන නිසාය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,අපට දැකගත හැකිය
+corrected_31.csv,කීවේය,කීවේ ය,train,openslr,බුදුරජාණන් වහන්සේ වෙත පැමිණ මෙසේ කීවේය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,පෙන්වා දිය හැකිය
+corrected_31.csv,පොලිසිය,පොලීසිය,train,openslr,ක්‍රියාත්මක වී ඇති පොලිසිය
+corrected_31.csv,නොවීය,නොවී ය,train,openslr,අවශ්‍ය මාර්ගය තැනීමක් නොවීය
+corrected_31.csv,පැහැදිලිය,පැහැදිලි ය,train,openslr,භාවනා ප්‍රගුණ කිරීම බව පැහැදිලිය
+corrected_31.csv,බවය,බව ය,train,openslr,කටයුතු කළ නොහැකි බවය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,ඔය කරුණු ඔයිටත් වඩා හොඳින් ඉදිරිපත් කළ හැකිය සිතමි
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,හේතුඵල දහම විනිවිද දැක්ක හැකිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,අයිවන්ගෙන් වැඩක් ගත හැකිය
+corrected_31.csv,තත්වය,තත්ත්වය,train,youtube,සමකාලීන තිබුණු ලෝක දේශපාලන තත්වය කෙරෙහි අවධානය යොමු කළේ ඒ නිසා
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,ඇස සංවර කර ගත හැකිය
+corrected_31.csv,කීවේය,කීවේ ය,train,openslr,ළඟ දී තවත් පිරිසක් බඳවා ගන්නා බවද කීවේය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,ප්‍රබල සමාජ ව්‍යාපාරයක් බවට පත් විය හැකිය
+corrected_31.csv,ගැනීමටය,ගැනීමට ය,train,openslr,අපිට මඩ එන එක වළක්වා ගැනීමටය
+corrected_31.csv,වූවාය,වූවා ය,train,openslr,සමාජයට අත්‍යවශ්‍ය චරිතයක් වූවාය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,විනාඩි පහකට වැඩි කාලයක් ජලයේ රැඳී සිටිය හැකිය
+corrected_31.csv,වූවාය,වූවා ය,train,openslr,දරුවන් හතර දෙනකුගේ මවක වූවාය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,ලියා පල කළ හැකිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,නම් විශ්වාස කළ හැකිය
+corrected_31.csv,නොවීය,නොවී ය,train,openslr,'සුනිල් අයියා ගැන විශේෂයක් නොවීය
+corrected_31.csv,බවය,බව ය,train,openslr,එම පීඩනය යළි පැටවෙන බවය
+corrected_31.csv,නොවීය,නොවී ය,train,openslr,අංගවිකල තත්ත්වයක් ඇති නොවීය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,සම්බුද්ධ ධර්මය පහළ වූ දිනය හැටියට සැලකිය හැකිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,පියුමක් ලෙස සැලකිය හැකිය
+corrected_31.csv,බුද්ධමත්විය,බුද්ධිමත් විය,train,openslr,අප වඩාත් බුද්ධමත්විය යුතු කාලය එළැඹ තිබේ
+corrected_31.csv,ආකර්ශනීය,ආකර්ෂණීය,train,linga,අද මහත් ආකර්ශනීය පින්කමක්
+corrected_31.csv,යායුතුය,යා යුතු ය,train,openslr,මේ ගමන යායුතුය
+corrected_31.csv,ලැබීය,ලැබී ය,train,openslr,එම එංජිම රත්මලාන දුම්රිය ස්ථානයේ පසෙක ගාල්කරනු ලැබීය
+corrected_31.csv,අවශ්‍යය,අවශ්‍ය ය,train,openslr,අවශ්‍යය බැවිනි.
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,කාටුනයකින් ඉදිරිපත් කළ හැකිය
+corrected_31.csv,පැහැදිලිය,පැහැදිලි ය,train,openslr,භාවනා ප්‍රගුණ කිරීම බව පැහැදිලිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,මේ අයුරින් කොටස්වලට කඩා ඉගැන්විය හැකිය
+corrected_31.csv,අනුවය,අනුව ය,train,openslr,දැන් උද්ධමනය ගණනය කරන්නේ ඒ අනුවය
+corrected_31.csv,ලැබීය,ලැබී ය,train,openslr,රුවන් දෙසතියකට රැඳවුම්ගත කරනු ලැබීය
+corrected_31.csv,අධ්‍යනය,අධ්‍යයනය,train,youtube,"මෙතෙක් කල් අපි අධ්‍යනය කළ අන්තඃ අණුක බන්ධන, අණුව ඇතුළේ තමයි බන්ධන සකස් වෙවී තිබුනේ."
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,විනාඩි පහකට වැඩි කාලයක් ජලයේ රැඳී සිටිය හැකිය
+corrected_31.csv,පැහැදිලිය,පැහැදිලි ය,train,openslr,වීර කාව්‍යයක් පමණක් වන බව පැහැදිලිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,ප්‍රබල සමාජ ව්‍යාපාරයක් බවට පත් විය හැකිය
+corrected_31.csv,පැහැදිලිය,පැහැදිලි ය,train,openslr,වීර කාව්‍යයක් පමණක් වන බව පැහැදිලිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,ඔය කරුණු ඔයිටත් වඩා හොඳින් ඉදිරිපත් කළ හැකිය සිතමි
+corrected_31.csv,බවය,බව ය,train,openslr,තවමත් මුදා නොගත් ප්‍රදේශයක් බවය නොවේද?
+corrected_31.csv,කියාය,කියා ය,train,openslr,අධිරාජ නයකු කියාය
+corrected_31.csv,අයිය,අයියා,train,openslr,ඇත්තට ම අයිය ද මල්ලි ද කියලා දන්නේ නැති වීම
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,දක්වන විස්තරය අතිශයින් ම අගය කළ හැකිය
+corrected_31.csv,වීය,වී ය,train,openslr,ප්‍රභාකරන්ට අවශ්‍ය වීය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,යම් තරමක සහනයක් අපේක්‍ෂා කළ හැකිය
+corrected_31.csv,අධ්‍යනය,අධ්‍යයනය,train,youtube,සරලව ඔබට ප්‍රකාශ කළා මේ ආකාර 4 කොහොමද සකස් වෙලා තිබෙන්නේ කියලා අපි දැන් සවිස්තරාත්මක අධ්‍යනය කරමු
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,එකම නාමය ඕනෑ ම ස්ථානයක කිහිප තැනක භාවිතා කළ හැකිය
+corrected_31.csv,පැහැදිලිය,පැහැදිලි ය,train,openslr,තිබූ බව පැහැදිලිය
+corrected_31.csv,බවය,බව ය,train,openslr,වසර දහස් ගණනක් ජීවත් වූ යෝගීන් සිටි බවය
+corrected_31.csv,කියාය,කියා ය,train,openslr,අධිරාජ නයකු කියාය
+corrected_31.csv,ඥානය,ඤාණය,train,openslr,ඥානය ම ධනයක් වන බැවිනි.
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,රස පූර්ණ කෘතියක් බවත් පෙන්වා දිය හැකිය
+corrected_31.csv,යථාර්තය,යථාර්ථය,train,linga,සිනමාව තුළත් පවතින යථාර්තය ඕකයි
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,මේ කිසිවකින් තොර ව මෛත්‍රියෙන් එය සිදු කළ හැකිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,නම් විශ්වාස කළ හැකිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,මූර්තිමත් කෙරෙතියි සිතිය හැකිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,අපාගත විය හැකිය
+corrected_31.csv,පැහැදිලිය,පැහැදිලි ය,train,openslr,සිත මනා ව පිහිටුවී ම සම්බන්ධ ව බව පැහැදිලිය
+corrected_31.csv,පොලිසිය,පොලීසිය,train,openslr,හික්කඩුව පොලිසිය
+corrected_31.csv,කියාය,කියා ය,train,openslr,මේ පුතු ඇතුන් රෑනක් මැද රජ වේ ය කියාය
+corrected_31.csv,විටය,විට ය,train,openslr,එම වේලාව පමණ වන විටය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,මින් මැනගත හැකිය
+corrected_31.csv,ලැබීය,ලැබී ය,train,openslr,අලවා තිබෙනු දක්නට ලැබීය
+corrected_31.csv,ආර්ථීකය,ආර්ථිකය,train,openslr,ඉතින් මේවා බොරු වන විට අපේ මුළු ආර්ථීකය ම මුළුමනින් ම මුලාවකි.
+corrected_31.csv,ජිවත්විය,ජිවත් විය,train,openslr,සමගියෙන් ජිවත්විය යුතු බවයි
+corrected_31.csv,සංධීය,සන්ධීය,train,linga,මේක සංධීය රාජ්‍යයක් කියලා.
+corrected_31.csv,නොවැලැක්විය,නොවැළැක්විය,train,openslr,නොවැලැක්විය හැක්කකි
+corrected_31.csv,සම්බොජ්ක්ධංගය,සම්බොජ්ඣංගය,train,openslr,උපෙක්ඛා සම්බොජ්ක්ධංගය උපේක්ඛා නම්
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,සැලකිය හැකිය
+corrected_31.csv,නොවීය,නොවී ය,train,openslr,ප්‍රතිවිරෝධතා මතු නොවීය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,සම්බුද්ධ ධර්මය පහළ වූ දිනය හැටියට සැලකිය හැකිය
+corrected_31.csv,පොලිසිය,පොලීසිය,train,linga,පොලිසිය පවසයි
+corrected_31.csv,පැහැදිලිය,පැහැදිලි ය,train,openslr,බව පැහැදිලිය
+corrected_31.csv,අත්‍යවශ්‍යය,අත්‍යවශ්‍ය ය,train,openslr,පාකිස්තානයේ සහාය අත්‍යවශ්‍යය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,බුදුන් වහන්සේ වෙනුවට සධාතුක කරඬුව සහිත ව සිදුකළ හැකිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,මුස්ලිම් නීතිය නීතිගත කරන්නට සැරසෙන ආකාරය දැකිය හැකිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,සිදු විය හැකිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,සම්බුද්ධ ධර්මය පහළ වූ දිනය හැටියට සැලකිය හැකිය
+corrected_31.csv,අමාත්‍යාංශය,අමාත්‍යංශය,train,youtube,"මේ ඖෂධය මිල දී අරගෙන තියෙන්නේ, ඒ අදාළ සෞඛ්‍ය අමාත්‍යාංශය හා බැඳුණු ආයතන පද්ධතියේ ක්‍රමසම්පාදන ක්‍රමවේදය අනුව."
+corrected_31.csv,අනුවය,අනුව ය,train,openslr,දැන් උද්ධමනය ගණනය කරන්නේ ඒ අනුවය
+corrected_31.csv,පැහැදිලිය,පැහැදිලි ය,train,openslr,ඉමහත් ප්‍රයෝජන වන අයුරු පැහැදිලිය
+corrected_31.csv,වීය,වී ය,train,openslr,ප්‍රභාකරන්ට අවශ්‍ය වීය
+corrected_31.csv,පැහැදිලිය,පැහැදිලි ය,train,openslr,ගන්නා බව පැහැදිලිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,මේ කරුණුවලින් භික්ෂුව කුමන නිකායකට අයත්දැයි දැනගත හැකිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,යම් තරමක සහනයක් අපේක්‍ෂා කළ හැකිය
+corrected_31.csv,බවය,බව ය,train,openslr,ඔහු සිදුකොට ඇති බවය
+corrected_31.csv,උපාදනස්කන්ධය,උපාදානස්කන්ධය,train,linga,පංච උපාදනස්කන්ධය කියන වචනය.
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,අද වන විටත් සංඝ සමාජයේ බොහෝ විකෘතීන් දැකිය හැකිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,දේශීය ලක්ෂණයක් දැකිය හැකිය
+corrected_31.csv,දෙපාර්ශ්වය,දෙපාර්ශවය,train,openslr,ස්වාමිනී දෙපාර්ශ්වය ම ඉන්නවා
+corrected_31.csv,පොලිසිය,පොලීසිය,train,openslr,ක්‍රියාත්මක වී ඇති පොලිසිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,සංයෝග කරනු ද දැකිය හැකිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,විහාර බිම පුරා තිබෙනු දැකිය හැකිය
+corrected_31.csv,පැහැදිලිය,පැහැදිලි ය,train,openslr,බව පැහැදිලිය
+corrected_31.csv,කීවේය,කීවේ ය,train,openslr,බුදුරජාණන් වහන්සේ වෙත පැමිණ මෙසේ කීවේය
+corrected_31.csv,බවය,බව ය,train,openslr,ප්‍රඥාවෙන් සිතා බැලිය යුතු බවය
+corrected_31.csv,ආර්ථීකය,ආර්ථිකය,train,openslr,ඉතින් මේවා බොරු වන විට අපේ මුළු ආර්ථීකය ම මුළුමනින් ම මුලාවකි.
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,සම්බුද්ධ ධර්මය පහළ වූ දිනය හැටියට සැලකිය හැකිය
+corrected_31.csv,පැහැදිලිය,පැහැදිලි ය,train,openslr,ඉමහත් ප්‍රයෝජන වන අයුරු පැහැදිලිය
+corrected_31.csv,මඳය,මඳ ය,train,openslr,මඳය වටකුරු ස්වභාවයෙන් යුක්ත විය.
+corrected_31.csv,නොවීය,නොවී ය,train,openslr,'සුනිල් අයියා ගැන විශේෂයක් නොවීය
+corrected_31.csv,බවය,බව ය,train,openslr,භික්‍ෂුණියට ඉඳුරා ම නොමැති බවය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,රස පූර්ණ කෘතියක් බවත් පෙන්වා දිය හැකිය
+corrected_31.csv,ජිවිතය,ජීවිතය,train,linga,මේ මව සහ දියණිය ගත කරන ජිවිතය
+corrected_31.csv,එලිය,එළිය,train,youtube,අඳුරු නිම්නෙක එලිය වූවා නුබ
+corrected_31.csv,අත්‍යවශ්‍යය,අත්‍යවශ්‍ය ය,train,openslr,පාකිස්තානයේ සහාය අත්‍යවශ්‍යය
+corrected_31.csv,වූවාය,වූවා ය,train,openslr,අය ආඩම්බරකාරියක් වූවාය
+corrected_31.csv,අත්‍යාවශ්‍ය,අත්‍යවශ්‍ය,train,youtube,අද වෙනකොට campus student කෙනෙකුට laptop එකක් අරගන්නවා කියන්නේ සුඛෝපභෝගී දෙයක් වත් අමතර දෙයක් වත් නෙවෙයි එක අද වෙද්දි අපේ අධ්‍යාපන කටයුතුවලට අත්‍යාවශ්‍ය උපකරණයක්
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,හිම සේලයෙන් වැසී යන නිසා විය හැකිය
+corrected_31.csv,කළේය,කළේ ය,train,openslr,සිංහල පද යොදා නිර්මාණය කෙරුණු ගීත ඔහු ගායනා කළේය
+corrected_31.csv,පොලිසිය,පොලීසිය,train,openslr,ක්‍රියාත්මක වී ඇති පොලිසිය
+corrected_31.csv,අනවශ්‍යය,අනවශ්‍ය ය,train,openslr,වෙනත් අටුවාටීකා අනවශ්‍යය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,මුස්ලිම් නීතිය නීතිගත කරන්නට සැරසෙන ආකාරය දැකිය හැකිය
+corrected_31.csv,අවශ්‍යය,අවශ්‍ය ය,train,openslr,"උත්සාහය, කැපවීම, අවංක බව ආදිය අවශ්‍යය ය."
+corrected_31.csv,ගැනය,ගැන ය,train,openslr,ලස්සනවිත්‍රපටියක් ගැනය
+corrected_31.csv,ජනප්‍රියය,ජනප්‍රිය ය,train,openslr,තව්තිසා වැසි දෙවියන් අතර බෙහෙවින් ජනප්‍රියය
+corrected_31.csv,ඇතුලත්විය,ඇතුළත් විය,train,openslr,පුටු මාරු වීම ද ඇතුලත්විය යුතුය.
+corrected_31.csv,යුක්තය,යුක්ත ය,train,openslr,ඇති ප්‍රවේශයේ උළුවස්ස කැටයමින් යුක්තය
+corrected_31.csv,අවශ්‍යය,අවශ්‍ය ය,train,openslr,පෙරහර සඳහා අවශ්‍යය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,අපාගත විය හැකිය
+corrected_31.csv,ලැබීය,ලැබී ය,train,openslr,අවසර ලබා දීමට ද තීරණය කරනු ලැබීය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,පිරිත් මණ්ඩපවල දැකිය හැකිය
+corrected_31.csv,මගහැරවිය,මඟහැරවිය,train,openslr,වැඩිහිටියන්ට පහසුවෙන් මගහැරවිය නොහැකියි.
+corrected_31.csv,පැහැදිලිය,පැහැදිලි ය,train,openslr,භාවනා ප්‍රගුණ කිරීම බව පැහැදිලිය
+corrected_31.csv,තත්වය,තත්ත්වය,train,youtube,පිළිකාමය තත්වය මේ රෝගීන් ගාන අඩුවීමක් පේන්නේ නෑ. කාලයක් තිස්සේම මේකේ
+corrected_31.csv,මනුස්සය,මනුස්සයා,train,youtube,හරිනෙ එතකොට අර මනුස්සය හිතන්නේ එයා ඉන්නේ පොළොව පොළොව උඩ කියලා එයාට බොහොම පැහැදිලිව තෙරෙනවා
+corrected_31.csv,මඳය,මඳ ය,train,openslr,මඳය වටකුරු ස්වභාවයෙන් යුක්ත විය.
+corrected_31.csv,කියාය,කියා ය,train,openslr,කිරි ඕනෑ තරම් එයි කියාය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,පියුමක් ලෙස සැලකිය හැකිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,රුපියල් අතර දඩයක් නියම කළ හැකිය
+corrected_31.csv,නොවීය,නොවී ය,train,openslr,කිසිදු ආගමක් ප්‍රමුඛ නොවීය
+corrected_31.csv,කීවේය,කීවේ ය,train,openslr,ඔහු කීවේය
+corrected_31.csv,කියාය,කියා ය,train,openslr,පෙනී ගියේ ගැටබරු දෙවියන්ගේ භක්තිය කොපමණ ද කියාය
+corrected_31.csv,තත්වය,තත්ත්වය,train,youtube,මේ නියං තත්වය දරුණු ලෙස බලපානවා. එතකොට ඒ කොටස අපි හඳුන්වනවා මධ්‍යම අප්‍රිකානු සහෙල් කලාපය කියලා.
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,පහත යොමුවෙන් කියවිය හැකිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,එකවර සිදු විය හැකිය
+corrected_31.csv,කියාය,කියා ය,train,openslr,දේශපාලනඥයන්ට කියාය
+corrected_31.csv,සංගමයය,සංගමය ය,train,linga,එම සරසවියේ ශාස්ත්‍ර පීඨ ශිෂ්‍ය සංගමයය
+corrected_31.csv,නොවීය,නොවී ය,train,openslr,නැවත ලිවීමට ඔහුට කඩදාසි නොවීය
+corrected_31.csv,නොවීය,නොවී ය,train,openslr,සෙසු රටවලට එය එසේ නොවීය
+corrected_31.csv,ප්‍රකටය,ප්‍රකට ය,train,openslr,ප්‍රතිකාර කළ බව ප්‍රකටය
+corrected_31.csv,අධ්‍යනය,අධ්‍යයනය,train,youtube,පසුපස සිදු වන නඩු කටයුතු පිළිබඳව අධ්‍යනය කිරීමෙන් වැඩිදුර අවබෝධය ලබාගන්න
+corrected_31.csv,තත්වය,තත්ත්වය,train,bizbrains,අපි හැමදාම පවතින දේශපාලනඥයන්ට බැන බැනනේ අපි ඉන්නේ ඉතින් ඒවා තියනවා ආර්ථික තත්වය හැමදාම එක විදියට තියෙන්නේ නෑ ඔය ප්‍රශ්න ඔක්කොම තියනවා
+corrected_31.csv,පංතිමය,පන්තිමය,train,linga,පංතිමය සන්ධානයන්ගේ ස්වරූපය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,කිසිදු අභියෝගයකින් තොර ව දිනාගත හැකිය
+corrected_31.csv,තරඟය,තරගය,train,linga,"""ඔව් නෑ බෑ"" තරඟය නම්"
+corrected_31.csv,වූවාය,වූවා ය,train,openslr,දරුවන් හතර දෙනකුගේ මවක වූවාය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,පෙන්වා දී ම සඳහා ඉදිරිපත් කළ හැකිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,දේශීය ලක්ෂණයක් දැකිය හැකිය
+corrected_31.csv,බවය,බව ය,train,openslr,යමක් නොමැති බවය
+corrected_31.csv,බවය,බව ය,train,openslr,ලබා දිය යුතු බවය
+corrected_31.csv,සූත්‍රය,සුත්‍රය,train,openslr,ජීවක සූත්‍රය පිලිගන්නේද?
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,නව දෘෂ්ටි කෝණයකින් බැලිය හැකිය
+corrected_31.csv,බවය,බව ය,train,openslr,එය රජයේ නීතියට පටහැනි බවය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,උඹගේ ලිපිය සමස්තයක් වශයෙන් පිළිගත හැකිය
+corrected_31.csv,කීවේය,කීවේ ය,train,openslr,බුදුරජාණන් වහන්සේ වෙත පැමිණ මෙසේ කීවේය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,බව පිළිගත හැකිය
+corrected_31.csv,ලැබීය,ලැබී ය,train,openslr,මේ ළමුන් ගැන හැඳින්වීමක් කරනු ලැබීය
+corrected_31.csv,මහද්වීපය,මහාද්වීපය,train,youtube,ආසියානු මහද්වීපය රටවල්වල සහභාගිත්වයෙන් ආසියානු ක්‍රීඩා උළෙල පවත්වනවා
+corrected_31.csv,කීවේය,කීවේ ය,train,openslr,කනට කොඳුරා කුමක්දෝ කීවේය
+corrected_31.csv,දෙපාර්ශ්වය,දෙපාර්ශවය,train,openslr,රජයේ නීතිඥ ශිෂ්‍ය නායකයෝ දෙපාර්ශ්වය ම ඉන්නවාද?
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,නිගමනය කළ හැකිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,පින් කම සිදුකොට සැප සම්පත් ලබාගත හැකිය
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,රුපියල් අතර දඩයක් නියම කළ හැකිය
+corrected_31.csv,ස්ථූලතාවය,ස්ථුලතාවය,train,youtube,ස්ථූලතාවය වළක්වා ගන්න ඕනේ කායිකව ව්‍යායාමවල යෙදෙන්න ඕනේ
+corrected_31.csv,පැහැදිලිය,පැහැදිලි ය,train,openslr,බුදුරදුන් උත්තරීතර ශාස්තෘවරයකු බව පැහැදිලිය
+corrected_31.csv,අනුවය,අනුව ය,train,openslr,දැන් උද්ධමනය ගණනය කරන්නේ ඒ අනුවය
+corrected_31.csv,පොලිසිය,පොලීසිය,train,openslr,අධික වේගය අනතුරට හේතු වන්නට ඇති බව පොලිසිය කියයි
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,සම්බුද්ධ ධර්මය පහළ වූ දිනය හැටියට සැලකිය හැකිය
+corrected_31.csv,සිටය,සිට ය,train,openslr,මධ්‍ය මහා විද්‍යාලයකට ඇතුළත් වූ දින සිටය
+corrected_31.csv,අන්‍යෝන්‍ය,අන්‍යොන්‍ය,train,youtube,"විශේෂයෙන්ම මේ ගිවිසුම හරහා දෙපාර් ෂවය, දෙපාර් ෂවයේ අන්‍යෝන්‍ය යහපත වෙනුවෙන්"
+corrected_31.csv,හැකිය,හැකි ය,train,openslr,ඉරටු කූරක් අමුවෙන් කැමති හැඩයකට නැවිය හැකිය
+corrected_31.csv,ප්‍රකටය,ප්‍රකට ය,train,openslr,ප්‍රතිකාර කළ බව ප්‍රකටය
+corrected_31.csv,මදය,මඳය,train,youtube,මුලුන්ම ඔබ දකිනවා මෙ බිත්තර සුදු මදය අවලම්භයක් තියෙනවා
+corrected_31.csv,පොලිසිය,පොලීසිය,train,openslr,ඊට අමතර ව මෙහි දී පොලිසිය
+corrected_31.csv,නිෂ්පාදිතය,නිෂ්පාදිත ය,train,linga,දළ දේශීය නිෂ්පාදිතය තීරණය වන්නේ
+corrected_31.csv,ඇත්තාහුය,ඇත්තාහු ය,validation,linga,එහෙත් අපව සිංහල ජාතිය විසින් එක් කර ඇත්තාහුය
+corrected_31.csv,යුද්දය,යුද්ධය,validation,youtube,මේ දෙවෙනි ලෝක යුද්දය ගැන කියනකොට the holocaust එහෙමත් නැත්නම් යුදෙව් සමූලඝාතනය කියලා කියන එක
+corrected_31.csv,යුද්දය,යුද්ධය,validation,youtube,තමන්ගේ සමුපූර්ණ ආත්මයෙන්ම කම්පනය වුණා දෙවෙනි ලෝක යුද්දය නිසා
+corrected_31.csv,යුද්දය,යුද්ධය,validation,youtube,ඔබට සීරීස් එකක් කරන්න වෙනව දෙවෙනි ලෝක යුද්දය ගැන මිතුරනි ඒ නිසා මම කැමතියි හිට්ලර් පැත්තට හැරෙන්න මේ සෙරගෙම නිර්මාතෘවරයා
+corrected_31.csv,පංතිය,පන්තිය,validation,bizbrains,"ඉන්න ඉහළ මධ්‍යම පංතිය තුළ ලොකු බලාපොරොත්තුවක් තියෙනවා business එකක් පටන් ගන්න, business එකක් පටන් අරන් ගොඩයන්න."
+corrected_31.csv,නිශ්පාදනය,නිෂ්පාදනය,validation,bizbrains,"භාවිතයේ අර අපි කියන්නේ ඒක පුද්ගල දල දේශීය නිශ්පාදනය අපි ඩොලර් 4500ට උඩින් අපි ඉන්නේ. ඒ කියන්නේ වැඩි ආදායම් ලබන රටක් අපි. එතකොට කවුරුහරි අර අපි කියනවා, පටන් ගන්නකොටම අපේ කට්ටියගෙ ඔළුවේ අපි දාගන්න ඕන. අපි positively හිතන්න ඕන."
+corrected_31.csv,තත්වය,තත්ත්වය,validation,bizbrains,"මගේ ඉන්න මේ සමාජයේ සහ මගේ මේ තියෙන අපි හිතමුකෝ රැකියාවේ ව්‍යාපාරයේ තත්වය අනුව මේ වාහනය මට ගැළපෙනවද කියලා, මොකද සමහර වෙලාවල් තියෙනවා ඔයා යම් executive කෙනෙක් තරුණ විධායක නිලධාරියෙක් තරුණ විධායක නිලධාරියෙකු උනහම රවි, හරි තමන්ගේ ව්‍යාපාරය මුල හරිය පටන් ගෙන තමන් කරගෙන යන ව්‍යාපාර"
+corrected_31.csv,පැහැදිලිය,පැහැදිලි ය,validation,openslr,මෙහි සැරයටියේ වුවමනාව කුමක්ද යන්න පැහැදිලිය
+corrected_31.csv,හැකිය,හැකි ය,validation,openslr,කාන්තාවන් සඳහා සුවිශේෂී දිනයක් වන බව කිව හැකිය
+corrected_31.csv,බවය,බව ය,validation,openslr,ඔහු තම ගෝලයන් දැන දැන රවටන බවය
+corrected_31.csv,වූවාය,වූවා ය,validation,openslr,ඇය මගේ වෙනස් වීම දැක බියෙන් මොර දෙන්නට වූවාය
+corrected_31.csv,පැහැදිලිය,පැහැදිලි ය,validation,openslr,සදාචාර සම්පන්න වීමෙන් බව පැහැදිලිය
+corrected_31.csv,විමසීය,විමසී ය,validation,openslr,කුලපති මහතා විමසීය
+corrected_31.csv,බලතුලනය,බල තුලනය,validation,openslr,කලාපීය බලතුලනය තමන්ට අවැසි ලෙස භාවිතා කිරීමට
+corrected_31.csv,අවශ්‍යය,අවශ්‍ය ය,validation,openslr,ඔබට බුදුන් දැකීමට අවශ්‍යය නම්
+corrected_31.csv,හැකිය,හැකි ය,validation,openslr,ගව හිමියකුට ඉතා දුෂ්කර කාර්යයක් විය හැකිය
+corrected_31.csv,පැහැදිලිය,පැහැදිලි ය,validation,openslr,දැන් නන් පැහැදිලිය
+corrected_31.csv,දෙපාර්ශ්වය,දෙපාර්ශවය,validation,openslr,දෙපාර්ශ්වය ම අධිකරණය වෙත කැඳවිය යුතු
+corrected_31.csv,වූවාය,වූවා ය,validation,openslr,ටීවී නාලිකාවේ රැකියාවක නිරත වූවාය
+corrected_31.csv,පොලිසිය,පොලීසිය,validation,openslr,මෙම වැටලීම සිදුකළ බව පොලිසිය කියයි
+corrected_31.csv,පැහැදිලිය,පැහැදිලි ය,validation,openslr,විමසන්නේ සාහිත්‍යමය මානයකින් නොවන බව පැහැදිලිය
+corrected_31.csv,හැකිය,හැකි ය,validation,openslr,ඒ අනුව දැක ගත හැකිය
+corrected_31.csv,හැකිය,හැකි ය,validation,openslr,වෙනස ඇති කළ හැකිය යන ගැඹුරු සාකච්ඡාවක
+corrected_31.csv,වූවාය,වූවා ය,validation,openslr,පෙම්බස් දොඩමින් පසු වූවාය
+corrected_31.csv,විමසීය,විමසී ය,validation,openslr,කුලපති මහතා විමසීය
+corrected_31.csv,හැකිය,හැකි ය,validation,openslr,මාලිගාතැන්න වශයෙන් නම් වූවා යැයි සිතිය හැකිය
+corrected_31.csv,නොවෑලක්විය,නොවැළැක්විය,validation,openslr,නොවෑලක්විය නොහෑක.
+corrected_31.csv,ප්‍රදේශයේය,ප්‍රදේශයේ ය,validation,openslr,ඉහළ කොත්මලා ඔය ජලාශයේ ජල පෝෂක ප්‍රදේශයේය
+corrected_31.csv,හැකිය,හැකි ය,validation,openslr,ශුභ ඵල ළං කරගත හැකිය
+corrected_31.csv,හැකිය,හැකි ය,validation,openslr,ඉතා ලුහුඬින් මෙසේ දැක්විය හැකිය
+corrected_31.csv,මනුෂ්‍යය,මනුෂ්‍ය,validation,openslr,අද තියෙන දැනුම බිහිකළ මනුෂ්‍යය ම තමයි
+corrected_31.csv,පැහැදිලිය,පැහැදිලි ය,validation,openslr,දරණ බව පැහැදිලිය
+corrected_31.csv,හැකිය,හැකි ය,validation,openslr,සමාධි සැපයක් පවා උපදවා ගත හැකිය
+corrected_31.csv,කීවේය,කීවේ ය,validation,openslr,තම අදහස යැයි ඔහු කීවේය
+corrected_31.csv,බවය,බව ය,validation,openslr,දෙයක් නොවන බවය
+corrected_31.csv,හැකිය,හැකි ය,validation,openslr,ගණනාවක් තිබිය හැකිය
+corrected_31.csv,හැකිය,හැකි ය,validation,openslr,කිසියම් විවාදයකට කරුණක් විය හැකිය
+corrected_31.csv,අනුවය,අනුව ය,validation,openslr,අවශ්‍යථා අනුවය
+corrected_31.csv,යුක්තය,යුක්ත ය,validation,openslr,ඉන් පිටවීමට ගේට්ටු අටකින් ද යුක්තය
+corrected_31.csv,වූවාය,වූවා ය,validation,openslr,පෙම්බස් දොඩමින් පසු වූවාය
+corrected_31.csv,පැහැදිලිය,පැහැදිලි ය,validation,openslr,සිදුවුවක් බව පැහැදිලිය
+corrected_31.csv,පැහැදිලිය,පැහැදිලි ය,validation,openslr,බැඳී පවතින බව පැහැදිලිය
+corrected_31.csv,පැහැදිලිය,පැහැදිලි ය,validation,openslr,සාර්ථක ක්‍රමයක් නොවන බව පැහැදිලිය
+corrected_31.csv,ලොකුමරෝගය,ලොකුම රෝගය,test,linga,ලොකුමරෝගය තියෙන්නේ.
+corrected_31.csv,දෘෂ්ටිය,දෘෂ්ඨිය,test,youtube,ඒ හිත අතහරින්නැතුව ඒ දෘෂ්ටිය දුරු කරන්නැතුව මැරුණොත් එහෙම මැරිච්ච ගමන්ම නිරයේ උපදිනවා
+corrected_31.csv,දෘෂ්ටිය,දෘෂ්ඨිය,test,youtube,එයා සත්තු මරපු කෙනා ඔය නිඝණ්ටයගේ ශ්‍රාවකයෙක් සත්තු මරපු කෙනා අපායේ ඉපදුණේ සත්තු මරපු නිසා ද දෘෂ්ටිය නිසා ද
+corrected_31.csv,දෘෂ්ටිය,දෘෂ්ඨිය,test,youtube,ඒ දෘෂ්ටිය මං අපායේ යනවා. මට දැන් විසඳුමක් නෑ. ඉතින් අපි අපායේ යන එවුන්. ඒ අසරණකම ම එයා ගෙනියනවානේ අපායට
+corrected_31.csv,දෘෂ්ටිය,දෘෂ්ඨිය,test,youtube,මං මැරුණට පස්සේ අපායෙ ආයේ මට ගැලවෙන්න විදිහක් නෑ කියලා ඒ හිත ඒ දෘෂ්ටිය ඒ වචනේ
+corrected_31.csv,මනුස්සය,මනුස්සයා,test,youtube,"සත්තු මරන්නේ නැති වේලාව. එහෙනම් ගාමිණී බහුල වශයෙන් කරන දේ අනුව නම් අපායේ යන්නේ, ඔය මනුස්සය අපායේ යන්නේ නැහැනේ."
+corrected_31.csv,තත්වය,තත්ත්වය,test,bizbrains,decent professional කෙනෙක් වෙලා ඔයාට සමාජ තත්වය ගන්න ඕන්නම් සමහරවිට EV එක ඔයාට ගැළපෙන එකක් නෑ එහෙම වෙලාවක ඔයා හොඳ European brand එකකට ගියාට කිසි අවුලක් නෑ හැබැයි ඔයාට day to day මේ running
+corrected_31.csv,පැහැදිලිය,පැහැදිලි ය,test,openslr,ලෝකයේ ජනමාධ්‍ය මොන තරම් උනන්දුවකින් පසුවිණි දැයි පැහැදිලිය
+corrected_31.csv,හැකිය,හැකි ය,test,openslr,යම් තරමකින් පාලනය කර ගත හැකිය
+corrected_31.csv,හැකිය,හැකි ය,test,openslr,ඒ තුළින් ගැඹුරු අවබෝධයක් ලබා ගත හැකිය
+corrected_31.csv,හැකිය,හැකි ය,test,openslr,අඩු බව අත්දැකීමෙන් ප්‍රත්‍යක්ෂ කරගත හැකිය
+corrected_31.csv,බවය,බව ය,test,openslr,අශෝක දහම අන් දහමක් නොව බුදු දහම ම බවය
+corrected_31.csv,බවය,බව ය,test,openslr,සිංහල අළුත් අවුරුද්දේ ස්වභාවය ම එය බවය
+corrected_31.csv,හැකිය,හැකි ය,test,openslr,එවන් බස් සේවයක් ආරම්භ කළ හැකිය
+corrected_31.csv,හැකිය,හැකි ය,test,openslr,තරංග මාලා ශ්‍රවණය කළ හැකිය
+corrected_31.csv,හැකිය,හැකි ය,test,openslr,දෙල් යොදාගත හැකිය
+corrected_31.csv,හැකිය,හැකි ය,test,openslr,එම නිසා මිනිස් ආයුෂ ක්‍රමයෙන් අඩුවීමක් දැකිය හැකිය
+corrected_31.csv,අවශ්‍යය,අවශ්‍ය ය,test,openslr,විශේෂිත තණ බිම් අවශ්‍යය
+corrected_31.csv,හැකිය,හැකි ය,test,openslr,පාර්ලිමේන්තුවේ බලය ගැන කතාකරනු දැකිය හැකිය
+corrected_31.csv,පැහැදිලිය,පැහැදිලි ය,test,openslr,සම්මාසම්බුදු රජාණන් වහන්සේ සමන්විත බව පැහැදිලිය
+corrected_31.csv,බවය,බව ය,test,openslr,අවශ්‍ය මානසික ශක්තිය නොමැති බවය
+corrected_31.csv,පැහැදිලිය,පැහැදිලි ය,test,openslr,දැන් දකුණට ද එල්ල කර ඇති බව පැහැදිලිය
+corrected_31.csv,හැකිය,හැකි ය,test,openslr,ඉදිරියෙන් සිටින බව දැකගත හැකිය
+corrected_31.csv,සිටය,සිට ය,test,openslr,සිටය යුතු යයි නීතියක් ද නැත.
+corrected_31.csv,හැකිය,හැකි ය,test,openslr,අධ්‍යාපන ආයතන තුළ නිලධාරීවාදය ප්‍රබල ලෙසින් දැකගත හැකිය
+corrected_31.csv,නොවීය,නොවී ය,test,openslr,දැකීමේ ආශාව හුදෙක් මිත්‍යා සංකල්පයක් නොවීය
+corrected_31.csv,වූවාය,වූවා ය,test,openslr,මල්වතිය රෝගාතුර වූවාය
+corrected_31.csv,හැකිය,හැකි ය,test,openslr,ගොස් ආපසු පැමිණිය හැකිය
+corrected_31.csv,බවය,බව ය,test,openslr,දෙනෙකුට අඩු වන අලි සංඛ්‍යාවක් බවය
+corrected_31.csv,හැකිය,හැකි ය,test,openslr,වෙබ් අඩවියට පිවිසීමෙන් ප්‍රතිඵල ලබාගත හැකිය
+corrected_31.csv,ලැබීය,ලැබී ය,test,openslr,ඔහු වහා රෝහල් ගත කරනු ලැබීය
+corrected_31.csv,බවය,බව ය,test,openslr,හරියට ම විනාඩික් ගත වූ බවය
+corrected_31.csv,අවශ්‍යය,අවශ්‍ය ය,test,openslr,විශේෂිත තණ බිම් අවශ්‍යය
+corrected_31.csv,හැකිය,හැකි ය,test,openslr,දෙවියන් දැක ගත හැකිය
+corrected_31.csv,හැකිය,හැකි ය,test,openslr,කෙනෙකුට පෙන්විය හැකිය
+corrected_31.csv,නොවීය,නොවී ය,test,openslr,සිතුවත් එය එසේ නොවීය
+corrected_31.csv,නොවැළක්විය,නොවැළැක්විය,test,openslr,නොවැළක්විය හැක්කකි
+corrected_31.csv,යුක්තය,යුක්ත ය,test,openslr,සාහිත්‍යය ලක්‍ෂණවලින් යුක්තය
+corrected_31.csv,හැකිය,හැකි ය,test,openslr,එක් කුඩා ගසක පළක් ප්‍රමාණයක් දැකිය හැකිය
+corrected_31.csv,හැකිය,හැකි ය,test,openslr,රැකියාවක් කළ හැකිය
+corrected_31.csv,හැකිය,හැකි ය,test,openslr,එකී සතුරා විටෙක අල්ලපු වැටේ අන්‍යාගමිකයා විය හැකිය
+corrected_31.csv,වූවාය,වූවා ය,test,openslr,ඇය පසුකාලීන ව විදිසා සිටු දේවිය නමින් ප්‍රකට වූවාය
+corrected_31.csv,හැකිය,හැකි ය,test,openslr,විවිධ මතයන්ට එළැඹි ය හැකිය
+corrected_31.csv,හැකිය,හැකි ය,test,openslr,පදනම් කර ගත හැකිය
+corrected_31.csv,හැකිය,හැකි ය,test,openslr,සිරිපා මළුවේ ඇවිද යා හැකිය

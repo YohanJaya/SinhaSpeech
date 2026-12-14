@@ -1,0 +1,11 @@
+rule_file,original_word,corrected_word,split,source_dataset,transcript
+corrected_32.csv,යාවී,යාවි,train,openslr,අපි මැරිලා යාවී
+corrected_32.csv,යාලුවම,යාළුවම,train,linga,ඒත් අපේ යාලුවම
+corrected_32.csv,යාකලාම,යා කළාම,train,openslr,අන්තිමට ඒ දෙක යාකලාම
+corrected_32.csv,යාලුවම,යාළුවම,train,openslr,ඒත් අපේ යාලුවම
+corrected_32.csv,යාලුව,යාළුව,train,openslr,එයාගේ හොඳ ම යාලුව
+corrected_32.csv,යායුතුය,යා යුතු ය,train,openslr,මේ ගමන යායුතුය
+corrected_32.csv,යාවී,යාවි,train,openslr,ලෝකය මේ විදිහට ම යාවී
+corrected_32.csv,යාලුව,යාළුව,train,openslr,එයාගේ හොඳ ම යාලුව
+corrected_32.csv,යාවී,යාවි,train,openslr,ලෝකය මේ විදිහට ම යාවී
+corrected_32.csv,යාලුව,යාළුව,test,openslr,අභීගෙ හොඳ ම යාලුව නිසා

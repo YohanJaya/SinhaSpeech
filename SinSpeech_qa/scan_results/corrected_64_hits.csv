@@ -1,0 +1,2 @@
+rule_file,original_word,corrected_word,split,source_dataset,transcript
+corrected_64.csv,එක්වුණා,එක් වුණා,validation,openslr,අපේ සහකාරියන් සමඟ එක්වුණා ම

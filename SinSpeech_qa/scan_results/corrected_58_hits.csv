@@ -1,0 +1,2 @@
+rule_file,original_word,corrected_word,split,source_dataset,transcript
+corrected_58.csv,මෙහෙයවනු,මෙහෙය වනු,train,linga,පොහොය වැඩසටහන සහ භාවනා වැඩසටහන මෙහෙයවනු ලබන්නේ

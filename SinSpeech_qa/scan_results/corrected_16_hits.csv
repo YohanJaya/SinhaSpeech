@@ -1,0 +1,4 @@
+rule_file,original_word,corrected_word,split,source_dataset,transcript
+corrected_16.csv,නායකුයෙකුව,නායකයෙකුව,train,openslr,එකල දෙව්දතුන් වඩු නායකුයෙකුව
+corrected_16.csv,නායකයානායිකාව,නායිකාව,train,openslr,මුස්ලිම් චරිතයක් කතා නායකයානායිකාව වෙච්චි?
+corrected_16.csv,නාකිවුනාම,නාකි වුණා ම,train,openslr,නාකිවුනාම හෝ මියගිය විට.

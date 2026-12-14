@@ -1,0 +1,1110 @@
+rule_file,original_word,corrected_word,split,source_dataset,transcript
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,ඉතින් කොහොමද ශ්‍රී ලංකාවේ එකක් බිහි කරන්නේ?
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,කොහොමද කියලා කියහන්කෝ.
+corrected_48.csv,බවද,බව ද,train,openslr,සාක්‍ෂි සහිත ව ඔප්පු කළ හැකි වූ බවද
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,ලෝකයට පුළුවන් වෙයිද කියලා හිතන්නත් අමාරුයි.
+corrected_48.csv,මොකක්ද,මොකක් ද,train,youtube,එයා එනවා එයාට මාර බලයක් තියෙනවා එයා කරනවා අපි නොදන්න මාර මොකක්ද වැඩක්
+corrected_48.csv,මොකක්ද,මොකක් ද,train,youtube,මොකක්ද ඒගොල්ලන් වෙනම කරපු දේශපාලනිය. ඉතින් NPP එක බලයට ආවට පස්සේ බිමල් රත්නායක මහත්තයාගෙන් බිමල් රත්නායක මහත්තයාගේ නෝනාට
+corrected_48.csv,හින්ද,හින්දා,train,openslr,ඉතින් ඒ හින්ද ම අද කොටස නම් අනිවා
+corrected_48.csv,හැකිද,හැකි ද,train,openslr,ඒකමයි සිතිරට කරන්න හැකිද ඇහුවේ
+corrected_48.csv,සේවයක්ද,සේවයක් ද,train,openslr,විශේෂ ආපදා සේවයක්ද මෙහි ක්‍රියාත්මක ය
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,යන්නේ කොහොමද
+corrected_48.csv,කෙසේද,කෙසේ ද,train,openslr,හැසිරිය යුත්තේ කෙසේද
+corrected_48.csv,බවද,බව ද,train,openslr,ඔවුනට ද ප්‍රතිවිපාකවලට මුහුණ දීමට සිදු වන බවද කීවේය.
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,openslr,පිං පතා විසිකරන කාසියට පුළුවන්ද
+corrected_48.csv,කොහොමද,කොහොම ද,train,bizbrains,ඉතින් ඔය ඒකයි අපේ අලුතෙන් ව්‍යාපාර ව්‍යවසායක වල් පටන් ගන්න අපේ තරුණයො දැනගන්න ඕන මේ trust එක කියන මාර වැදගත් කියන එකම brand එකේ දී එතකොට ඔයාගේ brand එකේ part එකක් තමයි ඒ කොහොමද ඔයාගේ value system හදන එක මොකක්ද product එක කියන එක ඒ product එකත් එක්ක ඔයාගේ තියන මොනවද ඔයා මොන වගේ දේවල්වලට ද stand කරන්නේ කියන එක
+corrected_48.csv,මොකක්ද,මොකක් ද,train,bizbrains,ඉතින් ඔය ඒකයි අපේ අලුතෙන් ව්‍යාපාර ව්‍යවසායක වල් පටන් ගන්න අපේ තරුණයො දැනගන්න ඕන මේ trust එක කියන මාර වැදගත් කියන එකම brand එකේ දී එතකොට ඔයාගේ brand එකේ part එකක් තමයි ඒ කොහොමද ඔයාගේ value system හදන එක මොකක්ද product එක කියන එක ඒ product එකත් එක්ක ඔයාගේ තියන මොනවද ඔයා මොන වගේ දේවල්වලට ද stand කරන්නේ කියන එක
+corrected_48.csv,මොකක්ද,මොකක් ද,train,youtube,1453 x 215 මෙහෙම කොලේක ගණන් හැදුවොත් අපි හැමෝම බලයිනේ මොකක්ද මූ මේ කරන්නේ කියලා
+corrected_48.csv,මොකක්ද,මොකක් ද,train,bizbrains,"කාලෙක දැක්කා Cargills ආයතනයත්, ඒගොල්ල කරේ මොකක්ද වැඩිපුර parking තියන area එකක්, ඊට පස්සේ Cargills එක දැන් ඕගොල්ලෝ දකින super market chains ඕගොල්ලෝ බැලුවොත් එම, Cargills එක එන්නේ කොහොමද? Cargills එක එන්නේ movie theater එකයි, ඒ කියන්නේ film hall එකයි, complex එකක් විදියට ඒ කියන්නේ Cargills එකක් දැන් ඇවිල්ලා තියනවා ඒ විදියට."
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,ඒක නැති කරගන්නේ කොහොමද කියන එක
+corrected_48.csv,තියනවාද,තියනවා ද,train,youtube,තියනවාද දන්නේ නෑනේ. හැබැයි ජයසේන මේ කතන්දරේ කියනකොට
+corrected_48.csv,මොනවාද,මොනවා ද,train,youtube,අනුගමනය කරන්න පුළුවන් මූලික වළක්වා ගැනීමේ ක්‍රියාමාර්ග මොනවාද කියලා.
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,කොහොමද මේ චරිතයට එක්වර ප්‍රවේශ වුණේ?
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,රටක මොකක්ද මේ කතාව.
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,උපද්‍රවයන් හා ආපදා තීව්‍ර කිරීමට මානුෂ ක්‍රියාකාරකම් බලපාන්නේ කොහොමද කියන
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,කොහොමද උත්තර දෙන්නේ
+corrected_48.csv,මොකෙන්ද,මොකෙන් ද,train,youtube,ඔන්න ඔහොම තමයි තියෙන්නේ හරි right check කරන්න සයිට්ස් තියෙනවා මේක මොකෙන්ද කරලා තියෙන්නේ කියලා කොහොමහරි මෙච්චර ලක්ෂ ගාණක් traffic handle වෙන මං හිතනවා
+corrected_48.csv,බවද,බව ද,train,openslr,සිය දියණිය පාවාදෙන බවද
+corrected_48.csv,බැරිද,බැරි ද,train,openslr,බැරිද මටත් යකෙක් බැඳගන්න
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,රගර් ගැහුවා කියලා කොහොමද බූරුවො වොලි බෝල් නැති වෙන්නේ.
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,රගර් ගැහුවා කියලා කොහොමද බූරුවො වොලි බෝල් නැති වෙන්නේ.
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,පොස්ටුව ගැලපේ මොකක්ද ප්‍රශ්නය?
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,මේ ක්‍රියාවලියේ දී වඩාත් පුළුල් වෙනසකට බලපෑවේ කුමක්ද
+corrected_48.csv,බවද,බව ද,train,openslr,සක්‍රීය දායකත්වයක් සපයන බවද
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,අයියෝ මොකක්ද කළේ
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,CM tools active කරගන්නේ මං දන්න විදිහට ඒක ඔටෝ වෙන්නේ ඕගොල්ලො හොඳ හොඳට පෝස්ට් දානවා ඒකත් අපි search කරලා බලමු ඇත්තටම මන් දන්නෑ CM tools active වෙන්නේ කොහොමද කියලා
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,ඒක එයාලට කරන්න පුළුවන් වෙයිද කියලා
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,මෙයා කොහොමද තමන් කවුද යනවග
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,ආයි කියනවා ඔයාට තියෙන්නේ GPT එකේ search කරන්න මෙන්න මේ වගෙ එතකොට එනවා කොහොමද කරන්නේ කියලා
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,මේ ක්‍රියාවලියේ දී වඩාත් පුළුල් වෙනසකට බලපෑවේ කුමක්ද
+corrected_48.csv,බවද,බව ද,train,openslr,දෙමසක සිට බවද එහි දක්වා තිබේ
+corrected_48.csv,මොකක්ද,මොකක් ද,train,youtube,නොවැම්බර් මාසයේ ලාංකිකයන් බ්‍රිතාන්‍යයන් සමඟ අත්සන් කරපු ගිවිසුම් දෙක මොකක්ද කියන
+corrected_48.csv,කොහෙටද,කොහෙට ද,train,bizbrains,"strategic position එක බලලා, shot එක ගහලා, තමන්ගේ goal එක දිහා බලලා ඉවරවෙලා තමන් කොහෙටද මම යන්න ඕන කියන එක බලලා ඕකට දිගට ගහන්න ඕන මගේ උපක්‍රමේ"
+corrected_48.csv,බවද,බව ද,train,openslr,කිසිදු ආකාරයක අවමානයක් නොකරන බවද
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,අර කුඩා ළමයට කුමක් වෙයිද කියලා
+corrected_48.csv,බැරිද,බැරි ද,train,openslr,ගැන කතා හදන්ඩ බැරිද කාට ද
+corrected_48.csv,බවද,බව ද,train,openslr,සිංහල බෞද්ධයන් උපතින් ම කැමති බවද
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,ආණ්ඩුවක් ලෙස කරන්නේ කුමක්ද
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,සැඟවුණු උගුල් කුමක්ද
+corrected_48.csv,බැරිද,බැරි ද,train,openslr,අපරාදේ ඇමරිකාවේ ඉන්න කාට හරි බැරිද
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,එයාලා කොහොමද
+corrected_48.csv,මොකක්ද,මොකක් ද,train,youtube,එකක් select කරගන්න. මොකක්ද කින්ද මන්ද කියලා හිතන්න ඕන්නෑ. වැඩේ කරන්න. මට ඒක අමතක උනා ඒකයි
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,openslr,උන් නැත්තන් උඹලට මේ වගේ කොමෙන්ට් එකක් වත් දාන්ඩ පුළුවන්ද
+corrected_48.csv,බවද,බව ද,train,openslr,එය සිදු වී ඇත්තේ මණිඅක්ඛිත නා රජුගේ ඇරයුමෙන් බවද සඳහන් වේ.
+corrected_48.csv,හින්ද,හින්දා,train,linga,ඒ හින්ද පොඩ්ඩක් තරහ නැතුව කියලා දෙන්න.
+corrected_48.csv,බවද,බව ද,train,openslr,එය බුදු වරයකුට පමණක් කළ හැකි දෙයක් බවද සඳහන්ය
+corrected_48.csv,හින්ද,හින්දා,train,openslr,ඔයා දුන්න හින්ද ම
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,bizbrains,"කතාබහ කරන්නේ නැතුව, call එකක් අරගෙන හරි WhatsApp chat එකකින් හරි ඔය අපේ account එක open කරලා, එම රටේ ඉන්න කෙනෙක්ට මේ වැඩේ කරන්න පුළුවන්ද කියලා සරලව අහුවොත් එහෙම."
+corrected_48.csv,බවද,බව ද,train,openslr,යොදන බවද දක්නට ඇත.
+corrected_48.csv,බවද,බව ද,train,openslr,ජනාධිපතිවරයාගෙන් යහපත් ප්‍රතිචාරයක් ලැබී නැති බවද කියැවිණි
+corrected_48.csv,බවද,බව ද,train,openslr,ජීවභක්තිවාදයක් බවද අමතක නොකළ යුතුය.
+corrected_48.csv,මොනවාද,මොනවා ද,train,youtube,ඒ කියන්නේ ඇත්තටම google search engine එක පාවිච්චි කරලා එතකොට chatgpt වගේ chatbots පාවිච්චි කරලා මිනිස්සු අහන ප්‍රශ්න මොනවාද
+corrected_48.csv,මොනවාද,මොනවා ද,train,youtube,තව දෙයක් දැනගන්න අවශ්‍යයි තෘතියක ව්‍යුහයට අදාළ බන්ධන වර්ග මොනවාද කියන එක
+corrected_48.csv,බවද,බව ද,train,openslr,ඉහළ අගයක් බවද පැවසේ.
+corrected_48.csv,බවද,බව ද,train,openslr,බවද වාර්ථා වෙයි.
+corrected_48.csv,කරනවාද,කරනවා ද,train,youtube,දෙයියනේ දැන් අර දරුවා ආවහම මොනවා කියන්නද? මේ පිස්සු මනුස්සයා මොනවා කරනවාද මංදා.
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,post එකක මම මුලින්ම upload කරලත් ඇති. ඒකත් ඕගොල්ලෝ බලන්න ඒ සතිය ඇතුළත මම කොහොමද
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,පුරාවෘත්තයක් තියෙන්නේ කොහොමද කියලා.
+corrected_48.csv,බවද,බව ද,train,openslr,මෙහි තැන්පත් කර ඇති බවද
+corrected_48.csv,හොද,හොඳ,train,bizbrains,හැබැයි එක වෙලාවක මෙතුමා නැති වුනා. ටියුෂන් පන්ති කරන කාලේ මෙතුමට හොද ආදායමක්
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,අයියෝ මොකක්ද කළේ
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,openslr,මාංශ භක්‍ෂකයින් ට ශාක භක්‍ෂකයින් දිරවන්න පුළුවන්ද
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,openslr,උඹට මේ පාල ම හදන්න පුළුවන්ද කියලා.
+corrected_48.csv,විදියටද,විදියට ද,train,bizbrains,"ඊට පස්සේ රවී දැන් industry කොයිද perform කරන්නේ CEO ගේ report එක chairman ගේ report එක ඊට පස්සේ ඔයා කියවන්න ඕන තමයි accounts ගැන annual report එක quarterly accounts, ඒ x කියන company එකේ quarterly accounts එනවා ඒ quarterly accounts වල බලන්න sale එක revenue එක කොයි විදියටද යන්නේ revenue එක වැඩි වෙනවද revenue එක අඩුවෙනවද ඕක ඔයාට බලන්න පුළුවන් quarterly accounts ටික ගත්ත්නම් ඒක cse site එකෙන් download කරන්න පුළුවන්"
+corrected_48.csv,කොහෙන්ද,කොහෙන් ද,train,openslr,ගෙදර කට්ටිය කොහෙන්ද බාස් කෙනෙක් ගෙනැල්ල
+corrected_48.csv,මොකක්ද,මොකක් ද,train,youtube,ඒ විදියට අපි දැන් ඔය සබ්ජෙක්ට් එකට අපි කියනවා search engine optimization නෙවේ මොකක්ද large language model optimization කියලා
+corrected_48.csv,කරන්නද,කරන්න ද,train,openslr,උඹට කඩ්ඩ බැරිවුණාට ඒ මිනිස්සු මොනවා කරන්නද බං?
+corrected_48.csv,විලද,විලඳ,train,openslr,විලද මී පිඬු පිළිගැන්වීමට
+corrected_48.csv,පෙරද,පෙර ද,train,linga,මීට පෙරද යම් යම්
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,ඔයගොල්ලොත් ඩවුන්ලෝඩ් කරලම බලන්න කතාවේ මොකක්ද වෙන්නේ කියලා.
+corrected_48.csv,වෙයිද,වෙයි ද,train,linga,ඉතිං ඒ වැඩේ සාර්ථක වෙයිද
+corrected_48.csv,තියෙනවාද,තියෙනවා ද,train,openslr,අපි රැවටුනාට කවදා හරි අහලා තියෙනවාද
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,කොහොමද ජීවියට මුහුණ දෙන්නේ
+corrected_48.csv,මොහොතේද,මොහොතේ ද,train,linga,අවසාන මොහොතේ තමා මාළිගයෙන් පිටවෙන මොහොතේද
+corrected_48.csv,බවද,බව ද,train,openslr,ඔබ ඒ නොපිළිගන්නා බවද පැහැදිලි බැවින්
+corrected_48.csv,හින්ද,හින්දා,train,openslr,බර දැනෙන හින්ද ම නෙමේ.
+corrected_48.csv,බවද,බව ද,train,openslr,බවද ඇය කීවාය.
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,අපි දෙන්න කොහොමද හොඳම යාළුවො උණේ
+corrected_48.csv,බවද,බව ද,train,openslr,එම ලෙනට පාහියන් ලෙන වශයෙන් නම් වූ බවද
+corrected_48.csv,බවද,බව ද,train,openslr,"දුෂ්කර, අමාරු දෙයක් බවද"
+corrected_48.csv,බැරිද,බැරි ද,train,openslr,ඉතින් දැන් ඔය බේත් ලංකාවේ අයට ගන්න බැරිද ?
+corrected_48.csv,බවද,බව ද,train,openslr,බවද වාර්ථා වෙයි.
+corrected_48.csv,කොහොමද,කොහොම ද,train,bizbrains,කොහොමද මේ මේ මේක investments කරන්න smartly investments කරන්න කියන එකත් ඇත්තටම අපේ ගොඩක් කට්ටිය අහලා තිබුන මොකද කට්ටිය අහලා තිබුන මේක කොහොමද fixed deposits වල දානවද
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද චිත්තානුපස්සනා භාවනාව කියන්නේ
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද කියන්නේ කියලා
+corrected_48.csv,කැමතිද,කැමති ද,train,youtube,"communication, එහෙම නැත්තම් සන්නිවේදනය කියන එක තමන්ට යමෙකු කරනවට කැමතිද යමක්"
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,මෙයා කොහොමද තමන් කවුද යනවග
+corrected_48.csv,හොඳයිද,හොඳයි ද,train,youtube,උයපු ටික අද හොඳයිද කියලා එයා එනකම් මං skin care පොඩ්ඩක් කරන්න
+corrected_48.csv,කොහොමද,කොහොම ද,train,bizbrains,"කියලා ඒ කරන එක වගේම, ඔතනින් එළියේ කොහොමද ඔයා ඔය තමන් ගැන value එක create කරන්නේ කියන එක. ඕක value system එකක්. එතකොට ඒ හැමදේම ඕකේ වැදගත්. එතකොට මම කියන්නේ entrepreneur ට ඒකත් ඉතාමත්ම අවශ්‍යයි. එතකොට මම අපේ මේ අලුතෙන් මේක බලාගෙන ඉන්න අපේ fans ලට කියන්නේ"
+corrected_48.csv,බවද,බව ද,train,openslr,තත්වයක් උදා වී ඇති බවද කොමසාරිස්වරයා පවසයි.
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,හරි හැටි දන්නේ කොහොමද
+corrected_48.csv,හැකිද,හැකි ද,train,openslr,ගිහියාගේ හෑසිරීම කෙසේ විය හැකිද
+corrected_48.csv,බවද,බව ද,train,openslr,ඔවුනට රැවටෙන බවද කියති
+corrected_48.csv,බවද,බව ද,train,openslr,ස්වර්ගයට යන මාර්ගය ඇති බවද
+corrected_48.csv,හොද,හොඳ,train,bizbrains,"Social media ගෙනියන්නම හොද නැති දේවල් personal branding කරද්දි, number 1 politics. මොකද ඔයාගේ"
+corrected_48.csv,කෙසේද,කෙසේ ද,train,openslr,හිටිහැටියේ කෝටිපතියකු වූයේ කෙසේද
+corrected_48.csv,හැකිද,හැකි ද,train,openslr,අපට වෙනස් විය හැකිද යන්න
+corrected_48.csv,බවද,බව ද,train,openslr,ජනාධිපතිවරයාගෙන් යහපත් ප්‍රතිචාරයක් ලැබී නැති බවද කියැවිණි
+corrected_48.csv,කරන්නද,කරන්න ද,train,openslr,සුනඛයන්ට මොනවා කරන්නද
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,youtube,cancer වලට බෙහෙතක් හොයාගන්න පුළුවන්ද එහෙම නැත්නම් protein folding problem එක අපිට විසඳන්න පුළුවන්ද
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,කොහොමද කරන්න?
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,සහ මට AI කොහොමද use කරන්න පුළුවන් මගේ business එක
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,සිදුවන්නේ කුමක්ද කියා
+corrected_48.csv,මොකක්ද,මොකක් ද,train,youtube,එහෙනම් මොකක්ද ඇත්තටම මේ තියෙන්නේ මේ ගණන් එයාලා හදන්නේ දැනට ඒ ඒ ප්‍රදේශවල starlink use කරන අය පාවිච්චි කරන packages අනුව
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,මේ ගමන ආරම්භ කළේ කොහොමද කියලා දන්නේ නැහැනේ.
+corrected_48.csv,හොද,හොඳ,train,bizbrains,"ඔයා කියනවා අද දෙන්නම් හෙට දෙන්නම් අනිද්දා දෙන්නම් right පොඩ්ඩක් ඉන්න පොඩ්ඩක් ඉන්න කියපු ගමන් වැඩේ ඉවරයි, customer අර වැඳ වැඳ යන්නෙත් නෑ ඉතින් දැන් අයියේ, customer එහෙම නෑ right ok මං හොද උදාහර හොද උදාහරණයක් මගේ"
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,ඉතිං කොහොමද අපි ෆිල්ම් එකක් බලන්නේ
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,සැබෑ බුදු දහම කුමක්ද
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මේක ජනාකීර්ණ තැනක් ද මොකක්ද කියන එක.
+corrected_48.csv,බවද,බව ද,train,openslr,පැවැත්වීමට නියමිත බවද සඳහන් වේ
+corrected_48.csv,කවරේද,කවරේ ද,train,openslr,ආණ්ඩුව විසින් ගනු ලැබ ඇති පියවර කවරේද
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,අම්මා හොයාගන්නෙ කොහොමද කියලා
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,ඉන්ටර්ටනෙට් එකේ කුමක්ද කරන්නේ?
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,කබීර් කොහොමද සතුරන්ගේ හොඳ හිත දිනා ගන්නේ?
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද එකෙන් වෙන්නේ කියලා
+corrected_48.csv,බවද,බව ද,train,openslr,ඔවුනට ද ප්‍රතිවිපාකවලට මුහුණ දීමට සිදු වන බවද කීවේය.
+corrected_48.csv,ප්‍රශංසාවක්ද,ප්‍රශංසාවක් ද,train,openslr,ඔහුට විශේෂ ප්‍රශංසාවක්ද පිරිනමා
+corrected_48.csv,බවද,බව ද,train,openslr,හේතු වූ බවද සඳහන් කළ යුතු ව තිබේ.
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,තේරුම දන්නේ නැතුව කොහොමද
+corrected_48.csv,කොහොමද,කොහොම ද,train,bizbrains,"ඔය වගේ දේවලට මම සමහර වෙලාවට බලෙන් යනවා. බලෙන් ගිහිල්ලා මගේ card මිටිය මගේ අතේ තියෙනවා. Card මිටිය අරන් ගිහිල්ලා, I'm so and so මම මෙයා මම represent කරන්නේ මේ කොම්පැනිය, අපි කරන service මේකයි, ඔබතුමා කොහොමද මේ දවස්වල තත්ත්වේ ඒම කියලා අපි කතාවක් පටන් ගන්නවා. කතාව පටන් ගන්නකොට 80 ක් විතර කට්ටිය ඔයත් එක්ක පෙරළා කතාවට එනවා."
+corrected_48.csv,වේවිද,වේවි ද,train,openslr,එහෙම දෙයක් කරන්න හැකි වේවිද කියාලා
+corrected_48.csv,බවද,බව ද,train,openslr,තිබූ බවද පොලීසිය පවසයි.
+corrected_48.csv,මොකක්ද,මොකක් ද,train,youtube,අපි දන්නවා ඊළඟ නියං කාලයේ දී මුණ දෙන්න පුළුවන්. එහෙම නොතිබ්බොත් වෙන්නේ මොකක්ද
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,කොහොමද විශ්වාසය තියන්නේ
+corrected_48.csv,හොද,හොඳ,train,linga,ඕක විතරක් හොද උනේ කොහොමද?
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,එවුන් කොහොමද කතෝලික ආගම වැලද ගත්තේ
+corrected_48.csv,වැලද,වැලඳ,train,openslr,එවුන් කොහොමද කතෝලික ආගම වැලද ගත්තේ
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,ඉතින් මේ කතාවේ මෙහෙ ම අවතාරයක් හැදෙන්නේ කොහොමද
+corrected_48.csv,දෙන්නද,දෙන්න ද,train,youtube,ඔයාලයි මන්ත්‍රීවරයෙක් ගිහිල්ලා රනිල් වික්‍රමසිංහ මහතාගෙන් අහනවා permit එකක් දෙන්නද කියලා. අර මරික්කාර් මන්ත්‍රීවරයගේ කතාවකුත් දැම්මේ
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,එක නේ අර පිල්ල ද පිළි ද මොකක්ද
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,මේ දිනවල ලැබෙන ප්‍රතිචාර කොහොමද කියමු?
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,openslr,උබට සහතික වෙන්න පුළුවන්ද
+corrected_48.csv,බැරිද,බැරි ද,train,openslr,ගැන කතා හදන්ඩ බැරිද කාට ද
+corrected_48.csv,බවද,බව ද,train,openslr,සැඟවී සිටි බවද කියවේ.
+corrected_48.csv,කෙසේද,කෙසේ ද,train,openslr,එවන් පරිසරයකට කෙසේද
+corrected_48.csv,කුමක්ද,කුමක් ද,train,youtube,මේ කොටු කරලා තියෙනව පැහැදිලිව ඔබට පේනවා මෙන්න මේ කොටුවක් දීලා මේ කොටස දීලා අපෙන් අහන්න පුළුවන් මේ බන්ධනේ කුමක්ද කියලා
+corrected_48.csv,කුමක්ද,කුමක් ද,train,youtube,ආ විශේෂෙන්ම යනු කුමක්ද කියලා අහන්නේ නිර්වචනයක් බලාපොරොත්තු වෙන්නේ ඕගොල්ලන්ගෙන්
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,ඇඟෙන් මොකක්ද යන්නේ?
+corrected_48.csv,වේවිද,වේවි ද,train,openslr,අපි කවුරුත් නොහිතන දෙයක් සිදු වේවිද කියලා
+corrected_48.csv,කෙසේද,කෙසේ ද,train,openslr,පෝස්ට් එකක් නො ලිවිය යුත්තේ කෙසේද කියන
+corrected_48.csv,වගේද,වගේ ද,train,youtube,අපි අපි අර කලින් වගේම සිලින්ඩර එක ඈත් කරලා අපි සෙට් කරලා බලමු කොයි වගේද අපිට මේක පේන්නේ කියලා
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,ඉන්නවනම් ඇත්ත මොකක්ද කියලා
+corrected_48.csv,නොකලද,නොකළද,train,openslr,ජ්‍යෝතිෂය මා විශ්වාස නොකලද
+corrected_48.csv,කෙසේද,කෙසේ ද,train,openslr,එවන් පරිසරයකට කෙසේද
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද කරපු උපකල්පනය
+corrected_48.csv,අවශ්‍යද,අවශ්‍ය ද,train,openslr,එසේ කිරීමට අවශ්‍යද නැත
+corrected_48.csv,බැරිද,බැරි ද,train,openslr,එතකොට පරිකල්පනය ඇතුළේ මවන්න බැරිද
+corrected_48.csv,උබද,උඹ ද,train,linga,උබද එතකොට අර්ථයක් තියෙන දෙයක් කතා කරන්නේ?
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,කොහොමද උත්තර දෙන්නේ
+corrected_48.csv,බවද,බව ද,train,openslr,සරල දහම් කරුණු බවද
+corrected_48.csv,අවශ්‍යද,අවශ්‍ය ද,train,openslr,මෙච්චර පෙති ප්‍රමාණයක් අවශ්‍යද කියලා.
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,එළ එළ හිර වෙයිද කියලා
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,සිදුවන්නේ කුමක්ද කියා
+corrected_48.csv,හොද,හොඳ,train,bizbrains,brand එකක පෙට්‍රල් හෝ ඩීසල් වාහනයක් තමන්ගේ සමාජ තත්වයට සහ තමන්ට හොද deal එකක් break කරගන්න තියන chance එකක්.
+corrected_48.csv,බෙහෙතක්ද,බෙහෙතක් ද,train,openslr,ඒත් ඒක බොන බෙහෙතක්ද
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,ඔබ කොහොමද පළමුවැනි දර්ශනයට
+corrected_48.csv,ගැනද,ගැන ද,train,linga,අපි බලමු එහෙනම් ඊගාව කොටස මොකක් ගැනද කියලා
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,චිත්‍රපටයක් බලන්න තව කොච්චර කාලයක් බලං ඉන්න වෙයිද
+corrected_48.csv,බවද,බව ද,train,openslr,සිටින බවද පැවසේ
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,එතකොට කවුද කොහොමද කියන්නේ
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,බෞද්ධ රටක් වුණේ කොහොමද
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,එතකොට කොහොමද අර අර ටික පොහෝ මෙන්න මේ ඔක්කොම වැඩ කරන්නේ අපේ අර කවුරුත්
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,බලමු නේද අපේ වීරයාගේ වැඩ කිඩ කොහොමද කියලා
+corrected_48.csv,හරිද,හරි ද,train,bizbrains,is wisdom ඕන්නම් මල විකාරයක් කිව්වත් ඒක තමයි කතාව එහෙම නෑ හරිද motivation එක තිබුනට වඩා වැදගත් වෙන්නේ
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,කරන්නේ මොකක්ද කියලා ටිකක් ඔය
+corrected_48.csv,බවද,බව ද,train,openslr,ඒ අතර නිළියන් නොමැති බවද දැන ගන්නට ඇත.
+corrected_48.csv,මොනවාද,මොනවා ද,train,openslr,මොනවාද ඔවුන්
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද සහන්
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,තමුසෙලා කොහොමද
+corrected_48.csv,මොනවාද,මොනවා ද,train,openslr,ඔවුන් සතු වඩා වැදගත් අදහස් මොනවාද
+corrected_48.csv,බැරිද,බැරි ද,train,openslr,ඇයි කපුවො දෙවියන්ට කියලා දඩුවම් දෙන්න බැරිද
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,ඒක නිකම් මොකක්ද වාගෙ
+corrected_48.csv,හොදද,හොඳ ද,train,youtube,ඒකම කරන්න AI tool එකටත්. හොදද ඔයා කියවලා බැලුවම ඔවාට පේනවා තුන්වෙනි paragraph එක හරිද
+corrected_48.csv,හරිද,හරි ද,train,youtube,ඒකම කරන්න AI tool එකටත්. හොදද ඔයා කියවලා බැලුවම ඔවාට පේනවා තුන්වෙනි paragraph එක හරිද
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,සෙට් වෙයිද දන්නේ නෑ
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,උඹ කොහොමද
+corrected_48.csv,වීදුරුවක්ද,වීදුරුවක් ද,train,openslr,මොහු එම හිමියන්ගෙන් වතුර වීදුරුවක්ද ඉල්ලාගෙන පානය කර තිබේ.
+corrected_48.csv,බැරිද,බැරි ද,train,openslr,අනේ බැරිද දෙමළ උතුමානන් ඔක්කොම
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,ඉතින් හිරෝමිගේ හීනය සැබෑ වෙයිද ?
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,රගර් ගැහුවා කියලා කොහොමද බූරුවො වොලි බෝල් නැති වෙන්නේ.
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද මේ අභිරහස කියලා.
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,ඉතින් කොහොමද ශ්‍රී ලංකාවේ එකක් බිහි කරන්නේ?
+corrected_48.csv,මොකක්ද,මොකක් ද,train,youtube,"මොකද මේ නිර්වචන ලැබෙන එක වාසිදායකයි ප්‍රශ්න පත්‍රයක, මොකද කලින් අපි දැනන් ඉන්නවා පිළිතුර මොකක්ද කියලා ප්‍රශ්නෙට"
+corrected_48.csv,කොහොමද,කොහොම ද,train,bizbrains,Singapore වල ඉන්න දැන් ලංකාවේ ඉන්න එක්කෙනෙක් හම්බෙච්ච වෙලාවේ ඇහුව මචන් සිංගප්පුරුව කොහොමද මේ level එකට කොහොමද grow උනේ
+corrected_48.csv,කෙසේද,කෙසේ ද,train,openslr,කෙසේද යන ආකල්පය පමණයි.
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,ඩෙංගු ඔය බෙහෙතින් සනීප වෙන්නේ කොහොමද
+corrected_48.csv,හින්ද,හින්දා,train,openslr,මොකද තාත්තා කියන චරිතයට මුදල් කියන සාධකය හින්ද ම
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,openslr,අවබෝධයක් ලබාගන්න පුළුවන්ද කියලා.
+corrected_48.csv,මොනවාද,මොනවා ද,train,openslr,ඒක වැරදි නම් ඒ මොනවාද
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,ඒක මොකක්ද
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,එන්න වෙයිද දන්නේ නෑ
+corrected_48.csv,බවද,බව ද,train,openslr,අභිමානවත් බවද සංයමය ද මැනවින් මුසු ව ඇත.
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,දුෂ්කර ම දේ මොකක්ද කියලා
+corrected_48.csv,බවද,බව ද,train,openslr,මුහුණ දීමට සිදු වන බවද ඔවුහු පැවසූහ
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,කොහොමද එතනට ආවේ කියලවත්.
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,ඔය සුපිරි පැලැන්තිය බිහිවුණේ කොහොමද දන්නවද.
+corrected_48.csv,හින්ද,හින්දා,train,youtube,හැමතැනම ඉන්න කුරුළු වර්ග ම මෙහෙ ආවම දකින්න පුලුවන්. උදේ පාන්දර නැගිට්ට ගමන් ඒ හින්ද කිචි බිචි කිචි බිචි කිචි බිචි
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,ඉතිං මෙහෙ ම ප්‍රතිචාර දක්වන කොට එහෙම නොකර කොහොමද නේද?
+corrected_48.csv,කෙසේද,කෙසේ ද,train,openslr,එහි පැවතුම් කෙසේද
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,එතකොට කවුද කොහොමද කියන්නේ
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,ඒකට මොකක් වෙයිද දන්නේ නෑ.
+corrected_48.csv,මොකක්ද,මොකක් ද,train,linga,මොකක්ද දන්නවද
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,හරි වැරද්ද මොකක්ද කියලා
+corrected_48.csv,බවද,බව ද,train,openslr,පළාත් සභා මන්දිරය ඉදිරිපිට රැස්වීමක් පැවැත්වුණු බවද
+corrected_48.csv,බවද,බව ද,train,openslr,පිරිවෙන් අධ්‍යාපනය සකස් වී තිබුණු බවද
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,කොහොමද එහෙම දෙයක් වුණේ
+corrected_48.csv,බැරිද,බැරි ද,train,openslr,ඔය දවසක් ඉවසන්න බැරිද බන්?
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,අයියගේ ඊළඟ නිපැයුම මොකක්ද දන්නෑ
+corrected_48.csv,කොහොමද,කොහොම ද,train,bizbrains,"සබන් Vendol, දත් බෙහෙත් Vendol එහෙම යනවද? එහෙම නැත්තං, CocaCola, Fanta මේවා එහෙම ගිහිල්ලා Kinley වතුර, එහෙම වෙන වෙනම යනවද? මේක ඔයාගේ strategy එකේ තියෙන්න ඕන. ඊට පස්සේ කොහොමද ඔයාගේ brand එක ඔයා communicate"
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද උඹලට තියෙන ප්‍රශ්නය.
+corrected_48.csv,කොහොමද,කොහොම ද,train,bizbrains,මේක බලද්දී business model එකේදී කොහොමද ඔයා value add කරන්නේ. මේක බලද්දි ඔයා බලන්න ඕන රවී කවුද ඔයාගේ customersලා. අර target group
+corrected_48.csv,කරමුද,කරමු ද,train,youtube,එබැවින් අධිකරණයට ගිහිල්ලා තියනවා දෙමාපියන් පිරිසක්. සාධාරණ ප්‍රශ්න තුනකට විතරක් මේක ලඝු කරමුද ?
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,ඔබතුමා ගණන් හැදුවේ කොහොමද කිවුවොත්
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,ඉතින් කලින් කියපුවා දිරවා ගන්නේ කොහොමද දෙයියනේ
+corrected_48.csv,මොනවාද,මොනවා ද,train,openslr,වෙන්නේ මොනවාද
+corrected_48.csv,මොනවාද,මොනවා ද,train,openslr,මහජන මනසට මොනවාද මේ ඈතුලත් කරමින් සිටින්නේ?
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,ඔයා කොහොමද ඔයාව ඒ කෙනාට හඳුන්වලා දෙන්නේ
+corrected_48.csv,වැලද,වැලඳ,train,openslr,මෙච්චර තදේට වැලද ගන්නේ නැ
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,"how to, how can i say කොහොමද ඒ communication එක impactful කරන්නේ අපි"
+corrected_48.csv,මොනවාද,මොනවා ද,train,openslr,මට වෙන මොනවාද වුවමනා වෙන්නේ යනුවෙන් බුදුපියාණන් වහන්සේගෙන් විචාරා ඇත.
+corrected_48.csv,බවද,බව ද,train,openslr,මෙය සම්මත කර ගැනීමට හැකි වන බවද ඔහු පවසා සිටියේ ය.
+corrected_48.csv,බවද,බව ද,train,openslr,වැරදි සහ නීති විරෝධී බවද
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,youtube,වෙන්න පුළුවන් හානිය ඔබ හිතලා බලන්න කොච්චර බරපතළ වෙන්න පුළුවන්ද කියලා.
+corrected_48.csv,කෙසේද,කෙසේ ද,train,openslr,හැකියාවක් තිබුණේ කෙසේද
+corrected_48.csv,බවද,බව ද,train,openslr,ආදරයෙන් කල් ගෙවූ බවද
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,මොකෝ අතීතය කුමක්ද
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,openslr,මේවා විස්වාස කරන්ඩ පුළුවන්ද බැරිද?
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,උඹ කොහොමද කියන්නේ?
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,youtube,ඉස්සරහට suresලා එන්නැති වෙයිද ? මොකද එයාට ඒක ඉගෙන ගන්න පුළුවන්ද මේ තියෙන tools එක්ක
+corrected_48.csv,වෙයිද,වෙයි ද,train,youtube,ඉස්සරහට suresලා එන්නැති වෙයිද ? මොකද එයාට ඒක ඉගෙන ගන්න පුළුවන්ද මේ තියෙන tools එක්ක
+corrected_48.csv,කොහොමද,කොහොම ද,train,bizbrains,ප්‍රශ්නය මේ ඊළඟ මාස කන්නේ කොහොමද කියන එක නෙමෙයි. එයාට තියෙන ප්‍රශ්නේ තමයි ගොඩක් වෙලාවට තියෙන්නේ ඊළඟට එන මොකද්ද වාහනේ මාරු කරන එක.
+corrected_48.csv,හින්ද,හින්දා,train,youtube,"හරි දැන් සමහර වෙලාවට ගෙදරක් ගත්තොත්, දෙන්නටම පොඩි අය ඉන්න හින්ද මේ experience එක ඇති."
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,එය එසේ වුණේ කොහොමද කියන
+corrected_48.csv,බවද,බව ද,train,openslr,මාගේ දැනුම ප්‍රමාණවත් නොවන බවද සඳහන් කළෙමි
+corrected_48.csv,බැරිද,බැරි ද,train,openslr,කාබනික බෝග තොපිට ගන්න බැරිද කියලා
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද චිත්තානුපස්සනා භාවනාව කියන්නේ
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,එයාලට හිතන විදියට මැරෙන්න පුළුවන් වෙයිද
+corrected_48.csv,කළාද,කළා ද,train,openslr,යම් අධිෂ්ඨානයක් මං කළාද
+corrected_48.csv,අවශ්‍යද,අවශ්‍ය ද,train,openslr,කොතරම් අවශ්‍යද
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,හිරෙන් එළියට ආවේ කොහොමද කියලා
+corrected_48.csv,බවද,බව ද,train,openslr,ප්‍රධානත්වයෙන් පැවැත්වීමට නියමිත බවද
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,මම කොහොමද බැලන්ස් කරන්නේ සහ ඒ වගේ දවස් විතරක් නෙවෙ ඒ වගේ තියෙන lifestyle එකක්
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,openslr,ඔච්චර ම ගුටි කන්න පුළුවන්ද
+corrected_48.csv,කලද,කළද,train,openslr,අප මාර්ග උපදේෂකයකු ලබා ගැනීමට උත්සහ කලද
+corrected_48.csv,කෙසේද,කෙසේ ද,train,openslr,පුටුවේ අලවන්නේ කෙසේද කියා
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,ආපදා කළමනාකරණය සම්බන්ධයෙන් රජයේ මැදිහත් වීම කොහොමද සිද්ධ වෙන්නේ. දැන් අපි
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,යන්නේ කොහොමද
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,මෙතනින් බලාගනින් ලංකාවේ පේටන්ට් එකක් දෙන්නේ කොහොමද කියලා.
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද කරපු උපකල්පනය
+corrected_48.csv,කළාද,කළා ද,train,openslr,මොන හේතුවක් නිසා එහෙම කළාද කියන්න
+corrected_48.csv,බැරිද,බැරි ද,train,openslr,බැරිද තව පොඩ්ඩක්
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,බුදු දහම යනු කුමක්ද
+corrected_48.csv,කොහොමද,කොහොම ද,train,bizbrains,ඒ ගොල්ලොන්ටත් දීලා බලනවා. ඒ ගොල්ලොන්ගේ කෑම කොහොමද කියලා. ඇයි ඒ එහෙම කරන්නේ. දැන් මට විතරක් දීලා බැලුවා නම් මොකද වෙන්නේ. මට විතරයි මගේ යාළුවෝ ටිකටයි අපි එක age group
+corrected_48.csv,වේවිද,වේවි ද,train,openslr,ඉදිරියට මොනවා වේවිද කියලා
+corrected_48.csv,කෙසේද,කෙසේ ද,train,openslr,නොහැසිරිය යුත්තේ කෙසේද යන්න
+corrected_48.csv,බැරිද,බැරි ද,train,openslr,ඔය දවසක් ඉවසන්න බැරිද බන්?
+corrected_48.csv,බවද,බව ද,train,openslr,ඉඩ ඇති බවද මෙයින් පැහැදිලි වේ.
+corrected_48.csv,කොහොමද,කොහොම ද,train,bizbrains,ඔයා කියන X නැමැති company එකේ share එක පහුගිය මාස 6 කොහොමද ගිහිල්ලා තියෙන්නේ. මොනවද lowest ? මොනවද highest ?
+corrected_48.csv,කොහොමද,කොහොම ද,train,bizbrains,සහ ඔය thesis එක ගැන බලන්න. මොකද්ද කරන්න ඕන කොහොමද කරන්න ඕන කියන එක ගැන සම්පූර්ණ clear picture එකක් ඔවාට හදාගන්න පුළුවන්කම තියෙනවා.
+corrected_48.csv,කොහොමද,කොහොම ද,train,bizbrains,portfolio build කරන විදිය කොහොමද කියන එක ඒ උනාට මේක තව ඉස්සරහට අපි කතා කරමු ඒ කියන්නේ portfolio එක දැන් අපි මුලින්ම කිව්වේ fundamentally strong stock වලින් පටන් ගන්න කියලනෙ කොහොමද අපි මේක daily trade එකක් කරන්නේ එ ඒ ලෙවල් එකට අපි ගේමු
+corrected_48.csv,බවද,බව ද,train,openslr,බැරි වන බවද සැබෑය.
+corrected_48.csv,බවද,බව ද,train,openslr,මියගොස් ඇති බවද පොලිසිය පැවසුව
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,දිනයක් බවට පත් වෙයිද කියලා
+corrected_48.csv,වේවිද,වේවි ද,train,openslr,මොනවා වේවිද දන්නේ නෑ.
+corrected_48.csv,කෙසේද,කෙසේ ද,train,openslr,එවන් පරිසරයකට කෙසේද
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,පොඩ්ඩක් මේ camping experience එකත් ඕන. පරිසරයට කිසි ප්‍රශ්නෙකුත් නැති වෙන්න කොහොමද camping කරන්නේ කියලා හිතලා බැලුවා.
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,එතකොට මේ වගේ චරිතයක් කොහොමද
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,තේරුම කුමක්ද යන්නයි
+corrected_48.csv,කෙසේද,කෙසේ ද,train,openslr,නොහැසිරිය යුත්තේ කෙසේද යන්න
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,ඉතින් හිරෝමිගේ හීනය සැබෑ වෙයිද ?
+corrected_48.csv,බවද,බව ද,train,openslr,දන්නා බවද ඔහු පෙන්වා දෙයි
+corrected_48.csv,බවද,බව ද,train,openslr,ඇය සංජයට ආදරය නොකළ බවද ඇය කියන්නී ය
+corrected_48.csv,චන්ද,ඡන්ද,train,youtube,පළාත්බද චන්ද කොට්ඨාස ක්‍රමය හඳුන්වා දුන් ආණ්ඩුක්‍රම ප්‍රතිසංස්කරණය මොකක්ද කියන එක මැනිං
+corrected_48.csv,මොකක්ද,මොකක් ද,train,youtube,පළාත්බද චන්ද කොට්ඨාස ක්‍රමය හඳුන්වා දුන් ආණ්ඩුක්‍රම ප්‍රතිසංස්කරණය මොකක්ද කියන එක මැනිං
+corrected_48.csv,බවද,බව ද,train,openslr,මාගේ දැනුම ප්‍රමාණවත් නොවන බවද සඳහන් කළෙමි
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,අපි සාමාන්‍ය කෙනෙක් ගමු. ඒ කියන්නේ ගොඩක් extreme නෙවෙයි. සාමාන්‍ය කෙනෙක්ට මේ automations කොහොමද use කරන්න පුළුවන් practical examples
+corrected_48.csv,මොනවාද,මොනවා ද,train,openslr,පත්වෙන හේතු මොනවාද කියලත්
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,මැඩියන්ට කුමක්ද සිදුවූයේ කියා සිතමින් සිටි රජු
+corrected_48.csv,බවද,බව ද,train,openslr,වීර්යය කළ යුතු බවද වදාළ සේක.
+corrected_48.csv,බවද,බව ද,train,openslr,ඒ මාලිගය තනා තිබූ බවද කියැවෙයි.
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,එබැවින් උන්වහන්සේගේ සැබෑ දර්ශනය කුමක්ද
+corrected_48.csv,බවද,බව ද,train,openslr,මාගේ දැනුම ප්‍රමාණවත් නොවන බවද සඳහන් කළෙමි
+corrected_48.csv,බැරිද,බැරි ද,train,openslr,තොට ඒවා ගැන කතා කොරන්න බැරිද
+corrected_48.csv,කිවුවද,කිව්වද,train,youtube,right මං ආයි පාරක් බලන්නම් recap කරලා මං කියන්න ඕන ඔක්කොම ටික කිවුවද කියලා
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,මේ ගුණ ධර්ම යනු කුමක්ද
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,හරි වැරද්ද මොකක්ද කියලා
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,සෙට් වෙයිද දන්නේ නෑ
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,ජාතිවාදය යනු කුමක්ද යන්න විය හැක.
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,අපි කොහොමද විශ්වාසයක් තියන්නේ
+corrected_48.csv,බවද,බව ද,train,openslr,සක්‍රීය දායකත්වයක් සපයන බවද
+corrected_48.csv,හොද,හොඳ,train,bizbrains,portfolio එක build කරද්දි ඔයාට අවශ්‍ය වෙනවා ඔබ අයෝජනය කරන අයතනය ගැන හොද කියවීමක්
+corrected_48.csv,වේවිද,වේවි ද,train,openslr,අනාගතය කොහොම වේවිද දන්නේ නැහැ
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,ගණිතානුකූල ව විසඳන්නෙ කොහොමද
+corrected_48.csv,මොනවාද,මොනවා ද,train,openslr,නමුත් පින්වලින් ලැබෙන සැප මොනවාද
+corrected_48.csv,ඕනද,ඕන ද,train,youtube,මට මලින්දගෙන් pick වෙන දේ තමයි අපි practically බලන්න ඕනේ මේක මෙතෙන්ට අවශ්‍යද කියලා. අර කිවුවා වගේ notebook එකක් අවශ්‍ය තැනට අපි software එකක් දෙන්න ඕනද ?
+corrected_48.csv,අවශ්‍යද,අවශ්‍ය ද,train,youtube,මට මලින්දගෙන් pick වෙන දේ තමයි අපි practically බලන්න ඕනේ මේක මෙතෙන්ට අවශ්‍යද කියලා. අර කිවුවා වගේ notebook එකක් අවශ්‍ය තැනට අපි software එකක් දෙන්න ඕනද ?
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද කරපු උපකල්පනය
+corrected_48.csv,වලද,වල ද,train,youtube,මම මේ ගොඩ simplify කරලා කියන්නේ ඕගොල්ලො ඕන්නම් ගිහිල්ලා මේකේ in detail හොයාගන්න දැන් දන්නවනේ ක්‍රම perplexity වලද gemini වලද ගහලා හොයාගන්න පුලුවන්නෙ
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,කොහොමද මෙහෙ ම ලක්‍ෂණ
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,කාල ප්‍රමාණය අඩුයි. එතකොට අපිට ඕක දක්වන්න වෙන්නේ කොහොමද ඒක අපිට අනිවාර්යෙන්ම දක්වන්න වෙන්නේ මේ වගේ ෆෝන් එකක ආකාරයෙන්
+corrected_48.csv,බවද,බව ද,train,openslr,අප තවත් වටයකින් පරාජය වන බවද මැනවින් කල්පනා කළ යුතුය.
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,කොහොමද ජීවියට මුහුණ දෙන්නේ
+corrected_48.csv,හොද,හොඳ,train,bizbrains,"හොරකම් විතරක් නෙවෙයි තමන්ට inefficiencies මාර විදියට එනවා. සමහර වෙලාවට product quality check කරන්න වෙනවා. product quality check නොකරොත් එහෙම දැන් මාර product. පට්ට product. මාර ආසයි. හැබැයි quality ප්‍රශ්න පමණක් කාලෙට කාලයක් යද්දි එනවා. ඒකෙන්ම brand එක සවුත්තු වෙලා brand එක මිනිස්සු, ඒ කියන්නේ තමන්ට තිබිච්ච හොද brand එක නැති වෙලා යනවා. ඉතින් ඒ ඔය වගෙ හේතු එනවා. තව අපි ටිකක් business එකේ ඉස්සරහට ගියොත්."
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,කොහොමද විභාගය හොඳට ලිව්වද?
+corrected_48.csv,කෙසේද,කෙසේ ද,train,openslr,ඉතින් අපි කෙසේද උන්වහන්සෙගේ දහමට අනුව ක්‍රියාකරන්නේ
+corrected_48.csv,බවද,බව ද,train,openslr,රහස් බලකොටුවක් වශයෙන් පැවැති බවද කියැවෙයි.
+corrected_48.csv,අවශ්‍යද,අවශ්‍ය ද,train,openslr,එසේ කිරීමට අවශ්‍යද නැත
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,openslr,කොච්ච්රක් සල්ලි දාන්න පුළුවන්ද කියලා
+corrected_48.csv,බවද,බව ද,train,openslr,මෙරට සීඝ්‍රයෙන් පැතිරී ගිය බවද
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,openslr,තීරණය ගන්න පුළුවන්ද කියන ප්‍රශ්නය එනවා.
+corrected_48.csv,හින්ද,හින්දා,train,openslr,බර දැනෙන හින්ද ම නෙමේ.
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,කොහොමද කියලත් මතක් කරමු?
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,මම තාම මෙයාව unbox කරා විතරයි performance කොහොමද එතකොට මේ ගාණට මේ console එක අරගන්න දැම්ම
+corrected_48.csv,එකෙන්ද,එකෙන් ද,train,bizbrains,තේරුම සහ risk එකක් ගන්නව කියන්නේ මොකක්ද කොයි level එකෙන්ද risk එක ගන්න ඕන සහ අපේ වයසේ සහ
+corrected_48.csv,මොකක්ද,මොකක් ද,train,bizbrains,තේරුම සහ risk එකක් ගන්නව කියන්නේ මොකක්ද කොයි level එකෙන්ද risk එක ගන්න ඕන සහ අපේ වයසේ සහ
+corrected_48.csv,බවද,බව ද,train,openslr,අවුරුදු සියයක තරම් දීර්ඝායුෂ විඳින බවද කියති.
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,කොහොමද මේ චිත්‍රපටය
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,කොහොමද දඟයාගේ ඔළුවට
+corrected_48.csv,දැනගෙනද,දැනගෙන ද,train,youtube,සමහරවිට අපි කතා කරද්දිත් ඒක dethrone වෙලාද දන්නෑ. දැනගෙනද එහෙම කියන්නේ ? නෑ මට ඒ trajectory එක ඕන කෙනෙක්ට පේනවා ඒ ප්‍රස්තාරේ බැලුවම. ඒ trajectory එක google Gemini
+corrected_48.csv,වෙලාද,වෙලා ද,train,youtube,සමහරවිට අපි කතා කරද්දිත් ඒක dethrone වෙලාද දන්නෑ. දැනගෙනද එහෙම කියන්නේ ? නෑ මට ඒ trajectory එක ඕන කෙනෙක්ට පේනවා ඒ ප්‍රස්තාරේ බැලුවම. ඒ trajectory එක google Gemini
+corrected_48.csv,අතරද,අතර ද,train,linga,අතරද සුහදතාවයන් වර්ධනය වේ.
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,ඔබ ඉදිරි පාර්ලිමේන්තු මැතිවරණයෙන් විපක්ෂයට ඒ ඒ කාර්යභාරය කොහොමද උසුලන්න ඕනි කියලා ඔබ කොහොමද විශ්වාස කරන්නේ
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,එය ප්‍රචාරණය කරන්නේ කොහොමද බලන්න
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,ඒත් මොනවා වෙයිද කියන්න
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,ඉෂාරා කොහොමද ජීවිතේ සතුටින් හොඳින් ඉන්නවා
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද කියලා ඔයා දන්නවා ඇතිනෙ දැනටමත්.
+corrected_48.csv,වේවිද,වේවි ද,train,openslr,අසමත් වේවිද කියලා කථාව බලලා ම දැනගන්න.
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,රැකෙන්නෙ කොහොමද
+corrected_48.csv,කොහොමද,කොහොම ද,train,bizbrains,ඒක වෙන්න ඕන. එතකොට ඒකට අපිට පුළුවන් අපේ life එක cover කරගන්න. ඊට පස්සේ තමයි අපිට retirement planning එක කරගන්න පුලුවන්. retirement planning එකේදි retirement එකට අපිට කොහොමද අවශ්‍ය. සමහර වෙලාවට මේක lump sum 1ක් විදියට ගන්න පුලුවන්.
+corrected_48.csv,වෙළද,වෙළඳ,train,linga,වෙළද කටයුතු කරන්න ගෙහෙන්
+corrected_48.csv,කෙසේද,කෙසේ ද,train,openslr,කෙසේද කියා අප සාකච්ඡා කළා.
+corrected_48.csv,බවද,බව ද,train,openslr,පිරිනමන බවද නිවේදනය විය
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,කොහොමද ඕක කරන්නේ ඔව් ඒක ඇත්තටම අපි මුලින්ම බලන්න ඕන මොකක්ද ඔයාගේ problem එක problem එක correctly frame කරගන්න ඕන
+corrected_48.csv,මොකක්ද,මොකක් ද,train,youtube,කොහොමද ඕක කරන්නේ ඔව් ඒක ඇත්තටම අපි මුලින්ම බලන්න ඕන මොකක්ද ඔයාගේ problem එක problem එක correctly frame කරගන්න ඕන
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,කොහොමද ලබා ගන්නේ කියලා
+corrected_48.csv,එකෙන්ද,එකෙන් ද,train,bizbrains,normal physical sale එක වගේම තව 30 ක 40 ක sale එකක් generate වෙනවා digitally. එක්කො facebook එකෙන්ද insta එකෙන්ද tiktok එකෙන්ද නැත්නම් webpage එකෙන්ද එහෙම digitally 30 40
+corrected_48.csv,කොතනින්ද,කොතනින් ද,train,bizbrains,"එකක් ගන්නත්. මොකද අපි share එකට එල්ලෙන්නේ කොතනින්ද කියලා අපි දන්නේ නෑ. අනිත් එක තමයි හැම share එකටම stop loss එකක්, ඔයාගේ limit"
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,හරියට චිත්‍රපටි බලන්නේ කොහොමද කියන එක.
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,කොහොමද කියලත් මතක් කරමු?
+corrected_48.csv,කොහොමද,කොහොම ද,train,bizbrains,"ඉතිං ඒක හන්දා, ඔන්න ඔය දේවල් ටික හොඳට මතක තියාගන්න. අර මං කිව්වේ social media handle කරද්දි avoid කරන්න ඕනේ, තමන්ගේ outer appearance එක කොහොමද maintain කරන්නේ, තමන් දේවල් endorse කරද්දි මොනාද කරන්න ඕන. අනිත් එක තමන් දේවල් endorse කරද්දි social media වල මාර පරිස්සම් වෙන්න ඕන."
+corrected_48.csv,කොහේද,කොහේ ද,train,bizbrains,"අපිට මතක නෑ අපි ඉන්න town එකේ වුණත් අපිට බැංකුව කොහෙද තියෙන්නේ කියලා මතක නෑ, ටක් ගාල bank එක යන්න ඕනේ නම් අපි map එකේ ගහලා බලනවා location එක කොහේද කියලා එතෙනට් ගියා."
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,ඉතින් ඔහේ කොහොමද දන්නේ
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,bizbrains,ඔය ලොකු මේ social media නැති කාලේ තාත්තා අර කරපු පොඩි දෙයින් ඒ කියන්නේ තාත්තා කරෙ ඒක මේ marketing mileage එකක් බලාගෙන නෙවෙයි මේ මම හදන කෑම මගෙ කඩේක තියෙන කෑම මනුස්සයෙකුට කන්න පුළුවන්ද කියලා බලන්න
+corrected_48.csv,බවද,බව ද,train,openslr,වයස මාස දෙකහමාරක අය බවද පොලීසිය කියයි.
+corrected_48.csv,කරන්නද,කරන්න ද,train,openslr,තමන්ගේ පවුල නඩත්තු කරන්නද
+corrected_48.csv,හොද,හොඳ,train,bizbrains,ඕකෙදි පායන කාලෙක ඔයා business එක launch කරනං ගොඩක් වෙලාවට ඔයාගේ business එක අරගන්න පුළුවන් අපි pivot කරනවා කියනවා ඒකට ඒ කියන්නේ ගන්න පුළුවන් අර හොද leap එකක් ගන්න පුළුවන් අරගෙන අතන cash ටික cash flow එක හදාගන්න පුළුවන් හැම වෙලාවෙම
+corrected_48.csv,දාන්නද,දාන්න ද,train,linga,මේ මේ තැන් වලට දාන්නද කියලා.
+corrected_48.csv,හොද,හොඳ,train,linga,මගෙ හොද වයිර ගොනෝ යමුකෝ යමුකෝ
+corrected_48.csv,හොද,හොඳ,train,bizbrains,"ඔය තුන හරියටම තියාගන්න ඕන. ඒ කියන්නේ දුම් සහතිකය, revenue license එක service records ටික. මේවයින් වාහනයට ඔයාට වාහනයට හොද මිලක් demand කරන්න පුළුවන් ඔයාගේ buyer ගෙන්."
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,මෙහි දී පුද්ගල පෞරුෂය යනු කුමක්ද
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,උඹලගේ ළමයි මොකුන් වෙයිද
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,මේ ක්‍රියාවලියේ දී වඩාත් පුළුල් වෙනසකට බලපෑවේ කුමක්ද
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,බලමු අද ගෙනාවේ මොකක්ද කියලා.
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,ඉතිං කොහොමද අපි ෆිල්ම් එකක් බලන්නේ
+corrected_48.csv,කුමක්ද,කුමක් ද,train,youtube,මුලින්ම සිදු කරන්න අවශ්‍ය වෙන්නේ කුමක්ද කැකෑරුම් නලයකට ප්‍රෝටීන ද්‍රාවනයකින් අපි දැන් ප්‍රෝටීන ද්‍රාවනය සේ යොදාගන්නෙ බිත්තර සුදු මදේ සාර්ථකයි
+corrected_48.csv,බවද,බව ද,train,openslr,ඇය මරා දමා තිබෙන බවද
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,මැඩියන්ට කුමක්ද සිදුවූයේ කියා සිතමින් සිටි රජු
+corrected_48.csv,අවශ්‍යද,අවශ්‍ය ද,train,openslr,මෙච්චර පෙති ප්‍රමාණයක් අවශ්‍යද කියලා.
+corrected_48.csv,තියෙනවාද,තියෙනවා ද,train,openslr,මේ තත්ත්වය උතුරු නැගෙනහිර තියෙනවාද
+corrected_48.csv,කළාද,කළා ද,train,openslr,යම් අධිෂ්ඨානයක් මං කළාද
+corrected_48.csv,බැරිද,බැරි ද,train,openslr,අනේ බැරිද දෙමළ උතුමානන් ඔක්කොම
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,කොහොමද හිතන්නේ?
+corrected_48.csv,හින්ද,හින්දා,train,openslr,මොකද තාත්තා කියන චරිතයට මුදල් කියන සාධකය හින්ද ම
+corrected_48.csv,කරන්නද,කරන්න ද,train,openslr,අපි මොනා කරන්නද
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද කියලා බලගත්ත හැකි
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,ඔබ නිවසේ ඉන්න අනිත් සාමාජිකයන් අතරෙයි ඔබේ අතරෙයි වෙනස ඇති වෙන්නේ කොහොමද
+corrected_48.csv,කාටද,කාට ද,train,youtube,ඇත්තටම කාටද ඕන වෙන්නේ ටීවී එකකුයි computer එකකුයි එකට එකතු වුණ hybrid device එකක් ගන්න
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,උඹලගේ ළමයි මොකුන් වෙයිද
+corrected_48.csv,මොනවාද,මොනවා ද,train,openslr,පත්වෙන හේතු මොනවාද කියලත්
+corrected_48.csv,බවද,බව ද,train,openslr,මෙම මාර්ගයෙන් බවද හෙළි වී ඇත.
+corrected_48.csv,බවද,බව ද,train,openslr,ගිනි ගොඩට විසි කිරීම බවද සඳහන් වේ.
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,ඩෙංගු ඔය බෙහෙතින් සනීප වෙන්නේ කොහොමද
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,දැක්ක ගමන් මොකක්ද කියලා හිතෙන විදියට
+corrected_48.csv,කොහොමද,කොහොම ද,train,bizbrains,එතකොට කොහොමද මේක වෙන්නේ. වැඩේ පටන් ගන්නේ කොහොමද? පළවෙනි දේ තමයි රවී ඔයා first ම කරන්න ඕන ඔයාගේ expenses වල තියෙන
+corrected_48.csv,මොකක්ද,මොකක් ද,train,bizbrains,"අතාරිනවා, ආයේ ඉතින් පරණ පුරුදු බැනලා ඉවර වෙලා, මොන මේවද රටත් හරියන්නේ නෑ right මේ රට 70 වසරක සාපය මොකක්ද තව තියෙනවනේ වචන set එකක් තියෙනවනේ, 2600 ක සාපය 76 වසරක මේක, එහෙම කියලා වැඩේ අතෑරල ඉවර වෙලා මේකත් කරලා අතේ තියෙන සල්ලි ටිකත නැති කරගන්න එක තමයි කරන්නේ. හැබැයි මම හිතන්නේ motivation එකත් එක්කම අපිට තියෙන්න ඕන සියට 90 ක් විතර වැඩිපුර තියෙන්න ඕන"
+corrected_48.csv,බවද,බව ද,train,openslr,ඒ මාලිගය තනා තිබූ බවද කියැවෙයි.
+corrected_48.csv,බවද,බව ද,train,openslr,අභිමානවත් බවද සංයමය ද මැනවින් මුසු ව ඇත.
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද කරපු උපකල්පනය
+corrected_48.csv,බැරිද,බැරි ද,train,openslr,අපිට බැරිද මොකක් හරි
+corrected_48.csv,බැරිද,බැරි ද,train,openslr,එතකොට පරිකල්පනය ඇතුළේ මවන්න බැරිද
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,ඉතින් කොහොමද ඔප්පු කරන්නේ
+corrected_48.csv,බවද,බව ද,train,openslr,ක්‍රියාකරන බවද ඈ වැඩිදුරටත් කීවාය.
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද ඒ වෙනස කියලා
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,ඇති සුදුසුක ම කුමක්ද
+corrected_48.csv,කොහොමද,කොහොම ද,train,bizbrains,ඔයාගේ customer ට flexible විදියට model එක develop කර ගන්නේ කොහොමද කියන එක ගැනත් අපි කතා කරා. තැනින් තැනින් බලන්න එපා මේ episode එක a-z කතා කරන නිසා
+corrected_48.csv,බවද,බව ද,train,openslr,ඒ මාලිගය තනා තිබූ බවද කියැවෙයි.
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,ඇත්තට ම මොකක්ද පුහුණුකරු කිව්වේ ඔබ යවන්න කලින්?
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,බුදුරජාණන් වහන්සේගේ කාලේ ගිහි අය කොහොමද
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,ඇඟෙන් මොකක්ද යන්නේ?
+corrected_48.csv,බවද,බව ද,train,openslr,පුද පූජා බලාපොරොත්තු වන බවද
+corrected_48.csv,හොඳද,හොඳ ද,train,youtube,human resources systems පාවිච්චි කරන්න පුළුවන් ඕගොල්ලොත් කරනවා ඇති හොඳද
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,රෝසි සේනානායක සම්බන්ධ වුණේ කොහොමද කියලා.
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,ඉතිං කොහොමද මේ දවස්වල ලැබෙන ප්‍රතිචාර
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,කොහොමද සල්ලි වලදාපු තැන අනුමාන කරන්නේ?
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,එහෙනම් සීලය කුමක්ද
+corrected_48.csv,මොනවගේද,මොන වගේ ද,train,youtube,කිසිම යානාවක් එක්ක සන්නිවේදන කටයුතු කරන්නේ නැතුව මේ ඇන්ටනා නිදහසේ තියෙන වෙලාවලදි විතරයි ඊළඟට අපි කතා කරමු මේ ඇන්ටනා මොනවගේද කියලා ඒ කියන්නේ
+corrected_48.csv,කොහොමද,කොහොම ද,train,bizbrains,charted accountant කෙනෙක් වශයෙන් මට ඒ වගේ ඒවා අපි promote කරන්නේ නෑ කිසිම වෙලාවක ඉතින් ඒ වගේ හොඳ දේවල් කොහොමද කරන්නේ
+corrected_48.csv,බවද,බව ද,train,openslr,ළඟ දී තවත් පිරිසක් බඳවා ගන්නා බවද කීවේය
+corrected_48.csv,කොහොමද,කොහොම ද,train,bizbrains,"සල්ලි දාන තැන ඉඳන්, මොකද beginner කෙනෙක් විදියට නේ. Beginner කෙනෙක් විදියට පටන් ගන්නවා නම්, එතෙන්ට මේ වැඩෙට එනවා නම් සල්ලි දාන තැන ඉඳලා ඔයාගේ role එක ගැන ඔයාට අවභෝධයක් තියෙන්න ඕන සහ broker ගේ role එක ගැන ඔයාට අවභෝදයක් තියෙන්න ඕන. ඒ වැඩේ මුලදි කොහොමද වෙන්නේ කියන එක ගැන අවභෝදයක් තියෙන්න ඕන. වැදගත්ම කාරණය අද discussion එකෙන් ඔබ ඔළුවට දාගන්න ඕන"
+corrected_48.csv,බවද,බව ද,train,openslr,එය බුදු වරයකුට පමණක් කළ හැකි දෙයක් බවද සඳහන්ය
+corrected_48.csv,කරන්නද,කරන්න ද,train,openslr,මොනවා කරන්නද දුක තමයි.
+corrected_48.csv,බවද,බව ද,train,openslr,ප්‍රධානත්වයෙන් පැවැත්වීමට නියමිත බවද
+corrected_48.csv,සිද්ද,සිද්ධ,train,youtube,හැබැයි මේක විතරක්ම නෙවෙයි ලංකාවේ LG brand name එකට සිද්ද වෙච්ච ප්‍රශ්නේ.
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,හිතන්න දවස් කීයක් වෙන්කරන්න වෙයිද
+corrected_48.csv,බවද,බව ද,train,openslr,ජීවභක්තිවාදයක් බවද අමතක නොකළ යුතුය.
+corrected_48.csv,බවද,බව ද,train,openslr,පවතින බවද පැහැදිලිය.
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද මේ නිල්මිණි ගැන කියැවෙන අළුත් ආරංචිය?
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,එක ම අපායක් වෙන්නේ කොහොමද
+corrected_48.csv,තිබේද,තිබේ ද,train,openslr,කවර තරම් බලගතු කමක් තිබේද යන්නයි.
+corrected_48.csv,හින්ද,හින්දා,train,youtube,බඩේ කොරයක් වගේ එනවනම්. ඒ වගේ ප්‍රශ්නයක් පිළිකාවක් හින්ද වෙන්න පුළුවන් දෙවැනි දේ තමයි ඕකෙම අනිත් පැත්ත පිළිකාව නිසා සමහර
+corrected_48.csv,කොහොමද,කොහොම ද,train,bizbrains,ඔන්න ඔය වගේ කොහොමද business ඒකක අගයක් එකතු කරන්නේ එතකොට ඕක business setup එකකට ගෙනාවම රවී business එකක ඕක වෙන්න පුළුවන් සමහර වෙලාවට physical model එකක් වෙන්න පුළුවන් අගය එකතු කරන එක physical model එකක් වෙන්න පුළුවන් සමහර වෙලාවට ඔයා ලොකු හෝටල් එකක් එහෙම ගත්තොත් එම අපි
+corrected_48.csv,බවද,බව ද,train,openslr,ඇය සංජයට ආදරය නොකළ බවද ඇය කියන්නී ය
+corrected_48.csv,බවද,බව ද,train,openslr,නැවත උරුවෙල් දනව්වට වැඩම කළ බවද
+corrected_48.csv,හැකිද,හැකි ද,train,openslr,රන් දොරටුව කරා ළඟා වූවා විය හැකිද
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,ඔබ කොහොමද බේරුනේ?
+corrected_48.csv,බවද,බව ද,train,openslr,සිය දියණිය පාවාදෙන බවද
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,මේ සම්මාන ලැබීම කොහොමද දැනෙන්නේ?
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,එයාලට හිතන විදියට මැරෙන්න පුළුවන් වෙයිද
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,මෙහි දී පුද්ගල පෞරුෂය යනු කුමක්ද
+corrected_48.csv,බවද,බව ද,train,openslr,මතු වී නැති බවද ඔහු සඳහන් කළේය.
+corrected_48.csv,බවද,බව ද,train,openslr,මෙහි දී බවද කියැවෙයි.
+corrected_48.csv,බැරිද,බැරි ද,train,openslr,බැරිද මටත් යකෙක් බැඳගන්න
+corrected_48.csv,කෙසේද,කෙසේ ද,train,openslr,කෙසේද කවුද යන අභූත පැනය
+corrected_48.csv,තියෙනවාද,තියෙනවා ද,train,openslr,කවුරු හරි අහලා තියෙනවාද
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද කියලා ඔයා දන්නවා ඇතිනෙ දැනටමත්.
+corrected_48.csv,බවද,බව ද,train,openslr,ආදරයෙන් කල් ගෙවූ බවද
+corrected_48.csv,කෙසේද,කෙසේ ද,train,openslr,ආරක්ෂා වන්නේ කෙසේද
+corrected_48.csv,වේවිද,වේවි ද,train,youtube,එතකොට අපිටත් ඉස්සරහට අර ඔස්ට්‍රේලියාවට වගේ ප්‍රශ්නෙකට මුහුණ දෙන්න සිද්ධ වේවිද
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,රගර් ගැහුවා කියලා කොහොමද බූරුවො වොලි බෝල් නැති වෙන්නේ.
+corrected_48.csv,කළාද,කළා ද,train,openslr,හමුදාවම පිළිම කළාද දන්නෑ නේ
+corrected_48.csv,මොකටද,මොකට ද,train,youtube,මොකටද මේ ලෑස්ති වෙන්නේ. අපි දෙන්නා ලෑස්ති වෙනවා මගේ wedding එකට
+corrected_48.csv,බවද,බව ද,train,openslr,ඉහළ අගයක් බවද පැවසේ.
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,එබැවින් පොලීසියේ නිශ්චිත සීමාව කුමක්ද
+corrected_48.csv,බවද,බව ද,train,openslr,එම බලය තවත් දැඩි කරමින් ඇති බවද
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,කොහොමද මේ ගැජට් එක
+corrected_48.csv,හරිද,හරි ද,train,youtube,images 10ක් 15ක් අතර දානවා. image view වලටත් දෙනවනේ. හරිද ඒ කියන්නේ මේකේ දෙන්නේ තියෙන දේවල් view කරන ප්‍රමාණයට අනුවනේ
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,එතකොට දැන් අහන්නේ සුළිසුළඟ කොහොමද බහුවිධ උපද්‍රවයක් බවට පත් වෙන්නේ කියලා.
+corrected_48.csv,හොද,හොඳ,train,bizbrains,එක එක කට්ටිය එක එක කතන්දර කිවුවා. නමුත් ඕගොල්ලෝ දැන් දන්නවා ඇති. ඒ වාහනේට පවා අළුත් බැටරියක් ගහලා ඉවර වෙලා ඒ වාහනෙත් හොද මිලකට දැන් යනවා.
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,පොස්ටුව ගැලපේ මොකක්ද ප්‍රශ්නය?
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,ඒක එයාලට කරන්න පුළුවන් වෙයිද කියලා
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මේ සිදුවෙන්නේ මොකක්ද කියලා.
+corrected_48.csv,ආයුද,ආයුධ,train,linga,මුන් දීපු ආයුද වලින් කියලා
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,paint ටික අනලා අනලා දෙනවා මට අවශ්‍ය පාට. මං දන්නෑ ඒක කොහොමද කරන්නේ කියලා
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකද ජීවිතය මොකක්ද කියලා
+corrected_48.csv,බවද,බව ද,train,openslr,අප බෞද්ධ බවද සිංහල බවද
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,කොහොමද මේ චිත්‍රපටය
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,කොහොමද camping කරන්නේ කියන එක. දැන් මේ ගොන්ගල ඇවිල්ලා ඉවර වෙලා ගොඩක් අය උඩ ගිහිල්ලා ඉවර වෙලා
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,කොහොමද දෙවෙනි එක ආවේ කියලා.
+corrected_48.csv,බවද,බව ද,train,openslr,කෙරෙහි ඇල්ම ඇතිකරන බවද දැක්වේ.
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද දන්නවද
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,පහේ ජාති හොයා ගැනීම කොහොමද කියලනම්
+corrected_48.csv,මොකක්ද,මොකක් ද,train,bizbrains,මට ඇත්තටම ඕන උනේ මේ එකෙන් දැනගන්න කතා කරපු මාතෘකා ටික ගැන. ඒ කියන්නේ ගේමක් ගහනවා කියන්නේ මොකක්ද ඇත්තටම? අපි හැමෝම කිව්වට
+corrected_48.csv,බවද,බව ද,train,openslr,බවද කියනු ලැබේ.
+corrected_48.csv,හැකිද,හැකි ද,train,openslr,පොදුවේ ආමන්ත්‍රණ සඳහා යොදාගත හැකිද
+corrected_48.csv,කෙසේද,කෙසේ ද,train,openslr,කෙසේද කියා අප සාකච්ඡා කළා.
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,කුමක්ද පින්වතුනි
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,සමුළුව අමතන්නෙ කොහොමද කියලා.
+corrected_48.csv,බවද,බව ද,train,openslr,රයිනි ඇමරිකාවේ ජීවත් වන සමයේ දී බවද පැවසේ.
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,මොකක් වෙයිද කියලා
+corrected_48.csv,බවද,බව ද,train,openslr,ක්‍රියාත්මක වන බවද සඳහන් වේ
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,youtube,දැන් මං මේ ටික් ටොක් එක දැක්කේ විස්තර එක්ක මේ ගැන මේ සීන් එකේ ඉන්න කෙනෙක් explain කරනවා කොහෙ ගිහින් ඉවර වෙන්න පුළුවන්ද කියලා
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද මේ ෆිල්ම්
+corrected_48.csv,සිදුවුවද,සිදු වුවද,train,linga,උපේක්ෂාගේ මීට පෙර විවාහය මවගේ අකමැත්ත උඩ සිදුවුවද
+corrected_48.csv,බවද,බව ද,train,openslr,ඔවුනට රැවටෙන බවද කියති
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,කොහොමද කියන එක.
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,අන්තර්ගතවීමේහි ඇති ගැටලුව කුමක්ද
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද එකෙන් වෙන්නේ කියලා
+corrected_48.csv,කොහොමද,කොහොම ද,train,bizbrains,"Digital වලට business එක invest කරන්න ඕනේ. digital marketing,digital business strategy එකක් ඊට පස්සේ digitally business එක කොහොමද structure කරගන්නේ business මොඩල් එක කොහොමද කරගන්නේ ඒ කියන්නේ ඔයාගේ showroom එකට අමතරව ඔයාගේ website එක ඔයාගේ ipg එක"
+corrected_48.csv,අවශ්‍යද,අවශ්‍ය ද,train,openslr,කරුණු පැහැදිලි කිරීම අවශ්‍යද නැත.
+corrected_48.csv,එකෙන්ද,එකෙන් ද,train,youtube,ඔන්න ඔය විදිහටද එන්නේ ඔන්න ඔය ෆෝමැට් එකෙන්ද ඉන්නේ
+corrected_48.csv,විදිහටද,විදිහට ද,train,youtube,ඔන්න ඔය විදිහටද එන්නේ ඔන්න ඔය ෆෝමැට් එකෙන්ද ඉන්නේ
+corrected_48.csv,කොහොමද,කොහොම ද,train,bizbrains,එතකොට මේ technical analysis එකේදි ගොඩක් අය පාවිච්චි කරනවා මේ අර candlestick charts. එතකොට මේ share එක අවුරුදු පහක් අවුරුදු තුනක් අවුරුද්දක් මාස හයක් කොහොමද මේ share එක හැසිරුනේ. ඒකේ උඩ පල්ලෙහා යෑම් කොහොමද? මොකද ඔය share එක හැමතිස්සෙම එකම විදියට තියෙන් නෑනේ. පසුගිය අවුරුද්දේ මේක ගිහිල්ලා තියෙන අඩුම price එක තමයි 40.
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,දෙවෙනි කොටසේ ප්‍රශ්න පත්‍රයේ කොහොමද ඒ වගේ ප්‍රශ්න එන්න පුළුවන් කියලා.
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,පංච දුශ්චරිතය කියන්නේ මොකක්ද
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,practically කොහොමද මම AI Agent කෙනෙක්ව හදාගන්නේ. මං මේක ගැන කිසිම දෙයක් දන්නැති කෙනෙක් නම් දැන් මටත් ඕන AI Agent කෙනෙක් හදාගන්න
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,openslr,ආදරය වෙනුවෙන් ඔයාලට කොච්චර කැපවෙන්න පුළුවන්ද කියලා මේ චිත්‍රපටිය බලලා ටිකක් හිතන්න.
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,openslr,අවබෝධයක් ලබාගන්න පුළුවන්ද කියලා.
+corrected_48.csv,මොනවාද,මොනවා ද,train,openslr,පත්වෙන හේතු මොනවාද කියලත්
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,ආවේ කොහොමද කියලා.
+corrected_48.csv,බවද,බව ද,train,openslr,ඒවා ගෙවී ම පැහැර හැරි පුද්ගලයකු බවද
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,ස්වභාවික උපද්‍රව සිදු වන ක්ෂේත්‍ර අනුව කොහොමද වර්ග කරන්න පුළුවන් කියලා
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,සිංහලත් තියෙද්දි නොබල කොහොමද
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද කියලා කිව්වා.
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මේ පිරිහීමේ රහස මොකක්ද කියලා.
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,මේ ෆිල්ම් එක කොහොමද කියලා.
+corrected_48.csv,මොකක්ද,මොකක් ද,train,youtube,"ඔබ ළග තිබිච්ච ඔබත් ඒකට දායක වෙලා තියෙනවා, ජාත්‍යන්තර කිය වීම මොකක්ද"
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,ඊට පස්සේ වෙන්නේ මොකක්ද
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද මේ අභිරහස් පිපිරු ම
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,කොහොමද කියලත් මතක් කරමු?
+corrected_48.csv,හින්ද,හින්දා,train,openslr,උඹ කියන හින්ද ම මාත් බලන්ඩ ඕනි කියලා හිතා ගත්තා
+corrected_48.csv,කොහොමද,කොහොම ද,train,bizbrains,එතකොට දැන් forth fifth year එක වෙනවා එතකොට ඔයා බලන්න ඕන තව කොහොමද මේක diversify වෙන්න පුළුවන් කියලා එතකොට චූටි risk එකක් ගන්න පුළුවන් රවී ඔයාට ඒ කියන්නේ මොකක්ද දැන් emergency fund එකකුත් තියෙනවා right කතන්දරේ තියෙනවා හැබැයි මේ වෙද්දි රවී ඔයා අත ගහන්න බෑ වාහනෙට ඒ කියන්නේ වාහනේ upgration එහෙකට හරි නැත්තං හිතන්නකෝ දැනට pick me එකක ගියපු ඔයා එක ගියපු ඔයා දැනට මොකක් හරි uber එකේ ගියපු එයා
+corrected_48.csv,මොකක්ද,මොකක් ද,train,bizbrains,එතකොට දැන් forth fifth year එක වෙනවා එතකොට ඔයා බලන්න ඕන තව කොහොමද මේක diversify වෙන්න පුළුවන් කියලා එතකොට චූටි risk එකක් ගන්න පුළුවන් රවී ඔයාට ඒ කියන්නේ මොකක්ද දැන් emergency fund එකකුත් තියෙනවා right කතන්දරේ තියෙනවා හැබැයි මේ වෙද්දි රවී ඔයා අත ගහන්න බෑ වාහනෙට ඒ කියන්නේ වාහනේ upgration එහෙකට හරි නැත්තං හිතන්නකෝ දැනට pick me එකක ගියපු ඔයා එක ගියපු ඔයා දැනට මොකක් හරි uber එකේ ගියපු එයා
+corrected_48.csv,මොකක්ද,මොකක් ද,train,youtube,output එක වෙන්න වැඩි සම්භාවිතාවයක් තියෙන්නේ මොකක්ද කියලා කලින්ම පුරෝකතනය කරන්න
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,චිත්‍රපටයක් බලන්න තව කොච්චර කාලයක් බලං ඉන්න වෙයිද
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,openslr,ආදරය වෙනුවෙන් ඔයාලට කොච්චර කැපවෙන්න පුළුවන්ද කියලා මේ චිත්‍රපටිය බලලා ටිකක් හිතන්න.
+corrected_48.csv,කොහොමද,කොහොම ද,train,bizbrains,එතකොට රවී එහෙනම් කොහොමද දැන් අපිට තියෙන සල්ලි නීත්‍යානුකූල ක්‍රමවල දාගත්තොත්. ඕකේ අපි
+corrected_48.csv,කෙසේද,කෙසේ ද,train,openslr,කෙසේද යන ආකල්පය පමණයි.
+corrected_48.csv,බවද,බව ද,train,openslr,ඇගේ ජාතික ආරක්ෂක ප්‍රධානියා නීතී විරෝධී ලෙස මාරු කළ බවද අධිකරණය කියා සිටී.
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,ඉතිං අන්තිමට කවුරු කාට හම්බ වෙයිද කියලා
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද ඒ වෙනස කියලා
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,සරලව ඔබට ප්‍රකාශ කළා මේ ආකාර 4 කොහොමද සකස් වෙලා තිබෙන්නේ කියලා අපි දැන් සවිස්තරාත්මක අධ්‍යනය කරමු
+corrected_48.csv,කෙසේද,කෙසේ ද,train,openslr,කෙසේද යන්නය.
+corrected_48.csv,බවද,බව ද,train,openslr,සම්බන්ධවීමට නොහැකි වීම බවද පැවසේ
+corrected_48.csv,මොකක්ද,මොකක් ද,train,youtube,ඔබ පැහැදිලිව දැනගත යුතුයි dipepride ය කියන්නේ මොකක්ද
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,ඒත් දෙයියනේ මිනිහෙක් කොහොමද
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,එතකොට අර බි.ඔ.අයි ද මොකක්ද එකෙන්
+corrected_48.csv,කොහොමද,කොහොම ද,train,bizbrains,මේක බලන අලුත්ම එක්කෙනෙක්ට idea එකක් එයි කොහොමද මන් මේ කොටස් ගන්නේ කියලා කොටස් ගන්නේ රවී ඔයා broker කෙනෙක් හම්බෙලා
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,ඉතිං කොහොමද මේ දවස්වල ලැබෙන ප්‍රතිචාර
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,එයා කියනවා ඔයා කොහොමද එහෙම කියන්නේ?
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,හරි වැරද්ද මොකක්ද කියලා
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,මේ දිනවල ලැබෙන ප්‍රතිචාර කොහොමද කියමු?
+corrected_48.csv,කෙසේද,කෙසේ ද,train,openslr,ඉතින් අපි කෙසේද උන්වහන්සෙගේ දහමට අනුව ක්‍රියාකරන්නේ
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,ඔවුන් ජාතික ජන බලවේගයේ දේශපාලනයේ දේශපාලනය කරපු කට්ටිය. කොහොමද මේවා දේශපාලන පත්වීම් නෙවෙයි කියලා අනිත් පාර්ශවය කියන්නේ
+corrected_48.csv,හරිද,හරි ද,train,youtube,foreign කට්ටිය පිටරට කට්ටිය පිටරට කියන්නේ මෙහෙමයි රටවල් තියෙනව හරිද ඒ කියන්නේ ඇමරිකාව යුරෝපයේ
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,ඊළඟට අපි ගෙදරින් එළියට ගිහිල්ලා බලමු කොහොමද අපි මේ download කරගත්ත offline map එකත් එක්ක වැඩ කරන්නේ කියලා
+corrected_48.csv,හරිද,හරි ද,train,youtube,මං දන්න විදිහට හරිද ඊට පස්සේ සොරි
+corrected_48.csv,මොකක්ද,මොකක් ද,train,youtube,"මොකක්ද මේ දැන්. අපි දිව්වෙත් ණයෙන්, මෙතුමන්ලා දුවන්නෙත් ණයෙන්. මොකක්ද අළුත් ආණ්ඩුවක් වුනයි කියලා ඇති වන වෙනස"
+corrected_48.csv,පිස්සුද,පිස්සු ද,train,youtube,support එකට. පිස්සුද තියෙන ප්‍රශ්න මදිවට
+corrected_48.csv,බවද,බව ද,train,openslr,අප තවත් වටයකින් පරාජය වන බවද මැනවින් කල්පනා කළ යුතුය.
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,හරකා විතරක් පූජනීය වෙන්නේ කොහොමද
+corrected_48.csv,නෙළීමද,නෙළීම ද,train,linga,බුද්ධ ප්‍රතිමා නෙළීමද
+corrected_48.csv,බවද,බව ද,train,openslr,නැවත උරුවෙල් දනව්වට වැඩම කළ බවද
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,"හොඳයිද? මොකක්ද, මේක කොහොමද මේක පාලනය වෙන්නේ? කවුද මේක කරගෙන යන්නේ?"
+corrected_48.csv,කොහොමද,කොහොම ද,train,bizbrains,"අයිස්ක්‍රීම් business එකක් පටන් ගන්නවා නම් ඔයා, ඔයා දැනගන්න ඕන කොහොමද අයිස්ක්‍රීම් business එක මේ යන pattern එක. අයිස්ක්‍රීම් business එක පටන් අරන් වැඩක් නෑ, ලංකාවේ හොඳටම වහින කාලෙක business එක"
+corrected_48.csv,කවරේද,කවරේ ද,train,openslr,ආණ්ඩුව විසින් ගනු ලැබ ඇති පියවර කවරේද
+corrected_48.csv,මොකක්ද,මොකක් ද,train,youtube,දැන් මෙතනින් ඉස්සරහට තියෙන ලොකුම වැඩේ තමයි මොකක්ද නිවැරදි ප්‍රශ්න අහන එක
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,එතකොට බලන්න හිතේ ස්වභාවය මොකක්ද කියලා.
+corrected_48.csv,චන්ද,ඡන්ද,train,youtube,"පළාත්බද චන්ද කොට්ඨාස ක්‍රමය අපිට හඳුන්වලා දෙනවා, ඊට පස්සේ 1924 මැනිං ඩෙවොන්ෂයර් ආණ්ඩුක්‍රම ප්‍රතිසංස්කරණය හරහා"
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද උඹලට තියෙන ප්‍රශ්නය.
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,පහේ ජාති හොයා ගැනීම කොහොමද කියලනම්
+corrected_48.csv,මොකටද,මොකට ද,train,linga,අනේ මගේ කට මොකටද ඉතින්.
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද උඹලට තියෙන ප්‍රශ්නය.
+corrected_48.csv,බවද,බව ද,train,openslr,කෙළවර වූ බවද රහසක් නොවේ.
+corrected_48.csv,බවද,බව ද,train,openslr,සිදු නො වූ බවද පැවසේ.
+corrected_48.csv,වෙනවාද,වෙනවා ද,train,youtube,දෙවෙනි video එකෙදි අපි කතා කරා starlink රටක ජාතික ආරක්ෂාවට තර්ජනයක් වෙනවාද නැද්ද කියලා
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,බලමු එතකොට මොකක්ද කියලා.
+corrected_48.csv,හරිද,හරි ද,train,youtube,57. හරිද 2357 ඕක තමයි එතකොට අපේ
+corrected_48.csv,මොකටද,මොකට ද,train,youtube,Thank You. මං ඒ ඔක්කෝම කියවනවා. මේ වෙනකල් මගේ social media platforms වලින් මං ආසම මොකටද කියලා ඇහුවොත්
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද මේ වේරලියද්ද පවුලේ ඇති වුණ ප්‍රශ්නය?
+corrected_48.csv,මොකක්ද,මොකක් ද,train,bizbrains,"මේකෙන් ඔයා රුපියල් 800ට ගන්න ඇදුම, ඔයා විකුණනවා රුපියල් 8000ට. මොකක්ද ඒ. ඔයාගේ brand එකේ තියන strength එක."
+corrected_48.csv,බවද,බව ද,train,openslr,සිදු නොකරන බවද පර්යේෂකයන් පවසයි.
+corrected_48.csv,කරන්නද,කරන්න ද,train,openslr,ඔක්කොම රසායනික වල්නාශක දැන් නිදහස් කරන්නද
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,මා අභිප්‍රේරණය කළේ කුමක්ද
+corrected_48.csv,කෙසේද,කෙසේ ද,train,openslr,හැකියාවක් තිබුණේ කෙසේද
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,ලෝකයේ එක් අන්තයක සිදුවන්නේ කුමක්ද යන්න
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,හසන්තගේ තීරණය මොකක්ද කියලා
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,ඒ කතා තුන ම මෙච්චර ම ලස්සන වුණේ කොහොමද
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,හරියට චිත්‍රපටි බලන්නේ කොහොමද කියන එක.
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,සමුළුව අමතන්නෙ කොහොමද කියලා.
+corrected_48.csv,කෙසේද,කෙසේ ද,train,openslr,එය අනාගත පරපුර කෙරෙහි බලපාන්නේ කෙසේද
+corrected_48.csv,දෙන්නද,දෙන්න ද,train,youtube,ඒ උත්තරේ නිකන් දෙන්නද chat gpt එකෙන් මොනාහරි ඇහුවොත් එහෙම නිකන් කියනවනෙ මෙන්න මෙහෙමයි කියලා
+corrected_48.csv,කොහෙන්ද,කොහෙන් ද,train,openslr,ඉර කොහෙන්ද එන්නේ
+corrected_48.csv,ගොඩනැගිල්ලද,ගොඩනැඟිල්ල ද,train,openslr,ගොඩනැගිල්ලද ඉදිකර තිබුණේ
+corrected_48.csv,බවද,බව ද,train,openslr,පිළිගත නොහැකි බවද තවත් අය කියති
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,openslr,ඔයට පුළුවන්ද ශර්ලොක් හොම්ස් ගේ ෆිල්ම් ටික සිඩි එකකට ගහලා මට පෝස්ට් කරන්න.
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,ගණිතානුකූල ව විසඳන්නෙ කොහොමද
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,වෙයිද කියලා ඔයාලා ම බලන්න.
+corrected_48.csv,රස්සාවද,රස්සාව ද,train,openslr,චන්න පරණ පුරුදු රස්සාවද අතහැර දැමුවේ නැත.
+corrected_48.csv,වේවිද,වේවි ද,train,openslr,අසමත් වේවිද කියලා කථාව බලලා ම දැනගන්න.
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,"but you know you can do it. ඒ වගේ අවස්ථාවක් කොහොමද fix කරන්නේ, තියනවා, මම ඕක"
+corrected_48.csv,බවද,බව ද,train,openslr,තිබූ බවද පොලීසිය පවසයි.
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,openslr,එහෙම කරන්න පුළුවන්ද කියන එකත් ප්‍රශ්නයක්.
+corrected_48.csv,වේවිද,වේවි ද,train,openslr,එහෙම දෙයක් කරන්න හැකි වේවිද කියාලා
+corrected_48.csv,බොරුද,බොරු ද,train,youtube,ප්‍රාදේශීය සභාව පාර්ලිමේන්තු මැතිවරණය සහ සමාජ මාධ්‍යවල එතකොට අර බොරුද යන්නේ. නෑ නෑ නෑ පර්ලිමේන්තු මැතිවරණය
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද සහන්
+corrected_48.csv,හරිද,හරි ද,train,bizbrains,හරිද එතකොට තෙල් ප්‍රශ්නත් නෑ මුකුත් නෑ service ප්‍රශ්න මුකුත් නෑ විසදුනා. එතකොට අන්න ඔයාට ඒ වගේ එකක් තියෙනවා නම් electric වාහනේකට යන්න. මොකද දැන් electric වාහන brand ගණනාවක්
+corrected_48.csv,දන්නවාද,දන්නවා ද,train,youtube,නිලධාරීන් ඉන්නේ එතුමාගේ පවුලේ කට්ටිය. දැන් ඔය කතාව කියාගෙන යනකොට බලාගෙන ඉන්න රටේ ජනතාව තීරණය කරනවා ඊළඟට බිමල් රත්නායක මහත්තයාගෙන් අහන්න ඕන ප්‍රශ්න මේක නේද කියලා. ඔබ දන්නවාද ප්‍රශ්නේ මොකක්ද කියලා
+corrected_48.csv,මොකක්ද,මොකක් ද,train,youtube,නිලධාරීන් ඉන්නේ එතුමාගේ පවුලේ කට්ටිය. දැන් ඔය කතාව කියාගෙන යනකොට බලාගෙන ඉන්න රටේ ජනතාව තීරණය කරනවා ඊළඟට බිමල් රත්නායක මහත්තයාගෙන් අහන්න ඕන ප්‍රශ්න මේක නේද කියලා. ඔබ දන්නවාද ප්‍රශ්නේ මොකක්ද කියලා
+corrected_48.csv,කලද,කළද,train,openslr,යම් යම් කාරණාවල දී කිසියම් සාර්ථකත්වයක් පෙන්නුම් කලද
+corrected_48.csv,එකක්ද,එකක් ද,train,bizbrains,ඒ හැම කම්පැණියකටම ඉනනවනෙ audit firm එකක් ඉන්නවනෙ audit කරනවනේ independent opinion එකක් දෙනවනෙ audit opinion එක unmodified clean opinion එකක්ද එහෙම නැත්නම් ඒකේ මොකක් හරි ප්‍රශ්න auditor අරන් ඇවිල්ලා තියෙනවද
+corrected_48.csv,තියෙනවාද,තියෙනවා ද,train,youtube,අපිට ප්‍රයෝජනයක් තියෙනවාද ඒ වගේම වගේම gaming experience එක කොහොමද මේ කිසිම දෙයක් මම තාම experience කරලා නෑ
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,අපිට ප්‍රයෝජනයක් තියෙනවාද ඒ වගේම වගේම gaming experience එක කොහොමද මේ කිසිම දෙයක් මම තාම experience කරලා නෑ
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,මේක බලපු කාටවත් පුළුවන් වෙයිද
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,අපි බලමු කොහොමද කරන්නේ කියලා පෘථිවිය ඉඳලා යානාවට තියෙන දුර මනින්නෙ signal එකක් යවලා එක ආපහු එන්න ගත වන කාලය ගණනය කරලා
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,කොහොම වෙයිද කියන එකයි.
+corrected_48.csv,හොද,හොඳ,train,bizbrains,"හොද කියලා කියන්නේ මෙහෙම එකක් තියෙනවා කියලා අපි ආපහු කියනවා මේක හොඳම එකවත් එහෙම එකක් නෙවෙයි, මෙහෙම වැඩක් තියෙනවා මේ වැඩේ ඔබට කරන්න පුළුවන් කියන තැනට අපි තාම මේ කතා කරන්නේ"
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකද ජීවිතය මොකක්ද කියලා
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,එයින් කොහොමද ඉදිරියට ම ආවේ
+corrected_48.csv,බවද,බව ද,train,openslr,හොඳ බෞද්ධයෙකු වූ බවද පැවසේ
+corrected_48.csv,මොකක්ද,මොකක් ද,train,bizbrains,"ඒ ගැනත් ඕන දෙයක් කතා කරන්න පුලුවන්. ඕන තැනකට හෝ ඔබ බලාපොරොත්තු වෙන target එකට ඔබව අරන් යන්න, ඔබව අරන් යන්න ඔබේ ව්‍යාපාරය අරන් යන්න, ඔබේ concept එක අරන් යන්න අපේ team එක ලෑස්ති වෙලා ඉන්නේ. ඒකටත් කතා කරන්න 0766026271 අපේ contact no එකට කතා කරලා ඒ ගැනත් විස්තර දැනගන්න පුළුවන්කම තියෙනවා. business එක ගොඩදාගන්න consultancy පැත්තෙන් අපිට මොකක්ද කරන්න පුළුවන් කියන එක"
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,openslr,ඔහුට උනත් කියන්න පුළුවන්ද
+corrected_48.csv,බවද,බව ද,train,openslr,කාපිරි තූර්ය වාදක කණ්ඩායමක් සිටි බවද
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,පෙන්නුම් කරලා තියෙනවා කොහොමද ජල අණුවක් ඉවත් වෙන්නේ කියලා මේක ඒකක අණු දෙක සම්බන්ධ වෙන්නේ මේ ආකාරයට ජල අණුවක් ඉවත් වීමෙන් හැදෙනවා phosphatize වල බන්ධනය
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,කොහොමද උත්තර දෙන්නේ
+corrected_48.csv,මොකටද,මොකට ද,train,youtube,මේ symbols දෙක ඇත්තටම ගණිතය දී පාවිච්චි වෙන්නේ මොකටද කියලා මම වෙනම විස්තර කරන්න යන්නේ නැහැ. මොකද ඒකට ගතවෙන කාලයත් නිකං අපරාදේ නිසා.
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,මට කම්මැලියි. මම දන්නෑ ඇත්තටම කොහොමද යන්නේ කියලා මොකද මෙහේ
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,ඉතින් එයාට මොනවා වෙයිද
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,යන්නේ මොකක්ද කියලා.
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,"කොහොමද මම ඒ tools වල කොහොමද මගේ, මං කරන බිස්නස් එක chat gpt suggest කරන level එකට අරන් යන්නේ"
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,නවාංග ශාස්තෘ ශාසනය කුමක්ද කියලා
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,මේ ගැන කිසිම අදහසක් දන්නැති කෙනෙක්ට automation ගැන පොඩ්ඩක් අපිට කියලා දෙන්න මොකද්ද automation කියන්නේ practically කොහොමද අපි මේවා use කරන්නේ day-today
+corrected_48.csv,විතරද,විතර ද,train,youtube,බෝ ටෝක්ස්ද මොකක්ද මං දන්නේ නෑ මං දන්නේ ඒ දෙක විතරද කොහෙද එහෙම තියෙනවනේ ගොඩ technology ලස්සන වෙන්න පාවිච්චි කරන
+corrected_48.csv,මොකක්ද,මොකක් ද,train,youtube,බෝ ටෝක්ස්ද මොකක්ද මං දන්නේ නෑ මං දන්නේ ඒ දෙක විතරද කොහෙද එහෙම තියෙනවනේ ගොඩ technology ලස්සන වෙන්න පාවිච්චි කරන
+corrected_48.csv,කරන්නද,කරන්න ද,train,openslr,සුනඛයන්ට මොනවා කරන්නද
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,openslr,ඔහුට උනත් කියන්න පුළුවන්ද
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,රෝසි සේනානායක සම්බන්ධ වුණේ කොහොමද කියලා.
+corrected_48.csv,බවද,බව ද,train,openslr,මෙහි තැන්පත් කර ඇති බවද
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,එතකොට සර් මේ මහත්තයා එකට කොහොමද
+corrected_48.csv,බවද,බව ද,train,openslr,වැළකී සිටි බවද ඇය කියා සිටියා ය
+corrected_48.csv,බැරිද,බැරි ද,train,openslr,තොට ඒවා ගැන කතා කොරන්න බැරිද
+corrected_48.csv,බවද,බව ද,train,openslr,ඒවා ගෙවී ම පැහැර හැරි පුද්ගලයකු බවද
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,ඒක මොකක්ද
+corrected_48.csv,කොහොමද,කොහොම ද,train,bizbrains,"personal branding කියලා කියන්නේ, කොහොමද අර product එකට එරෙහිව තමන් පෙන්නුවේ. එකේ කොහේවත්"
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,ඉන්නවනම් ඇත්ත මොකක්ද කියලා
+corrected_48.csv,බවද,බව ද,train,openslr,එකල තිබූ පොත්ගුලක් බවද කිව හැකිය.
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,එතකොට බලන්න හිතේ ස්වභාවය මොකක්ද කියලා.
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,ප්‍රචණ්ඩ නොවී කොහොමද
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,කොහොමද මේ කතාවට සම්බන්ධ උණේ
+corrected_48.csv,බවද,බව ද,train,openslr,අත්අඩංගුවට ගන්නා බවද
+corrected_48.csv,කරන්නද,කරන්න ද,train,openslr,සුනඛයන්ට මොනවා කරන්නද
+corrected_48.csv,කෙසේද,කෙසේ ද,train,youtube,තේරුන්නැති එකක් තිබ්බොත් GPT එකෙන් ගිහින් අහන්න domain එකක් ගන්නේ කෙසේද කියලා. voice එකක් දාන්න
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,කොහොමද කියන එක.
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,අපි කොහොමද විශ්වාසයක් තියන්නේ
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,openslr,අවබෝධයක් ලබාගන්න පුළුවන්ද කියලා.
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,ඉතිං දොස්තරලා කොහොමද කියන්නේ
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,වැඩ කිඩ කොහොමද කියලා.
+corrected_48.csv,බවද,බව ද,train,openslr,මෙම මාර්ගයෙන් බවද හෙළි වී ඇත.
+corrected_48.csv,බැරිද,බැරි ද,train,openslr,බැරිද මටත් යකෙක් බැඳගන්න
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,උගතුන්ට මේ විදියට ගරහන්නේ කොහොමද
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,ඒක මොකක්ද
+corrected_48.csv,වෛදිකයන්ද,වෛදිකයන් ද,train,linga,බුදුන් දවස වෛදිකයන්ද
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද මේ නෝර්වේකාරයාට එකපාරටම
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,ඒ කොහොමද කියලා පස්සේ කියන්නම්.
+corrected_48.csv,බවද,බව ද,train,openslr,ඒවා ගෙවී ම පැහැර හැරි පුද්ගලයකු බවද
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,ඇති සුදුසුක ම කුමක්ද
+corrected_48.csv,මොකක්ද,මොකක් ද,train,youtube,"ටිප් එකක් දෙන්නම්, ඔයා ඔයාගේ life එකේ කරන දේවල් වලින් ඔයාට වටින්නෙම මොකක්ද කියලා ඔයා ඒවා prioritize කරගන්න"
+corrected_48.csv,හොද,හොඳ,train,bizbrains,ඒ ඒ brand වලින් brand loyalty එක create කරලා තියෙන්නේ ඒකයි. එතකොට ඔයාට එහෙම තත්වයක් අවශ්‍ය නම් ඔයා හොද හිතන්නකෝ හොද
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,පහේ ජාති හොයා ගැනීම කොහොමද කියලනම්
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,how do I stay up to date මං කොහොමද AI ත් එක්ක දිගටම අප්ඩේට් වෙලා ඉන්නේ නැත්නම් මට හැමවෙලෙම බයයි මට මිස් වෙයි කියලා මොකද්ද මං කරන්නේ
+corrected_48.csv,හින්ද,හින්දා,train,bizbrains,"ශේත්‍රයන් ගණනාවක්, මූල්‍ය ශේත්‍රයේ ශේත්‍රයන් ගණනාවක් නිලේන්ද්‍ර ආවරණය කරනවා. ඒ නිසා මේ subject එක clean cut කතා කරන්න හොඳම කෙනා තමයි නිලේන්ද්‍ර, ඒ හින්ද නිලේන්ද්‍ර"
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,කොහොමද අඩුම මුදලට එයාට convenient විදියට සපයන්නේ එයාගේ ප්‍රශ්නේ විසදෙන විදිහට
+corrected_48.csv,කලද,කළද,train,openslr,කොතරම් සාධාරණ ව කටයුතු කලද
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,අපි කොහොමද විශ්වාසයක් තියන්නේ
+corrected_48.csv,වේවිද,වේවි ද,train,openslr,එහෙම දෙයක් කරන්න හැකි වේවිද කියාලා
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,bizbrains,Loan එක දීලා ඒක recover කරනවා. මොකද මිනිස්සුන්ගේ සල්ලි වලටත් වග කියන්න එපැයි. ඉතිං එතකොට ඔයා දැනගන්න ඕන තමන්ගේ capital structure එකට කොච්චර ප්‍රමාණයකින් ණය ගන්න පුළුවන්ද කියලා. ඒක දරන්න බැරි තාක් කල් loan එකකට යන්න එපා.
+corrected_48.csv,හැදේවිද,හැදේවි ද,train,linga,අපි බලමු උන්වහන්සේ දැන්වත් හැදේවිද කියලා.
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,කොහොමද ඔප්පු කරන්නේ
+corrected_48.csv,බවද,බව ද,train,openslr,ඒ මාලිගය තනා තිබූ බවද කියැවෙයි.
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,එය එසේ වුණේ කොහොමද කියන
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,එකක් ගන්න පුළුවන් වෙයිද කියලා?
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද බන් ඌ එක්ක ඔච්චර තියන අවුල
+corrected_48.csv,හොද,හොඳ,train,bizbrains,"ලක්ශ 2ක් එකපාර ගෙවන එකද රවී ඔයා හිතන්නේ හොද වැඩේ, නැත්නම් ඔයා අවුරුදු 2ක් ඇතුළත හිතන්නකෝ රුපියල් 10000, 15000 වගේ ගෙවන එකද?"
+corrected_48.csv,එකද,එක ද,train,bizbrains,"ලක්ශ 2ක් එකපාර ගෙවන එකද රවී ඔයා හිතන්නේ හොද වැඩේ, නැත්නම් ඔයා අවුරුදු 2ක් ඇතුළත හිතන්නකෝ රුපියල් 10000, 15000 වගේ ගෙවන එකද?"
+corrected_48.csv,හොද,හොඳ,train,bizbrains,"කියන්න පුළුවන් මේ, දැනුවත් භාවයක් නැති මිනිස්සු කරන වැඩක් කියලා. හැබැයි රවී මේවා කරන්නේ, සමහර වෙලාවට මේවට සල්ලි දාන්නේ හොද මේ සමාජයේ"
+corrected_48.csv,මොනවාද,මොනවා ද,train,openslr,ලැබෙන ප්‍රතිඵල මොනවාද
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,කොහොමද කියලා කියහන්කෝ.
+corrected_48.csv,බවද,බව ද,train,openslr,ප්‍රහාරයක් එල්ල වූ බවද
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,කොහොමද අර solar වලින් සහ wind වලින් එකතුවෙන බලශක්තිය ඒ වෙලාවට grid එකට අරගන්නේ
+corrected_48.csv,කෙසේද,කෙසේ ද,train,openslr,මුහුණ වැසීමට ඇති කැමැත්ත මානව හිමිකම් ප්‍රඥප්තියට අනුකූල වන්නේ කෙසේද යන්න සම්බන්ධයෙන් වෙන ම කතිකාවතක් ගෙන ආ යුතුයි.
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,openslr,එහෙම කරන්න පුළුවන්ද කියන එකත් ප්‍රශ්නයක්.
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,ලේසියෙන් කොහොමද සල්ලි හොයන්නේ.
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,තමුසෙලා කොහොමද
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,එකක් ගන්න පුළුවන් වෙයිද කියලා?
+corrected_48.csv,වලින්ද,වලින් ද,train,bizbrains,අහනවනං ඔයා ඒ කියනවනම් ඔයාට අයිතිය තියෙනව අහන්න එහෙනම් පිටරටවලින් investment කරන්නේ ලංකාවේ සල්ලි වලින්ද dollar වලින්ද
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,අපි ඒ ධර්මය මොකක්ද කියලා දැනගෙන ඉන්න ඕන.
+corrected_48.csv,බැරිද,බැරි ද,train,openslr,බැරිද අපිටත්
+corrected_48.csv,මොනවගේද,මොන වගේ ද,train,bizbrains,"ඒක ගන්න. හැබැයි එහෙම ටිකක් කල් යනකොට තමන්ට දැනෙනවා නම් මේ ලැබෙන ආයෝජන උපදෙස් මොනවගේද කියලා, පොඩ්ඩක් ඔයත් පොඩි research"
+corrected_48.csv,විලද,විලඳ,train,openslr,විලද මී පිඬු පිළිගැන්වීමට
+corrected_48.csv,බැරිද,බැරි ද,train,openslr,බැරිද අපිටත්
+corrected_48.csv,වලින්ද,වලින් ද,train,bizbrains,"product එකෙ තියෙන features තව එක්කෙනෙක්ගේ product එකක් එක්ක අදුරන්ගන්නෙ මොනවද? ඔයාගේ business එකේ තියෙන values, ඔයා මොන මොන ආචාරධර්ම වලින්ද business එක"
+corrected_48.csv,කෙසේද,කෙසේ ද,train,openslr,ආරක්ෂා වන්නේ කෙසේද
+corrected_48.csv,වෙයිද,වෙයි ද,train,youtube,අද topic එක තමයි මගේ job එක නැති වෙයිද graphic designer කෙනෙක් නම් මට prompt එකකින්
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,කොහොමද කියලත් මතක් කරමු?
+corrected_48.csv,කොහොමද,කොහොම ද,train,bizbrains,ලංකාවේ මේවා කියලා. මොනාද? සංගීතය කියලා. සංගීතය මොනාහරි සංගීත ධාරාවක ඔයා තමයි ඒකේ ප්‍රධානියා කියන එක ඔයා හදන්න ඕන. එහෙම නැත්නම් ලංකාවේ හිතන්නකෝ කොණ්ඩෙ කපන්නේ ඔයා කියලා. ඒ කොණ්ඩේ කපන එකේ ප්‍රධාන පළවෙනි දෙන්නා තුන්දෙනා අතර ඉන්නවා කියන brand එක හදන්න ඕන. කොහොමද මේ
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,මේක බලපු කාටවත් පුළුවන් වෙයිද
+corrected_48.csv,ඕනද,ඕන ද,train,youtube,උඹට කෙල්ලව ඕනද ? උඹට කෙල්ලව ඕනද?
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,ඉතිං ඒ වැඩේ සාර්ථක වෙයිද
+corrected_48.csv,බැරිද,බැරි ද,train,openslr,ඇයි කපුවො දෙවියන්ට කියලා දඩුවම් දෙන්න බැරිද
+corrected_48.csv,මොනවාද,මොනවා ද,train,openslr,මොනවාද ඔවුන්
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,අර කුඩා ළමයට කුමක් වෙයිද කියලා
+corrected_48.csv,වෙලාද,වෙලා ද,train,bizbrains,ඔය ගොල්ලන්ගෙන් සල්ලි ටික ඩැහැ ගන්න පුළුවන් කට්ටිය. එතකොට ඒවාට අහුවෙන්න එපා. අහුවෙන්න එපා. හැම වෙලේම හිතන්න ඔන්න තමන් කොච්චර මහන්සි වෙලාද නේ. ඒ මහන්සි වෙන සල්ලි ටික රැක ගන්න ඕන. එතකොට අර කාරණා කීපයයි. ඒවගේ අර ඔබව tap කරන කට්ටිය ඉන්නවනම් බලන්න ඇයි මම මෙයාට සල්ලි දෙන්නේ.
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,card එකෙන් ෆෝන් එකෙන් කොහොමද pay කරන්නේ කොහොමද කියලා හදලා තියෙනකොට ඒකටත් කිව්වා කට්ටිය
+corrected_48.csv,හොද,හොඳ,train,bizbrains,අදටත් රත්තරන් කියන්නේ බොහොම හොද stable investment එකක්. හැබැයි රත්තරන් වල invest කරනකොට ඔයා හොඳට දැනගන්න ඕන තමයි රත්තරන් ගන්නවානම්.
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,අඬන්න වෙයිද දන්නේ නැහැ.
+corrected_48.csv,කොහොමද,කොහොම ද,train,bizbrains,මං හිතන්නේ සීයට විස්සක් විතර field එකට එද්දි සීයට අසූවක් විතර මං හිතන්නේ. මම දන්නේ නෑ හරියට figures කොහොමද කියලා. සීයට අසූවක් විතර
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,ඒත් නිවැරදි තොරතුර කුමක්ද යන්න
+corrected_48.csv,හොද,හොඳ,train,bizbrains,ලොකු sale එක වැඩි කරේ ඔයා ගාව ඉන්න හොද CO කෙනෙක් වෙන්න පුලුවන්. competitor ඔයාගේ CO pick කරනවා ටක් ගාලා. වැඩි ගාණක් දීලා. market එකේ මිනිස්සු මාරු වෙනවා ඒක ඔයාට නවත්තන්න බෑ.
+corrected_48.csv,මතකද,මතක ද,train,youtube,blackberry කියලා phone ජාතියක් තිබ්බා. ඕගොල්ලන්ට මතකද දන්නෑ. ඒ වතාවේ big deal phone
+corrected_48.csv,බැරිද,බැරි ද,train,openslr,ජොබක් සෙට් කරලා දෙන්න බැරිද ?
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,එයාලට හිතන විදියට මැරෙන්න පුළුවන් වෙයිද
+corrected_48.csv,තියෙනවාද,තියෙනවා ද,train,openslr,එකක් තියෙනවාද නැද්ද
+corrected_48.csv,බවද,බව ද,train,openslr,ශ්‍රී ලංකාවේ සහ ඉන්දියාවේ සිට ක්‍රියාත්මක වන බවද
+corrected_48.csv,කොහොමද,කොහොම ද,train,bizbrains,"එතකොට agree වෙලා මේ වැඩේ කරන්න ඕන වැඩක්. එතකොට රවී, දැන් කොහොමද හොඳ life insurance එකක් අපි තෝරගන්නේ. එතකොට මේකේ ඔයාට යන්න පුළුවන් health cover එක"
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,openslr,අවබෝධයක් ලබාගන්න පුළුවන්ද කියලා.
+corrected_48.csv,බැරිද,බැරි ද,train,openslr,ජොබක් සෙට් කරලා දෙන්න බැරිද ?
+corrected_48.csv,බවද,බව ද,train,openslr,බවද පැවසීය.
+corrected_48.csv,බවද,බව ද,train,openslr,ගිනි ගොඩට විසි කිරීම බවද සඳහන් වේ.
+corrected_48.csv,යනවාද,යනවා ද,train,bizbrains,"කරන කට්ටිය ඉන්නවා මේක මත යැපෙන ගොඩක් කට්ටිය ඉන්නවා bands ඉන්නවා right මේක වෙනම industry එකක් එතකොට ඒ සම්බන්ධව නෙවෙයි අපි මේ කතා කරන්නේ මේ කතා කරන්නේ මේ කතා කරන්නේ ඔයාගේ පැත්තෙන් ඔයාගේ පැත්තෙන් මේකට loan එකක් යනවද කවදා හරි, මම මගේ වෙඩින් එක ගන්නකොට loan එකට යනවාද"
+corrected_48.csv,වෙයිද,වෙයි ද,train,youtube,barbeque එකක්වත් කන්න බැරි වෙයිද කියලා එතකොට මේක මේ ඉඳහිට ආහාර ගැනීමද නැත්නම් මේක මේ දීර් ඝ කාලිනව ආහාර ගැනීමද කොහොමද මේක ඒ කියන්නේ මේක මේ හැමදේම
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,barbeque එකක්වත් කන්න බැරි වෙයිද කියලා එතකොට මේක මේ ඉඳහිට ආහාර ගැනීමද නැත්නම් මේක මේ දීර් ඝ කාලිනව ආහාර ගැනීමද කොහොමද මේක ඒ කියන්නේ මේක මේ හැමදේම
+corrected_48.csv,ගැනීමද,ගැනීම ද,train,youtube,barbeque එකක්වත් කන්න බැරි වෙයිද කියලා එතකොට මේක මේ ඉඳහිට ආහාර ගැනීමද නැත්නම් මේක මේ දීර් ඝ කාලිනව ආහාර ගැනීමද කොහොමද මේක ඒ කියන්නේ මේක මේ හැමදේම
+corrected_48.csv,මොකක්ද,මොකක් ද,train,youtube,මේක මාසේ ඩොලර් හාරසිය ගාණක් තියෙනවා. sync routes approve උනා. Interactions කියන්නේ මොකක්ද කියලාවත් මං දන්නෑ
+corrected_48.csv,හොද,හොඳ,train,bizbrains,ඕකේ මේ අතුරු ප්‍රශ්නය දැන් ඔය මේ ඔයා කිව්වා මෙන්න මේ විදියේ ඒ කියන්නේ beginner කෙනෙක් නම් මේ විදියේ හොද stocks ටිකකට ඉස්සරවෙලා invest කරලා බලන්න කියලා stocks ගන්න එකේ competition එකක් තියෙනවද මොකක් හරි
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,මේ දිනවල ලැබෙන ප්‍රතිචාර කොහොමද කියමු?
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,රස්සාවක් හොය ගන්න බැරි එවුන් තමන්ට වියදම් කරපුවා ආපහු ගෙවන්න කැමති වෙයිද
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,"going to be Galle .ඉතින් දැන් ගුලිදු ලස්සනට ඒක මට grade කරලා, අපි දෙන්නා කතා කරනවා කොහොම කොහොමද මේක දැන්"
+corrected_48.csv,රස්සාවද,රස්සාව ද,train,openslr,චන්න පරණ පුරුදු රස්සාවද අතහැර දැමුවේ නැත.
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,ඉන්නවනම් ඇත්ත මොකක්ද කියලා
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද මේ නිල්මිණි ගැන කියැවෙන අළුත් ආරංචිය?
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,ඉතින් යාළුවනේ සේවය කෙනෙක්ව අනතුරකින් බේරගන්න කොහොමද ක්‍රියාකරන්නේ?
+corrected_48.csv,කළාද,කළා ද,train,openslr,රාජකාරිය නිසියාකාරයෙන් සිදු කළාද
+corrected_48.csv,බැරිද,බැරි ද,train,openslr,බැරිද මටත් යකෙක් බැඳගන්න
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද කියලා.
+corrected_48.csv,වේවිද,වේවි ද,train,openslr,අනාගතය කොහොම වේවිද දන්නේ නැහැ
+corrected_48.csv,බවද,බව ද,train,openslr,දුප්පත් පවුලක් බවද අනාවරණය වී තිබේ
+corrected_48.csv,බවද,බව ද,train,openslr,විකුණූ බවද වාර්තා වේ
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,මොනවා වෙයිද කියලා දෙසැම්බර් හයවෙනිදායින් පස්සේ
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද සහන්
+corrected_48.csv,බවද,බව ද,train,openslr,රහස් බලකොටුවක් වශයෙන් පැවැති බවද කියැවෙයි.
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,openslr,එහෙම කරන්න පුළුවන්ද කියන එකත් ප්‍රශ්නයක්.
+corrected_48.csv,තියෙනවාද,තියෙනවා ද,train,openslr,විනාශ වෙලා තියෙනවාද කියලා.
+corrected_48.csv,ගියාද,ගියා ද,train,bizbrains,"එතකොට ඔයා වාහනය පාවිච්චි කරන කාලය තුළ, ඔයාගේ දුම් සහතික ටික mileage ඒ ගැන කොච්චර මේක kilometers ගාණක් ගියාද කියන එක නැවත ඔයා බැලුවේ නැති උනාට ඔයාගෙන් ගන්න එක්කෙනා බලනවා. ඒක නිසා තමන්ගේ දුම් සහතික ටික හරියට ළග තියාගන්න. දුම් සහතිකෙන් තමයි කෙනෙක් track කරන්නේ මේකට හරි mileage එක තියෙනවද කියලා."
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,අන්තර්ගතවීමේහි ඇති ගැටලුව කුමක්ද
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,ඔබතුමා ගණන් හැදුවේ කොහොමද කිවුවොත්
+corrected_48.csv,මොකක්ද,මොකක් ද,train,youtube,එතකොට මොකක්ද වෙන්නේ? අපි ජාතික ආරක්ෂාව පැත්තක තියලා අපිට ජාත්‍යන්තර සමුළුවට යන්න බැහැ. හරි කාරණේ පැහැදිලියි. ජාත්‍යන්තර වෙන්න ඉස්සෙල්ලා ජාතික වෙන්න ඕන කියන අදහස. එහෙමම නෙමෙයි. එහෙමම නෙමෙයි. එහෙමම නෙමෙයි.
+corrected_48.csv,ලපද,ලප ද,train,linga,ඇයි යකෝ ඔවා උපන් ලපද
+corrected_48.csv,බවද,බව ද,train,openslr,බවද ඇය කීවාය.
+corrected_48.csv,වැඩිද,වැඩි ද,train,bizbrains,වැඩිද අඩු ඒක බලන්න මම මේ basic ම ටිකක් කියන්නේ ඔයාට analyze කරන්න ලොකුවට analyze කරන්න පුළුවන් ratio දාලා අරව මේව කරලා ඒව අපි වෙනම ඉගෙන ගමු
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,සැබවින් ම ඔබට කුමක්ද ඇති ආශාව
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,ඉතින් හිරෝමිගේ හීනය සැබෑ වෙයිද ?
+corrected_48.csv,බවද,බව ද,train,openslr,එය බුදු වරයකුට පමණක් කළ හැකි දෙයක් බවද සඳහන්ය
+corrected_48.csv,තියෙනවාද,තියෙනවා ද,train,openslr,මොනතරම් ගැඹුරු අවබෝධයක් මේ සිත ගැන තිබිලා තියෙනවාද
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,සැඟවුණු උගුල් කුමක්ද
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,චිත්‍රපටයක් බලන්න තව කොච්චර කාලයක් බලං ඉන්න වෙයිද
+corrected_48.csv,මොකක්ද,මොකක් ද,train,youtube,අපිට තීරණය කරන්න සිද්ධ වෙනවා ඊළඟට අපි මොකක්ද කරන්නේ කියලා ඒ වගේම මේ game එකෙ මුදල් භාවිතයක් නැහැ භාණ්ඩ හුවමාරු ක්‍රමය විතරයි තියෙන්නේ
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,bizbrains,"prototype එකක් දාලා target market එක type එක target group එක, ඒක නිසා තමන්ට අල්ලන් යන්න පුලුවන්, අල්ලන් යන්න පුළුවන්ද capacity එක තියනවද. ඒ capacity එක ඔන්න ඔය කාරණා ටික තියනවනම් ඔය ටික ගැන ඔබට 100 sure"
+corrected_48.csv,මොකක්ද,මොකක් ද,train,youtube,අපිට හරියටම කියන්න බෑ කොහෙද ඒක. ඊළඟ breakthrough එක මොකක්ද කියලා. මේ තියෙන ඒවම scale වෙන්න පුළුවන්
+corrected_48.csv,තියෙනවාද,තියෙනවා ද,train,openslr,එකක් තියෙනවාද නැද්ද
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,openslr,පුළුවන්ද බන්.
+corrected_48.csv,මොකක්ද,මොකක් ද,train,youtube,ඔබට දැන්ම ආරම්භයේ දී මම පැහැදිලි කරන්න මොකක්ද මේ පෙන්නුම් කරන්න යන්නේ කියලා
+corrected_48.csv,රාජපක්ෂද,රාජපක්ෂ ද,train,linga,ජනාධිපති මහින්ද රාජපක්ෂද සහභාගි වන බව
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද මේ වේරලියද්ද පවුලේ ඇති වුණ ප්‍රශ්නය?
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,openslr,විස්තර දනගන්න පුළුවන්ද මලේ
+corrected_48.csv,මොනවටද,මොනවට ද,train,linga,අනුන්ගේ කමෙන්ට් ගැන මොනවටද
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,openslr,උබට සහතික වෙන්න පුළුවන්ද
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,general theory වලට මේ කොහොමද මේ ගුරුත්වය කියන කාරණාව ඇති වෙන්නේ කියන එක පිළිබඳ මූලික අදහසක්
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,ඔබ කොහොමද කියන්නේ
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,ඔබ කොහොමද පළමුවැනි දර්ශනයට
+corrected_48.csv,තියෙනවාද,තියෙනවා ද,train,openslr,තියෙනවාද කියලා අපි දන්නේ නෑ.
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද මේ නෝර්වේකාරයාට එකපාරටම
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,සැබෑ බුදු දහම කුමක්ද
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,ඉතින් අද වියළි කාළගුණයක් තියෙන්නේ. ඒ හින්දා අපිට බලපොරොත්තු වෙන්න පුළුවන් රෑ කොහොමද කියලා. හිතාගන්න පුලුවන්.
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,youtube,ගමකට ගහන්ඩ කතාව. පාන් බාගයක් හරියට කාගන්න පුළුවන්ද ? බත් එකක් කාලා වතුර එකක් බොන්න බෑ ඉස්මුරුත්තාවට එනවා
+corrected_48.csv,අවුසද,ඖෂධ,train,linga,නිල අවුසද කටු
+corrected_48.csv,කොහොමද,කොහොම ද,train,bizbrains,මාස අවුරුද්දේ ගියේ කොහොමද එකේ අඩු වැඩි වීම් සහ moving average එක සහ resistance level එක identify කරන එක තමයි technical
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,openslr,සායක් හැට්ටයක් අඳින්න පුළුවන්ද
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,අර කුඩා ළමයට කුමක් වෙයිද කියලා
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මම මොකක්ද ගන්න ක්‍රියාමාර්ගය?
+corrected_48.csv,මොකක්ද,මොකක් ද,train,youtube,"මොකක්ද මේ formula one ධාවන තරගය කියන්නේ, වගේම ඇයි මේක තාක්ෂණික ලෝකයට මේ තරම් වැදගත් වෙන්නේ කියලා"
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,අම්මේ මොකක්ද අම්මේ එක ප්‍රශ්න පත්‍රයක
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මේ ශාපය මොකක්ද
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,රස්සාවක් හොය ගන්න බැරි එවුන් තමන්ට වියදම් කරපුවා ආපහු ගෙවන්න කැමති වෙයිද
+corrected_48.csv,බවද,බව ද,train,openslr,ඉඩ ඇති බවද මෙයින් පැහැදිලි වේ.
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද මේ නිල්මිණි ගැන කියැවෙන අළුත් ආරංචිය?
+corrected_48.csv,හින්ද,හින්දා,train,openslr,මෙන්න ආපහු මතකය අළුත් කරගන්න හින්ද ම බානවා.
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද පුණ්ණාවනි
+corrected_48.csv,වේවිද,වේවි ද,train,openslr,අසමත් වේවිද කියලා කථාව බලලා ම දැනගන්න.
+corrected_48.csv,කොහොමද,කොහොම ද,train,bizbrains,"brand එක communicate කරනකොට තමයි රවී, අපි කියපු අර කාරණේ වැදගත් වෙන්නේ. ඔයා කොහොමද personally, මම හැමවෙලේම මේක අපේ viewers ලට මේ"
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද කියලා කිව්වා.
+corrected_48.csv,බැරිද,බැරි ද,train,openslr,ඉතින් ඔය මෝඩ දෙමව්පියන්ට බැරිද
+corrected_48.csv,අවශ්‍යද,අවශ්‍ය ද,train,openslr,කොතරම් අවශ්‍යද
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,කොහොමද දඟයාගේ ඔළුවට
+corrected_48.csv,ඕනද,ඕන ද,train,bizbrains,"කොච්චර ලොකු investment එකක්, කොච්චර return එකක් තියන investment එකක් කරන්න ඕනද කියලා. ඒ කියන්නේ මට අයිතිය තියනවා එයාගෙන් ඒ ප්‍රශ්නය නේ. ඒ ප්‍රශ්නය අහන්න අයිතිය තියනවා."
+corrected_48.csv,මොනවාද,මොනවා ද,train,openslr,මොනවාද සිතීලා
+corrected_48.csv,වේවිද,වේවි ද,train,openslr,මේ මිනිහාව අල්ලගන්න පුළුවන් වේවිද
+corrected_48.csv,මොනවාද,මොනවා ද,train,youtube,එයාට ඒවත් අඳුර ගන්න පුළුවන් ඒ වගේ වෙලාවට එයා වඩාත් විශ්වාසදායක මූලාශ්‍ර මොනවාද කියලා check කරලා තමයි තොරතුරු උපුට ගන්නේ
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,කොහොමද ඒ ආද්‍රේට පැවැත්මක් තියෙන්නේ
+corrected_48.csv,මොකක්ද,මොකක් ද,train,bizbrains,"බලන්න අද episode එකේදි, මොකක්ද මේ subject එක කියන එක ගැන අදහසක් ගන්න පුළුවන් වෙයි. මේ වෙද්දි insurance කරගෙන යනවා නම්, පවත්වාගෙන යන්වා නම්"
+corrected_48.csv,ඇත්තද,ඇත්ත ද,train,youtube,ඇත්තද දන්නෑනෙ මේ දකින එක. එතකොට අපි මොකද කරන්නේ. අපි ටිකක් අවුරුදු විස්සක් විසිපහක් revine කරොත්
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මේ මොකක්ද මේ
+corrected_48.csv,කරන්නද,කරන්න ද,train,openslr,සුනඛයන්ට මොනවා කරන්නද
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,bizbrains,"මට ලොකු loss එකක් නැතුව, එහෙම නැත්නම් මේ මට එච්චර මහන්සි වෙන් නැතුව මේක විකුණන්න පුළුවන්ද කියන එක. ආයේ dispose කරගන්න පුළුවන්ද කියන එක, එකත් ටිකක් decision එක වැදගත් වෙනවා වාහනයක් ගනිද්දි, දෙවැනි කාරණය එතකොට මගේ theory එකනම් තමන්ගේ මුළු ආදායමෙන් සියයට 20 25 level එකෙන් එහාට installment එක අරන් යන්න එපා."
+corrected_48.csv,මොකෙන්ද,මොකෙන් ද,train,youtube,ජනවාර්ගික නියෝජන ක්‍රමය අහෝසි කළේ මොකෙන්ද කියලා. එය අහෝසි වෙන්නේ ඩොනමෝර් ආණ්ඩුක්‍රම ප්‍රතිසංස්කරණය. එහෙම නැත්නම් අහන්න පුළුවන්
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,මම කොහොමද
+corrected_48.csv,කනගාටුවක්ද,කනගාටුවක් ද,train,openslr,කනගාටුවක්ද හිතට ඇතිවෙන්නෙ.
+corrected_48.csv,කොහොමද,කොහොම ද,train,bizbrains,අපිට මේ රට හදාගන්න එකත් එච්චර අමාරු වුන්නෑ. එතකොට middle class එක අපි කොහොමද මේ financially freedom එකට ගන්නේ. මොකද මේ middle class එකට මාර vulnerabilities
+corrected_48.csv,තියනවාද,තියනවා ද,train,youtube,කොපමණ දුරට දැනගෙන තියෙනවද ඔබ අද්‍යනය කරලා තියනවාද කියන එක
+corrected_48.csv,දන්නවාද,දන්නවා ද,train,youtube,ඔබ දන්නවාද 2018 පොදු රාජ්‍ය මණ්ඩලීය ක්‍රීඩා උළෙලට සත්කාරකත්වය ලබා ගැනීම සඳහා ශ්‍රී ලංකාව ද තරඟ කරපු බව
+corrected_48.csv,හරිද,හරි ද,train,youtube,ඒ කියන්නේ වැඩිපුරම traffic එන වෙබ් සයිට් වලින් එකක් හරිද මේ ගොල්ලන්ගෙ අද දවසට ඇවිල්ලා ඇති
+corrected_48.csv,බවද,බව ද,train,openslr,සාක්‍ෂි සහිත ව ඔප්පු කළ හැකි වූ බවද
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,එතකොට ඒක කොහොමද
+corrected_48.csv,මදිද,මදි ද,train,bizbrains,"මං නිකන් අහන්නේ, ඔයාව මදිද මේක? ඔයාට මදී මේක. ඒ කියන්නේ මිලියන 10කට වඩා වැටුපක් ගන්න CEOස්ලා ලංකාවේ ඉන්නවා. එතකොට මිලියන 5කට එහා පැත්තේ ගන්න කට්ටිය ඕන තරම් ඉන්නවා.Right ඒ කියන්නේ ඒක මදි නෑ. ඒකත් ගේමක් ගහලා ගොඩ යන්න පුලුවන්. එතකොට foreign tour එකක් දාලා එකක් නෙවෙයි අවුරුද්දට තුන හතරක් දාලා කොහේ හරි yacht එකක නැවක ගිහිල්ලා Europe Tour එකක් දාලා."
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,එතකොටවත් මේ වැඩේ ඉවර වෙයිද බලන්න
+corrected_48.csv,කරන්නද,කරන්න ද,train,openslr,මොනවා කරන්නද සහෝ
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,සැබෑ බුදු දහම කුමක්ද
+corrected_48.csv,තියෙනවාද,තියෙනවා ද,train,openslr,කවුරු හරි අහලා තියෙනවාද
+corrected_48.csv,ඇයිද,ඇයි ද,train,youtube,"පෙන්වන්නෑ දැන් නේ. මෙන්න මේක තමා load වෙන්න ඕන, ඇයිද දන්නෑ load උන්නැත්තේ. කොහොමහරි"
+corrected_48.csv,පිලිබද,පිළිබඳ,train,openslr,සුපිරියි වගේ දැනුවත් කිරීම පිලිබද
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,මෙහි දී සංගීත අධ්‍යක්‍ෂකගේ කාර්යභාරය කුමක්ද
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,ආයෙත් අළුතින් start කරලා අර negativity ඔක්කොම අයින් කරලා positive හිටියේ කොහොමද කියලා ඕගොල්ලොන්ට ඒ post එකෙන් බලාගන්න පුළුවන්
+corrected_48.csv,කවරේද,කවරේ ද,train,openslr,ආණ්ඩුව විසින් ගනු ලැබ ඇති පියවර කවරේද
+corrected_48.csv,කෙසේද,කෙසේ ද,train,openslr,කෙසේද යන ආකල්පය පමණයි.
+corrected_48.csv,බවද,බව ද,train,openslr,මේ වන විට ලාල් මහතාට ඇප ලබා දී ඇති බවද
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,මේක කරන්නේ කොහොමද කියලා.
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,train,youtube,ඉතින් එදා ඉඳලා අද වෙනකම් කවදාවත් ඇපල් සමාගම ආයෙමත් මේ gaming world එකට ඇතුල් වෙන්න හිතු වේ නෑ මෙන්න මෙ තියෙන්නේ මොකද්ද කියලා හිතාගන්න පුළුවන්ද
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද කියලා තියෙනවා කියලා
+corrected_48.csv,කොහෙන්ද,කොහෙන් ද,train,bizbrains,"කොහෙන්ද කරන්නේ, service record ටික හරියට maintain කරන්න. ඒ service record ටික වාහනෙත් එක්කම තියාගන්න. මං හිතන්නේ ගොඩක් අය tag එකක් ගහනවා."
+corrected_48.csv,හොද,හොඳ,train,bizbrains,"වැඩ ඒව ටිකක් මේ දැන් කට්ටිය හිතනො, මේ brand එකක් හදන්න කිව්වම කොහේ හරි artwork කරන කොල්ලෙක්ට හරි කෙල්ලෙක්ට හරි ඔය වැඩේ දුන්න, artwork එකක් ගහගත්තා, social media දැම්මා, boost එකක් දැම්ම, වැඩේ ඉවරයි. මේ මොනවද හොද වේලාවක් බැලුව කියලා business එක පටන් ගත්තා කියලා. එහෙම නෙවෙයි. brand එක කියන එක ඔයාගේ"
+corrected_48.csv,හොද,හොඳ,train,bizbrains,ඊට පස්සේ හිතන්නකෝ ඔයා හොද ව්‍යාපාරිකයෙක්. ඔයා යන වාහනේ අනුව ඔයාට අනිත් තමන්ගේ ගනුදෙනුකරුවත් එක්ක කතා කරන deal එකේ වටිනාකම තීරණය කරන්න වෙන අවස්ථා තියෙනවා.
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,ආවේ කොහොමද කියලා.
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,හසන්තගේ තීරණය මොකක්ද කියලා
+corrected_48.csv,ඇත්තද,ඇත්ත ද,train,youtube,දැන් එතකොට අපිට sure නෑ මේ මනුස්සයා steroids වලින්ද මේක හදන් තියෙන්නේ. දැන් තියෙනවනේ. ඕක තමයි. AI වලින්ද මේක හැදුවේ ඇත්තද දන්නෙත් නෑ කියලා හිතෙනවානේ
+corrected_48.csv,වලින්ද,වලින් ද,train,youtube,දැන් එතකොට අපිට sure නෑ මේ මනුස්සයා steroids වලින්ද මේක හදන් තියෙන්නේ. දැන් තියෙනවනේ. ඕක තමයි. AI වලින්ද මේක හැදුවේ ඇත්තද දන්නෙත් නෑ කියලා හිතෙනවානේ
+corrected_48.csv,බවද,බව ද,train,openslr,එම බලය තවත් දැඩි කරමින් ඇති බවද
+corrected_48.csv,බවද,බව ද,train,openslr,වීර්යය කළ යුතු බවද වදාළ සේක.
+corrected_48.csv,බවද,බව ද,train,openslr,පුද පූජා බලාපොරොත්තු වන බවද
+corrected_48.csv,මොකක්ද,මොකක් ද,train,bizbrains,"දේවල් ටික ඒ කියන්නේ ඉතාම පැහැදිලිව කිව්වා. Numbers ටික කියවන්න, numbers කියවන්න පුරුදුවෙන්න, numbers වලින් කියන්නේ මොකක්ද කියලා ඔළුවට දාගන්න."
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,රටක මොකක්ද මේ කතාව.
+corrected_48.csv,හරිද,හරි ද,train,bizbrains,පෙන්නුවා මෙන්න මෙහෙම එකක්. හරිද තොග කඩ. තොග කඩයක් ගාවට අරන් ගියා ගිහිල්ලා පෙන්නුවා මචං මේක බලපන්. මං ඇහුවා මොකක්ද? එතන තියෙනවා රවී එක ලොරියක් ඇවිල්ලා
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,කොහොමද විශ්වාසය තියන්නේ
+corrected_48.csv,හොද,හොඳ,train,youtube,අපිට ඕනම දෙයක් කතා කරන්න පුළුවන් හොද දැනුමක් තියෙන හොද යාළුවෙක් වගේ.
+corrected_48.csv,බවද,බව ද,train,openslr,යොදන බවද දක්නට ඇත.
+corrected_48.csv,බැරිද,බැරි ද,train,openslr,ඉතින් ඔය මෝඩ දෙමව්පියන්ට බැරිද
+corrected_48.csv,වෙයිද,වෙයි ද,train,youtube,එතකොට අපි English වලින් කියනවා fear of missing out. මට miss වෙයිද මට මොනාහරි miss වෙයිද? මම කොහොමද මේකත් එක්ක up-to-date ඉන්නේ කියන එක. හැමවෙලේම මට හිතෙන දෙයක්. මම දන්නවා බලන ගොඩක් අයටත් මේක හිතෙනවා
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,එතකොට අපි English වලින් කියනවා fear of missing out. මට miss වෙයිද මට මොනාහරි miss වෙයිද? මම කොහොමද මේකත් එක්ක up-to-date ඉන්නේ කියන එක. හැමවෙලේම මට හිතෙන දෙයක්. මම දන්නවා බලන ගොඩක් අයටත් මේක හිතෙනවා
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,හිතන්න කොච්ච්ර අමාරු වෙයිද
+corrected_48.csv,මොකක්ද,මොකක් ද,train,youtube,ඔන්න එහෙම එහෙකට දාන්න පුලුවන්. But මුලින්ම බලන්න මොකද්ද problem එක කියලා. මොකක්ද මම use කරන tool එක මේ AI Agentට
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,ලෝකයේ එක් අන්තයක සිදුවන්නේ කුමක්ද යන්න
+corrected_48.csv,බවද,බව ද,train,openslr,එය බුදු වරයකුට පමණක් කළ හැකි දෙයක් බවද සඳහන්ය
+corrected_48.csv,කුමක්ද,කුමක් ද,train,openslr,නවාංග ශාස්තෘ ශාසනය කුමක්ද කියලා
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,එතකොට මෙයාට පටිච්චසමුප්පාදයේ තියෙන ලක්ෂණය මොකක්ද
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද මේ හැමතැනම සංචාරක හෝටල්
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,කොහෙද AI වල opportunities තියෙන්නේ AI වල තියෙන opportunities ගොඩක් වෙලාවට දැන් කොහොමද හරියට prompt
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද මේ ෆිල්ම්
+corrected_48.csv,දුරද,දුර ද,train,bizbrains,ගහලා බැලුවහම තමන්ට තේරෙනවා තමන් තමන්ගේ ultimate goal එකට කොච්චර දුරද කියලා
+corrected_48.csv,මොනවාද,මොනවා ද,train,youtube,එකෙ social search එකකුත් තියෙනවා මොකක් හරි topic එකක් ගැන මිනිස්සු මොනවාද මේ වෙලාවේ reddit එකේ කතා කරලා බලන්න පුළුවන්
+corrected_48.csv,බවද,බව ද,train,openslr,ඒවා ගෙවී ම පැහැර හැරි පුද්ගලයකු බවද
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,සිංහලත් තියෙද්දි නොබල කොහොමද
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,How do you stay up to date? කොහොමද ඇත්තටම update වෙලා ඉන්නේ මොකද අපි දන්නව දැන් මම දන්නේ ගොඩක් පස්සේ දේවල් නම් මට වැඩිය මගේ
+corrected_48.csv,වුනාද,වුණා ද,train,bizbrains,හැබැයි රජයන් වලට මේක කොයි level එකකින් කරන්න පුළුවන් වුනාද කියන එක සම්බන්ධව ලොකු ප්‍රශ්නාර්ථයක් අපිට තියෙනවා.
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,අර කුඩා ළමයට කුමක් වෙයිද කියලා
+corrected_48.csv,කොහොමද,කොහොම ද,train,youtube,අපි බලමු හෙට දවස කොහොමද ගෙවෙන්නේ කියලා. අපි පූජා කරන්න ගෙනියන දේවල්
+corrected_48.csv,කොහොමද,කොහොම ද,train,bizbrains,සහ digital අවකාශය තුල ඔයාගේ business එකේ visibility එක හදාගන්නේ කොහොමද කියන එක ගැන A to Z guide එක දෙන්න BizBrains Academy එකට පුළුවන්කම තියෙනවා. ඒ නිසා
+corrected_48.csv,බවද,බව ද,train,openslr,මුදල් වංචාවක් සම්බන්ධ සිද්ධියකට බවද පැවසේ.
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,දාන්නේ කොහොමද
+corrected_48.csv,කොහොමද,කොහොම ද,train,bizbrains,"කොහොමද දැන් ඔයාගේ job එක කරන අතරේ. right, ඊට පස්සේ ඔයා මොකක් හරි රස්සාවක් කරන අතරේ. නැත්නම් පිටරට ඉන්න"
+corrected_48.csv,බැරිද,බැරි ද,train,openslr,දේවල් ගැන කතා හදන්ඩ බැරිද කාටද?
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,මොකක්ද කියලා බලගත්ත හැකි
+corrected_48.csv,බවද,බව ද,train,openslr,මේ ධර්මයන්හි කිසිදු ස්වභාවයක් නොමැති බවද
+corrected_48.csv,කොහොමද,කොහොම ද,train,openslr,අපි කොහොමද විශ්වාසයක් තියන්නේ
+corrected_48.csv,මොකක්ද,මොකක් ද,train,openslr,අරක් කියන්නේ මොකක්ද
+corrected_48.csv,වෙයිද,වෙයි ද,train,openslr,හැබැයි කොපමණ දුරකට සාර්ථක වෙයිද දන්නේ නෑ.
+corrected_48.csv,මොකක්ද,මොකක් ද,validation,linga,මොකක්ද තත්ත්වය.
+corrected_48.csv,හොඳයිද,හොඳයි ද,validation,youtube,අළුත් මොනවද trends අලුතෙන් මොනාවද opportunities මේ දේ කළොත් හොඳයිද මම දැන් කරන දේ
+corrected_48.csv,වගේද,වගේ ද,validation,youtube,කවුද මේ ඇඩොල්ෆ් හිට්ලර් කොහොමද adolf hitler ඇති උනේ ඊට කලින් අපි බලමු ඔහුගෙ ලමාකාලය ඔහුගේ උපත මොන වගේද කියලා
+corrected_48.csv,කොහොමද,කොහොම ද,validation,youtube,කවුද මේ ඇඩොල්ෆ් හිට්ලර් කොහොමද adolf hitler ඇති උනේ ඊට කලින් අපි බලමු ඔහුගෙ ලමාකාලය ඔහුගේ උපත මොන වගේද කියලා
+corrected_48.csv,බවද,බව ද,validation,youtube,බැරිකමද නොකරන බවද ? ඔය ගෙවල්වල වීදුරු බඩුමුට්ටු මොනවගෙද ගොඩගහලා තියෙන්නේ. මොනවද ඒවට කියන්නේ?
+corrected_48.csv,කොහොමද,කොහොම ද,validation,youtube,ඔය customer client එක්ක තියෙන කොමිනිකේෂන් එක කොහොමද හරියටම තියාගන්නෙ කියලා මෙතැන දී එක දෙයක් තමයි
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,validation,youtube,කුමන්ත්‍රණයකින් ආයුධ සන්නද්ධව ගිහිල්ලා රාජ්‍ය බලය අල්ලන්න පුළුවන්ද කියලා
+corrected_48.csv,මොනවටද,මොනවට ද,validation,youtube,මේ වෙලාවට තියෙන නිවුස් මොනවද මොනවටද වැඩි බරක් තියෙන්නේ
+corrected_48.csv,සිද්ද,සිද්ධ,validation,youtube,ඊළඟට මිතුරනි දෙවෙනි ලෝක යුද්ධයෙන් සිද්ද වෙච්චි ආර්ථික බලපෑම් මං ඉස්සෙල්ලා කිව්වා ඇමරිකානු ඩොලර් ට්‍රිලියන 23 යි දශම 4
+corrected_48.csv,මතකද,මතක ද,validation,youtube,ඒ කාලේ ආප්ප හදනකොටත් මතකද ගිනි කබලක් උඩට තියලා නේ හදන්නේ
+corrected_48.csv,මොකක්ද,මොකක් ද,validation,youtube,මොකක්ද සිද්ධ වෙන්නේ මතවාදයක් පැන නගිනවා අපට අපේ අයිතිවාසිකම් සමතැන අවශ්‍යයි
+corrected_48.csv,කොහොමද,කොහොම ද,validation,youtube,එතකොට ගිය අවුරුද්දේ කොහොමද කියලා දන්නෑ ඒ උනාට ගිය අවුරුද්දට වඩා මේ පාර
+corrected_48.csv,මොකේටද,මොකේට ද,validation,youtube,අම්මලා තාත්තලා හරි කැමති මොකේටද ? අම්මලා තාත්තලා හරි කැමතියි පින්වතුනි දරුවෝ කනවා බලන්න
+corrected_48.csv,හින්ද,හින්දා,validation,youtube,"ඒ හින්ද මං මේ තරුණ මහත්තුරුන්ට කියන්නේ, ඔය තරුණ කාලේ"
+corrected_48.csv,කොහොමද,කොහොම ද,validation,youtube,adolf hitler කියලා කියන මේ homo sepian sepian පහළ වුණේ කොහොමද කියන කාරණාව
+corrected_48.csv,හරිද,හරි ද,validation,youtube,black and white thinking ඒ කියන්නේ එක්කො ලෝකේ පේන්නේ සම්පූර්නෙන් කලුවට එහෙමත් නැත්නම් සුදුවට හරිද හොඳ මිනිස්සු
+corrected_48.csv,විතරද,විතර ද,validation,youtube,මිතුරනි හිට්ලර් විතරද මේකට වගකියන්න එක මෙන්න මෙහෙමයි ඒ සම්බන්ධය අපි තේරුම් ගන්නට ඕන ඉතිහාසය විසින් මිනිසා
+corrected_48.csv,මොකක්ද,මොකක් ද,validation,youtube,මොකක්ද එකේ outcome එක ඒ දේවල් පුළුවන් තරං cover කරගන්න upfront මේ දේවල් කතා කරලා තියන නිසා project එක පටන් ගන්න කලින් මේ දේවල් කතා කරලා තියෙන නිසා ඒක මැද්දෙන්
+corrected_48.csv,මොකක්ද,මොකක් ද,validation,youtube,මේ දේවල් තමයි සාමාන්‍යයෙන් වෙන විෂය මොකක්ද ඒකට කියන්නේ stream කියලා අපි කියන්නේ
+corrected_48.csv,ඉන්නවාද,ඉන්නවා ද,validation,youtube,අර මේ පැතිවල ඉන්නවාද ඔය බජාර් භාෂාවෙන් මොකක්ද කියන්නේ
+corrected_48.csv,මොකක්ද,මොකක් ද,validation,youtube,අර මේ පැතිවල ඉන්නවාද ඔය බජාර් භාෂාවෙන් මොකක්ද කියන්නේ
+corrected_48.csv,මොකක්ද,මොකක් ද,validation,youtube,"Jeep එකට දාගත්තා ගමන් රාළහාමිට කියනවලු, මොකක්ද"
+corrected_48.csv,මොකක්ද,මොකක් ද,validation,youtube,"භාසතීවා කරෝති වා, යමක් කියයි නම් හෝ කරයි නම් මනසේ තියෙන්නේ මොකක්ද"
+corrected_48.csv,මොනවාද,මොනවා ද,validation,youtube,පෞද්ගලික හේතු වලට කලින් මිතුරනි අපි බලන්නට ඕන දේශපාලන සහ ආර්ථික හේතු මොනවාද
+corrected_48.csv,කොහොමද,කොහොම ද,validation,youtube,හොඳ පෞරුෂයක් තියෙන ඕන. හොඳ අභිමානයක් තියෙන්න ඕන. කොහොමද දැන් ඒ
+corrected_48.csv,කොහොමද,කොහොම ද,validation,youtube,කියපු විදිහට කරන්න නම් පවුලක් කොහොමද තියෙන්න ඕන. පවුල පන්සල වගේ තියෙන්න
+corrected_48.csv,හොද,හොඳ,validation,youtube,"හොද ජවසම්පන්න වෙන්ඩ ඕන, බලසම්පන්න වෙන්ඩ ඕන"
+corrected_48.csv,තියෙනවාද,තියෙනවා ද,validation,youtube,ඔය ඇත්තෝ පොල් ගහලා තියෙනවාද ජීවිතයට වත්? නැතුව ඇති මං හිතන්නේ. දැන් ඔන්න පොල් ගහලා තියෙන කට්ටිය මතක් කරගන්න ඕන හොඳේ.
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,validation,youtube,මිනිසාට කොච්චර කුරිරු වෙන්න පුළුවන්ද කියන එක අවුෂ්විට්ස් වධකාගාරයෙන් පෙනුනා
+corrected_48.csv,කොහොමද,කොහොම ද,validation,youtube,ඉතින් මේ දේ ගැන විතරක් වෙනම video එකක් ඕන නම් මම real-world clients ලත් එක්ක මං කතා කරේ කොහොමද කොහොමද issue එකක් ආවහම එක solve කරගත්තේ
+corrected_48.csv,කොහොමද,කොහොම ද,validation,youtube,"push කරන්නේ කොහොමද කියලා. ඊළග එක තමයි ඔයාගේ low, mid and high value categories තුනෙන්ම options තුනක් දෙන්න ඔයාගේ මොන gig එක දැම්මත්"
+corrected_48.csv,ඉන්නවාද,ඉන්නවා ද,validation,youtube,අපිට නොමඟට යවන්න අපිට වරදිනකම් බලාගෙන ගංවල කොච්චර මිනිස්සු ඉන්නවාද
+corrected_48.csv,කොහොමද,කොහොම ද,validation,youtube,ඉතින් මම දන්නවා එකෙ සනීපෙ කොහොමද කියලා හරි අපි යමු වීඩියෝ එකට මේ වීඩියෝ එකේ තියෙන tips මං categories දෙක
+corrected_48.csv,කොහොමද,කොහොම ද,validation,youtube,ඒ කියන්නේ මම end-user නම් මට කොහොමද feel වෙන්නේ මම end user නම් මේ සර්විස් එක දෙන කෙනා මාත් එක්ක කතා කරනවට කොහොමද මම කැමති වෙන්නේ
+corrected_48.csv,සුවද,සුවඳ,validation,youtube,උඩිනුත් දානව මම මේ වගේ අස්සට දානව එතකොට එකේ රස තව එකේ අර කරපිංචා සුවද හරි ශොක්
+corrected_48.csv,බැරිද,බැරි ද,validation,youtube,හැබැයි තොට මේ ජාතියෙම එකක් දුන්නැත්නම් මම ජෙහාන් නෙවෙයි. මං අද අර boyව කොළඹ එක්කන් ආවා. poor boy කතාකරන්නම බැරිද ?
+corrected_48.csv,කොහොමද,කොහොම ද,validation,youtube,මිතුරනි මේ ලෝක මනුෂ්‍ය ඉතිහාසයේ adolf hitler කියලා මිනිහෙක් බිහි වුණේ කොහොමද
+corrected_48.csv,හරිද,හරි ද,validation,youtube,හරිද එතකොට මෙතනින් තුනක් කරලා තිබ්බොත් ඔයාලට එක කිසිම ප්‍රශ්නයක් නෙමේ
+corrected_48.csv,සිද්ද,සිද්ධ,validation,youtube,එතකොට අපේ තරුණයන්ට නැගිට්ට ගමන් මොකද කරන්න තියෙන්නේ. අමුතුවෙන් ගාතා කියන්න ඕන ද ? පිං සිද්ද වෙන්න
+corrected_48.csv,හොද,හොඳ,validation,youtube,හොද පෞර්ෂයක් තියාගන්න. හොඳ අභිමානයක් තියාගන්න
+corrected_48.csv,මොකක්ද,මොකක් ද,validation,youtube,ලොකු price එකකට ඒක තියන්න මැද එක සාමාන්‍ය ඔයාට හිතෙන worth එක මොකක්ද කියන ගානින් තියන්න
+corrected_48.csv,මොනවාද,මොනවා ද,validation,youtube,අනිවාර්යෙන් එයා client ට ලැබෙන්නේ මොනවාද කොච්චර time එකකින්ද මේක ලැබෙන්නේ මේ වගේ දෙයක් වුණොත්
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,validation,bizbrains,ඊට පස්සේ කාරණය තමයි ඔය ගොල්ල බලන්ඩ ඕන කාරණේ මේ වාහනයට තියෙන liquidity එක නැවත මට මේක විකුණගන්න පුළුවන්ද
+corrected_48.csv,කොහොමද,කොහොම ද,validation,bizbrains,"ඒවත් තිබුණා එක එක දේවල් නමුත් අපි කියන්නේ දරුවොන්ගෙන් යැපෙන්න එපා, ඇත්ත කතාව ඒකයි. ඇත්ත කතාව ඒකයි. එතකොට කොහොමද මේ insurance එක, අපි life insurance එකෙන් පටන් ගමු."
+corrected_48.csv,කොහොමද,කොහොම ද,validation,bizbrains,"examples, right මම සමහර වෙලාවට ලංකාවේ business economic crisis එක ආපු වෙලාවේ මං බැලුවා කොහොමද economic"
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,validation,bizbrains,ආ එහෙමද කොයි වගේ මිල පරාසයට මේක යන්න පුළුවන්ද අන්න එහෙම එකක් එනකොට හැබැයි ඒ වගේ trade කරනකොට ඔය අපි කියනවා දැන් day trade කරනකොට ගොඩක් කට්ටිය වැරැද්ද
+corrected_48.csv,එහෙමද,එහෙම ද,validation,bizbrains,ආ එහෙමද කොයි වගේ මිල පරාසයට මේක යන්න පුළුවන්ද අන්න එහෙම එකක් එනකොට හැබැයි ඒ වගේ trade කරනකොට ඔය අපි කියනවා දැන් day trade කරනකොට ගොඩක් කට්ටිය වැරැද්ද
+corrected_48.csv,හොද,හොඳ,validation,bizbrains,ගොඩක් වෙලාවට influencersලානේ. ඒ කියන්නේ කෑම හදන අය වෙන්න පුළුවන් එහෙම නැත්නම් fairness මොනවහරි cream විකුණන ළමයි වෙන්න පුලුවන්. හොද cream විකුණන ළමයි.
+corrected_48.csv,කොහොමද,කොහොම ද,validation,bizbrains,cafe එක දාන්න එපැයි වෙන කරන්න දෙයක් නෑනේ කොහොමද ඒක වෙනස් කරලා දාන්නේ මොකක්ද මොකක්ද එකක් පාවිච්චි ගන්න strategy එක
+corrected_48.csv,මොකක්ද,මොකක් ද,validation,bizbrains,cafe එක දාන්න එපැයි වෙන කරන්න දෙයක් නෑනේ කොහොමද ඒක වෙනස් කරලා දාන්නේ මොකක්ද මොකක්ද එකක් පාවිච්චි ගන්න strategy එක
+corrected_48.csv,කොහොමද,කොහොම ද,validation,bizbrains,qualification and skills කියලා දෙකක් තියෙද? දෙකක් දෙකක් ඔයා කොහොමද හරියටම කියන්නේ ඒ කියන්නේ qualification එකකින් යම්කිසි දෙයක් ගන්න පුළුවන් හැබැයි ඒක skill එකක් වෙන්නේ මේක continuously ඒක research කරලා ඒක apply කරොත් විතරයි
+corrected_48.csv,මමද,මම ද,validation,bizbrains,මමද බිල්ගේට්ස්ද කවුද අදාළ නෑ equal stage එකනේ අපි ඉන්නේ අපි හැමෝම stage එකේ ඉන්නේ පටන් ගන්න තියෙන්නේ එකම තැනකින් කාටවත් එහෙම වෙනසක් දැනෙන්නෙත් නෑ වෙනසක් කරන්නේත් නෑ වෙනසක් කරන්න හේතු
+corrected_48.csv,කොහොමද,කොහොම ද,validation,bizbrains,"judgement එකට කනාවට ගන්න පුළුවන් ඒවලුත් තියෙනව නේ මේ වෙලාවේ රැල්ලට යන එක මොකද්ද කවුරුහරි කිව්ව එක අහලා ගන්න එක, ගත්තා ගත්තා ආයේ ඉතිං සදාසොත්ථි තමයි අර එහෙම නොවී කොහොමද මේක technically"
+corrected_48.csv,හොද,හොඳ,validation,bizbrains,හොද අදහස් ටිකක් තියෙනවා. ලංකාවේ ඇතුළේ වගේම ලෝකේ කොහෙහරි වෙන්න පුලුවන්.හැමවේලාවෙම කියන්න මේ ලංකාව ඇතුළේ focus වෙන්න ඕනේ නෑ කිසිම බිස්නස් කරන එකක්
+corrected_48.csv,කෙසේද,කෙසේ ද,validation,bizbrains,ඒ කියන්නේ අපේ focus එක තාම ගිහිල්ලා නෑ. අපි මේ investment සම්බන්ධයෙන් කතා කරාට අපේ focus එක තියෙනවා ඔබ ව්‍යවසායකයෙක් විය යුත්තේ කෙසේද කියන තමයි focus එකේ තියාගෙන ඉන්නේ. ඒකට තමා මේ හැමදේම. මේත් එක්කම එනවා නේ
+corrected_48.csv,කුමක්ද,කුමක් ද,validation,openslr,මෙහි සැරයටියේ වුවමනාව කුමක්ද යන්න පැහැදිලිය
+corrected_48.csv,කොහොමද,කොහොම ද,validation,openslr,එහම එකේ හාමුදුරුවෝ කොහොමද කියන්නේ
+corrected_48.csv,ඉදලද,ඉඳල ද,validation,openslr,කොපි බාගෙන ඉදලද කියලා
+corrected_48.csv,කෙසේද,කෙසේ ද,validation,openslr,එසේ නම් අප කෙසේද
+corrected_48.csv,මොකක්ද,මොකක් ද,validation,openslr,දෑන් මොකක්ද කුලයක් අල්ලන් දගලනවා.
+corrected_48.csv,කොහොමද,කොහොම ද,validation,openslr,එයා එහෙනම් කොහොමද
+corrected_48.csv,හැකිද,හැකි ද,validation,openslr,ඉදිරිපත් කළ හැකිද කියා.
+corrected_48.csv,මොකක්ද,මොකක් ද,validation,openslr,මොකක්ද යකෝ වික්ටර් රත්නායකගේ ලෝකෙට පරකාසේ කියන්නේ.
+corrected_48.csv,මොකක්ද,මොකක් ද,validation,openslr,අඩේ මේ මොකක්ද
+corrected_48.csv,කොහොමද,කොහොම ද,validation,openslr,අපි පින් කළ යුත්තේ කොහොමද
+corrected_48.csv,පැමිණිල්ලක්ද,පැමිණිල්ලක් ද,validation,openslr,පැමිණිල්ලක්ද කර තිබිණි.
+corrected_48.csv,වෙයිද,වෙයි ද,validation,openslr,ගන්න බැරි වෙයිද
+corrected_48.csv,මොනවාද,මොනවා ද,validation,openslr,මෙම පැවරුම් මොනවාද යන්නත් ඒවා ඇගයීම කරන අයුරුත් අධ්‍යාපන අමාත්‍යංශයේ මූලිකත්වයෙන් මුල දී සිදු විය යුතුය.
+corrected_48.csv,මොනවාද,මොනවා ද,validation,openslr,කළ යුතු කරුණු මොනවාද
+corrected_48.csv,කෙසේද,කෙසේ ද,validation,openslr,මේ නිසා දන් දී ම නිවැරදි ව කරන්නේ කෙසේද යන්න
+corrected_48.csv,කොහොමද,කොහොම ද,validation,openslr,උඹ කොහොමද කියන්නේ
+corrected_48.csv,කුමක්ද,කුමක් ද,validation,openslr,මෙහි දී සංස්කෘතික අධ්‍යයනවේදී කාර්ය භාරය කුමක්ද
+corrected_48.csv,කුමක්ද,කුමක් ද,validation,openslr,ඉතිරි උන් කළේ කුමක්ද
+corrected_48.csv,මොකක්ද,මොකක් ද,validation,openslr,මීෂ්කා කරන වැඩේ වැරැද්ද මොකක්ද
+corrected_48.csv,තිබේද,තිබේ ද,validation,openslr,පුනරුප්පත්තියක් තිබේද යන්න
+corrected_48.csv,මොකක්ද,මොකක් ද,validation,openslr,මේකේ කථාව මොකක්ද
+corrected_48.csv,බවද,බව ද,validation,openslr,දරුණු ලෙස පහර දුන් බවද
+corrected_48.csv,බවද,බව ද,validation,openslr,ඔහු කළා කේෂත්‍රයට සම්බන්ධ අයෙක් නොවන බවද
+corrected_48.csv,බවද,බව ද,validation,openslr,ක්‍රියාමර්ග ගෙන ඇති බවද
+corrected_48.csv,කොහොමද,කොහොම ද,validation,openslr,ඇත්තට ම මේ කථාව ලිපියට දාන්නේ කොහොමද කියන එකත් මට ප්‍රශ්ණයක් වුනා.
+corrected_48.csv,මොකක්ද,මොකක් ද,validation,openslr,ඒ හාමුදුරුවෝ කිව්වේ මොකක්ද කියලා
+corrected_48.csv,බවද,බව ද,validation,openslr,නිශාන්තගේ පෙම්වතිය බවද කියැවේ.
+corrected_48.csv,කොහොමද,කොහොම ද,validation,openslr,කොහොමද දන්නෑ?
+corrected_48.csv,කොහොමද,කොහොම ද,validation,openslr,කොහොමද දන්නේ නෑ
+corrected_48.csv,කෙසේද,කෙසේ ද,validation,openslr,අදීශගේ ජීවිතයට ලියුමේ සිද්ධිය මෙතරම් බලපාන්නේ කෙසේද
+corrected_48.csv,මොකක්ද,මොකක් ද,validation,openslr,මොකක්ද තියපු නම
+corrected_48.csv,කොහොමද,කොහොම ද,validation,openslr,ඒක කොහොමද
+corrected_48.csv,බවද,බව ද,validation,openslr,තමා පැවිදි වූ බවද රජුවෙත පහදා දුන්හ
+corrected_48.csv,කොහොමද,කොහොම ද,validation,openslr,මේ පැටවා කොහොමද ඇති වුණේ
+corrected_48.csv,බවද,බව ද,validation,openslr,සංවේගදායක සිද්ධියක් බවද හෙළිදරව් විය
+corrected_48.csv,වෙයිද,වෙයි ද,validation,openslr,යලුවාට සෙට් වෙයිද
+corrected_48.csv,වෙයිද,වෙයි ද,validation,openslr,කොච්චරක් වෙයිද කියලනම්.
+corrected_48.csv,බවද,බව ද,validation,openslr,උද්ගත වූ බවද වාර්තා විය.
+corrected_48.csv,මොකක්ද,මොකක් ද,validation,openslr,මට සුදුසු මොකක්ද කියලා.
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,validation,openslr,අපිටත් කියන්න පුළුවන්ද
+corrected_48.csv,බවද,බව ද,validation,openslr,බලහත්කාරයෙන් මව රෝහලින් රැගෙන යන බවද
+corrected_48.csv,තිබේද,තිබේ ද,validation,openslr,මහින්දාගමනයේ අරමුණු ඉටු වී තිබේද
+corrected_48.csv,කොහොමද,කොහොම ද,validation,openslr,ගුරුත්වාකර්ශණයට ගම්‍යතාවයක් තිබෙන්නේ කොහොමද
+corrected_48.csv,මොකක්ද,මොකක් ද,validation,openslr,ඊට පස්සේ ඒ මොකක්ද මේ කියලා බැලීමක් තමා ඒකෙන් වෙන්නේ.
+corrected_48.csv,බවද,බව ද,validation,openslr,කිසිත් නොදන්නා බවද රෙඩ් පවසයි.
+corrected_48.csv,කොහොමද,කොහොම ද,validation,openslr,වෙන රටවල පඩි ගෙවන්නේ කොහොමද
+corrected_48.csv,මොකක්ද,මොකක් ද,validation,openslr,ලෝකයේ සාක්ෂරතාවය වැඩිම රට මොකක්ද කියලා
+corrected_48.csv,කොහොමද,කොහොම ද,validation,openslr,බලමු මේවගෙන් කොහොමද අපි ගැලවිලා ඉන්නේ කියලා.
+corrected_48.csv,කිහිපයක්ද,කිහිපයක් ද,validation,openslr,ටිකට් පත් කිහිපයක්ද මිල දී ගත්තේ
+corrected_48.csv,කුමක්ද,කුමක් ද,validation,openslr,සිද්ධ වෙන්නේ කුමක්ද කියා.
+corrected_48.csv,වෙයිද,වෙයි ද,validation,openslr,කොහොම වෙයිද කියලා
+corrected_48.csv,කෙසේද,කෙසේ ද,validation,openslr,මව සිය පුතෙකු රකින්නේ කෙසේද
+corrected_48.csv,කුමක්ද,කුමක් ද,validation,openslr,ඇත්තට ම ඔබ ගොඩ නගන තර්කය කුමක්ද කියා ඔබ දන්නවාද?
+corrected_48.csv,මොනවාද,මොනවා ද,validation,openslr,ඇය මොනවාද කිව්වේ?
+corrected_48.csv,බවද,බව ද,validation,openslr,නොහැකි බවද පෙන්වා දුන්නේය.
+corrected_48.csv,බවද,බව ද,validation,openslr,රෝහල් ගතවීමට සූදානමින් සිටින බවද
+corrected_48.csv,කොහොමද,කොහොම ද,validation,openslr,චිත්‍රපටිය කොහොමද කියලා.
+corrected_48.csv,කොහොමද,කොහොම ද,validation,openslr,උඹ ලියනකොට කොහොමද ලිව්වේ කියලා හිතලා බලපන්
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,validation,openslr,පුළුවන්ද කියන ඒකයි.
+corrected_48.csv,කොහොමද,කොහොම ද,validation,openslr,තියෙන්නේ කොහොමද කියලා දැනගන්නත්.
+corrected_48.csv,කොහොමද,කොහොම ද,validation,openslr,සාධාරණීකරණය කරන්නේ කොහොමද කියලා.
+corrected_48.csv,අදාලද,අදාළ ද,validation,openslr,මේක මෙතන්ට කොච්චර දුරට අදාලද
+corrected_48.csv,වෙයිද,වෙයි ද,validation,openslr,අපට කොච්චර ඉපිද ඉපිද මැරි මැරි ඉන්න වෙයිද
+corrected_48.csv,මොකක්ද,මොකක් ද,validation,openslr,ඉතින් මොකක්ද මේ එක පාරට වුණ අද්භූත සිදුවීම.
+corrected_48.csv,සෞඛ්‍යයද,සෞඛ්‍යය ද,validation,openslr,ආහාරපාන විසින් අපගේ සෞඛ්‍යයද පැහැරගෙන ඇත.
+corrected_48.csv,මොකක්ද,මොකක් ද,validation,openslr,සුද්දෝ බලයි යකෝ මේ රට මොකක්ද කියලා
+corrected_48.csv,කෙසේද,කෙසේ ද,validation,openslr,එවැනි කරුණු මඟ හරවා ගන්නේ කෙසේද යන්න
+corrected_48.csv,මොකක්ද,මොකක් ද,validation,openslr,ඉස්සෙල්ලා ම ඒ දෙකේ වෙනස මොකක්ද කියලා දෙනගන්න
+corrected_48.csv,කෙසේද,කෙසේ ද,validation,openslr,මොලයෙන් හට ගන්නේ කෙසේද
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,validation,openslr,අද පුළුවන්ද
+corrected_48.csv,ඉබ්බෙක්ද,ඉබ්බෙක් ද,validation,openslr,කඳාන පොලිස් නිලධාරීන්ට යකඩ ඉබ්බෙක්ද සහිත
+corrected_48.csv,මොකක්ද,මොකක් ද,validation,openslr,ආරම්භය මොකක්ද කියලා
+corrected_48.csv,හැකිද,හැකි ද,validation,openslr,මන්දාකිණි ගැන එසේ කීමට හැකිද
+corrected_48.csv,බවද,බව ද,validation,openslr,රෝහල් ගතවීමට සූදානමින් සිටින බවද
+corrected_48.csv,වෙයිද,වෙයි ද,validation,openslr,බැරි වෙයිද සතියට දෙකක් තුනක්
+corrected_48.csv,බැරිද,බැරි ද,validation,openslr,මාලුවලට සීමා කරගන්න බැරිද අපිට?
+corrected_48.csv,මොකක්ද,මොකක් ද,validation,openslr,කරලා තියන උදව්ව මොකක්ද
+corrected_48.csv,මොකක්ද,මොකක් ද,validation,openslr,මොකක්ද කියලා විකාර කරපු වෙලේ
+corrected_48.csv,බැරිද,බැරි ද,validation,openslr,මාලුවලට සීමා කරගන්න බැරිද අපිට?
+corrected_48.csv,වෙයිද,වෙයි ද,validation,openslr,මොකක් වෙයිද මීනාට
+corrected_48.csv,කොහොමද,කොහොම ද,validation,openslr,උඹ කොහොමද දන්නේ?
+corrected_48.csv,කරන්නද,කරන්න ද,validation,openslr,මොකක් කරන්නද කියලා හිතාගන්න බෑ නියමයි! අනාථයි.
+corrected_48.csv,බවද,බව ද,validation,openslr,වැඩි අවධානයක් යොමු කළ යුතු බවද පැවසෙනවා.
+corrected_48.csv,බවද,බව ද,validation,openslr,ආයෝජනය කර තිබී ඇති බවද
+corrected_48.csv,මොකක්ද,මොකක් ද,validation,openslr,අපි මොකක්ද කළ යුත්තේ කියලා
+corrected_48.csv,තේරෙයිද,තේරෙයි ද,test,linga,ඉංගිරීසි නෙමෙයි නිසා තේරෙයිද මන්ද
+corrected_48.csv,අසත්‍යද,අසත්‍ය ද,test,linga,එය සත්‍යයද අසත්‍යද
+corrected_48.csv,සත්‍යයද,සත්‍යය ද,test,linga,එය සත්‍යයද අසත්‍යද
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,test,youtube,නුඹට කරදරයක් නැත්නම් මම අහන දේකට උත්තර දෙන්ට පුළුවන්ද
+corrected_48.csv,කරන්නද,කරන්න ද,test,youtube,ආයේ ඉතින් මොනවා කරන්නද අපි අපායට යන උන් කියලා මානසිකව වැටෙනවා.
+corrected_48.csv,කොහොමද,කොහොම ද,test,youtube,එක පැත්තක් නෙමෙයි හැම පැත්තම. ඒකියන්නේ කොහොමද exportersලට මේකට benefit වෙන්න පුළුවන්
+corrected_48.csv,ඕනෙද,ඕනෙ ද,test,youtube,මේක තමයි ඇත්ත කතාව පින්වතුනි අපි අපිම ද අපි තවම අපි නැලවෙන්න ඕනෙද අපි තවම අපිට ලකුණු දාගන්න
+corrected_48.csv,මොකක්ද,මොකක් ද,test,youtube,ගාමිණී ඔබ මොකක්ද හිතන්නේ. යම්කිසි කෙනෙක් ඉන්නෝ සත්තු මරනවා.
+corrected_48.csv,මොකක්ද,මොකක් ද,test,youtube,දැන් බලන්ඩ පන්සිල් පද පහ රකින්න පුළුවන්ද කියලා. හිතෙන් බලන්නකො ඉතිං එතකොට මොකක්ද අපි
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,test,youtube,දැන් බලන්ඩ පන්සිල් පද පහ රකින්න පුළුවන්ද කියලා. හිතෙන් බලන්නකො ඉතිං එතකොට මොකක්ද අපි
+corrected_48.csv,මටද,මට ද,test,youtube,"මටද පැමිණිල්ල දැම්මේ, බීපු කිරි වලට ද කියලා හාමුදුරුවනේ මට අහලා කියන්න."
+corrected_48.csv,බැරිද,බැරි ද,test,youtube,හොඳ පැත්තට එහෙම උනානම් නරක පැත්තටත් වෙන්න බැරිද ?
+corrected_48.csv,කොහොමද,කොහොම ද,test,youtube,ඒක ICC එකේ වැරදි. අපි ඒක හෙළා දකින්න ඕන අපේ ministers ලා මේවා ගැන i.c.c. කියන ඒවා ඔක්කොම ඇත්ත කියලා කොහොමද පිළිගන්නේ.
+corrected_48.csv,කාටද,කාට ද,test,youtube,ඔය පුංචි ප්‍රශ්න හිතෙන් අත්හැර ගන්න බැරිව මගෙන් මෙහෙම වැරදි වෙලා තියෙනවා. කාටද වැරදි නොවේන්නේ.
+corrected_48.csv,මොකක්ද,මොකක් ද,test,youtube,ගුණවතුන්ගේ ලෝකේ අපිට තියෙන තැන මොකක්ද ? සිල්වතුන්ගේ ලෝකයේ
+corrected_48.csv,මොකෙන්ද,මොකෙන් ද,test,youtube,මොකෙන්ද යෝධයෙක්. හිතෙනුත් යෝධයෙක්. අපිට දැන්
+corrected_48.csv,කොහොමද,කොහොම ද,test,bizbrains,"මේකත් ඔයා decide කරන්න ඕන. ඊට පස්සේ කොහොමද ඕකට funding අරන් එන්නේ? business එකට continues funding ඕන වෙනවා. ඒ කියන්නේ working capital එකට, day today operation එකට ඔය සල්ලි ඕන. ඉතින් කොහොමද funding එන්නේ? මේකත් business model එකේ කෑල්ලක්. මේක බෙදා හැරීම කරන්නේ කොහොමද?"
+corrected_48.csv,කොහොමද,කොහොම ද,test,bizbrains,"එක අපි බලමු, හරි technical analysis එකේදි ඔයා බලන්නේ මේකේ historical movement එක තමයි ගොඩක් වෙලාවට, මේක පහුගිය මාස හයේ අවුරුද්දෙම අවුරුදු පහේ මේකේ movements කොහොමද එතකොට අර resistance ලෙවල් එක අපි කියපු එක වැදගත් ඒ කියන්නේ එක level එකක් තියෙනවා ඕක කඩාගන්න share එකට අමාරුයි අන්න ඒ level එකේ order book එක බලන්න මේකට orders කොහොමද තියෙන්නේ"
+corrected_48.csv,කොහෙටද,කොහෙට ද,test,bizbrains,ඒකෙදි Hard decision ගන්නව. අනිත් එක ඒ ඔයා එවන සල්ලි කොහෙටද වියදම් උනේ කියලා අහන්න ඔයාට අයිතියක්
+corrected_48.csv,වැඩක්ද,වැඩක් ද,test,bizbrains,වැඩක්ද කියන එක මං හිතන්නේ clear කරගන්න ඕන බලන අය ඉස්සරහට ගියාමනේ. ඒක දැන් අපේ fans ලට අපි මේක කියන්නේ මේක අපි investment recommendation එකක් එහෙම එකක් නෙවෙයි.
+corrected_48.csv,කොහොමද,කොහොම ද,test,bizbrains,right ඒ කියන්නේ ඔයා entrepreneur කෙනෙක් විදියට ඔයා කොහොමද market එකට ඔයාව පෙන්නන්නේ මොකද දැන් කාලේ
+corrected_48.csv,හොද,හොඳ,test,bizbrains,business එක ඉවරයි. අර ඔයා අවුරුදු ගාණක් හදාගත්ත හොද නම එතනින් ඉවරයි. ඕකෙදි මම අපේ ගෙවල් පැත්තේ තිබිච්ච restaurant එකක්. කෑම හොඳටම හොඳයි. හැබැයි දවසක්.
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,test,bizbrains,"ඊට පස්සේ අපි කිව්වා වාහන ගන්නකොට ඊළඟ කාරණයක් බලන්න ඕන, නැවත විකිණීමේ හැකියාව. ටක් ගාලා විකුණා ගන්න පුළුවන්ද කියන එක. එතකොට ඒකත් හොඳට ඔළුවේ තියාගන්න ඕන කාරණයක්."
+corrected_48.csv,හොද,හොඳ,test,bizbrains,කොහොමහරි ඔයාට ඒ උත්තර දෙන්න අපි බැදිලා ඉන්නවා. bizbenz academy එක. thank you දිනේත්‍ර අද on the review හොද දෙයක් අපිට කිව්වේ හොඳ guide එකක්
+corrected_48.csv,මොකක්ද,මොකක් ද,test,bizbrains,හොඳම headphones කිව්වොත් ඔගොල්ලෝ කියයි boos නැත්තං එක range එකක් Sony එහෙම නැත්තං Skullcandy ඔය level එකේ ඔය තියෙනවා හැබැයි තරුණ කොල්ලෙක් හැම වෙලවෙම දාන්න කැමති මොකක්ද
+corrected_48.csv,කොහොමද,කොහොම ද,test,bizbrains,එහෙම business idea එකක් තියෙනව කියලා කවුරු හරි කිව්වොත් එහෙම ඒකෙන් බේරෙන්න කොහොමද බලන්න ඕන තම තමන් වගේම විශ්වාසදායකන්ට තමන්ගේ සල්ලි
+corrected_48.csv,හොද,හොඳ,test,bizbrains,"එකේදී, risk එක ගන්නකොටම මේ දෙකත් ඔළුවේ තියෙන්නම ඕන තමන්ට. ඒ කියන්නේ මේකත් එක්කම ජීවත් වෙන්න ඕන. මං දන්න හොද ව්‍යාපාරිකයෝ ගොඩක් කට්ටිය"
+corrected_48.csv,තියෙයිද,තියෙයි ද,test,bizbrains,company එකේ going concern එක සම්බන්ධව company එක තව අවුරුද්දක් තියෙයිද auditor ගොඩක් වෙලාවට ඔය දේවල් අරන් එනවා එතකොට audit report කියවන්න ඕන ඔයා audit report එක අනිවාර්යෙන්ම investor කෙනෙක් කියවන්න ඕන.
+corrected_48.csv,හොද,හොඳ,test,bizbrains,"මොනවහරි හදුන්වලා දෙන එක. influencersලා වෙන එක, social media වල ඔය දෙවල්. මොකක් හරි product එකක් endorse කරන එක. ඒවයින් ඔයාට earn කරන්න පුලුවන්. මොක්ද ඔයා හොද influencer ඔයා උනොත් ඔයාට product endorse කරලා සෑහෙන්න ගාණක් හොයන්න පුලුවන්."
+corrected_48.csv,හොද,හොඳ,test,bizbrains,"ඊට පස්සේ රත්තරං ගැනත් අපි කිව්වා, රත්තරං කියන්නේ හොද stable investment එකක්. stable. stable fi-stable. ලංකාවේ උද්ධමනයයි, රුපියලේ අගයෙ හැසිරීමත් එක්ක අපි දැක්කේ මේ කාලේ ඉතිං, රුපියල් විසි තිස්දාහෙ. මම දැකපු කාලේ විසි තිස්දාහෙ ඉඳලා ඕක දැන් ලක්ෂ 2 පැනලා මං හිතන්නේ 2යි 20, ඒ ගානටම ඇවිල්ලා තියනවා."
+corrected_48.csv,කොහොමද,කොහොම ද,test,bizbrains,"කොහොමද මේ insurance එක දරුවන්ගෙන් යැපෙන්නේ නැතුව, තමන්ගේ personal financial freedom එකට පාවිච්චි කරන්නේ කියලා"
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,test,bizbrains,මේ brand එක දුවන්න පුළුවන්ද මේක too much මේ කාලෙට විතරක් අදාළ ද මේක මේ කාලෙට විතරක් too much
+corrected_48.csv,කොහොමද,කොහොම ද,test,openslr,අලුතෙන් ආපු ඇපල් එක කොහොමද
+corrected_48.csv,මොකක්ද,මොකක් ද,test,openslr,ඉස්සෙල්ලා ඔයා ඔය කියන ශක්තිය මොකක්ද
+corrected_48.csv,මොකක්ද,මොකක් ද,test,openslr,ඉස්සෙල්ලා කියහං බලන්න විශ්වය කියන්නේ මොකක්ද කියලා
+corrected_48.csv,බවද,බව ද,test,openslr,රේඩියෝ තරංග කියා දෙයක් නැති බවද
+corrected_48.csv,කරන්නද,කරන්න ද,test,openslr,මොනවා කරන්නද
+corrected_48.csv,කොහොමද,කොහොම ද,test,openslr,රජෙක් තුළ කොහොමද
+corrected_48.csv,බවද,බව ද,test,openslr,තිබූ බවද සඳහන්ය.
+corrected_48.csv,තියෙනවාද,තියෙනවා ද,test,openslr,අපි තුළත් ඒක තියෙනවාද
+corrected_48.csv,බවද,බව ද,test,openslr,මුල් අවස්ථාව මෙය බවද ඩයස් කියයි.
+corrected_48.csv,කරන්නද,කරන්න ද,test,openslr,මොනා කරන්නද
+corrected_48.csv,කොහොමද,කොහොම ද,test,openslr,බාන්නේ නැතුව යන්නේ කොහොමද
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,test,openslr,විස්තර දැනගන්න පුළුවන්ද
+corrected_48.csv,කොහොමද,කොහොම ද,test,openslr,මේ කියන පුද්ගලයින් කොහොමද
+corrected_48.csv,මොනවාද,මොනවා ද,test,openslr,එතකොට මොනවාද ඉතුරු වුණේ
+corrected_48.csv,බවද,බව ද,test,openslr,නොවන බවද ඔහු කියයි.
+corrected_48.csv,කොහොමද,කොහොම ද,test,openslr,එයින් කපිතාන් පිලිප්ස් කොහොමද
+corrected_48.csv,කොහොමද,කොහොම ද,test,openslr,බලන්න ඕන කොහොමද කියලා.
+corrected_48.csv,තියෙනවාද,තියෙනවා ද,test,openslr,පද රචනය ගැන නම් කතා කරලා වැඩක් තියෙනවාද
+corrected_48.csv,බවද,බව ද,test,openslr,තුවාල සහිත බවද සඳහන් වෙයි
+corrected_48.csv,කොහොමද,කොහොම ද,test,openslr,දෙන්නගේ වැඩ කොහොමද කියලා.
+corrected_48.csv,පුළුවන්ද,පුළුවන් ද,test,openslr,එහෙම පුළුවන්ද
+corrected_48.csv,එකක්ද,එකක් ද,test,openslr,යාළුකම කොහොම එකක්ද
+corrected_48.csv,කොහොමද,කොහොම ද,test,openslr,බලන්න ඕන කොහොමද කියලා.
+corrected_48.csv,බවද,බව ද,test,openslr,දැදුරුඔය පිටාර ගලන බවද වාරිමාර්ග දෙපාර්තමේන්තුව සඳහන් කරයි
+corrected_48.csv,බවද,බව ද,test,openslr,බලවත් බාධකයක් බවද
+corrected_48.csv,කුමක්ද,කුමක් ද,test,openslr,චතුරාර්ය සත්‍ය යනු කුමක්ද
+corrected_48.csv,වෙයිද,වෙයි ද,test,openslr,නිලමේ පට්ටමක් ගහන්න බැරි වෙයිද දන්නේ නැහැ
+corrected_48.csv,කුමක්ද,කුමක් ද,test,openslr,මහාවංශය යනු කුමක්ද
+corrected_48.csv,කොහොමද,කොහොම ද,test,openslr,මම කෙට්ටු වෙන්නේ කොහොමද කියලා
+corrected_48.csv,වීමක්ද,වීමක් ද,test,openslr,ජාතික යුතුකමක් ඉටු වීමක්ද සිදුවේ.
+corrected_48.csv,වේවිද,වේවි ද,test,openslr,ඒ මට්ටමට එන්න සමත් වේවිද කියලත්.
+corrected_48.csv,වේවිද,වේවි ද,test,openslr,බලමු ඒක කොහොම වේවිද කියලා
+corrected_48.csv,කෙසේද,කෙසේ ද,test,openslr,මෙතරම් වෙනස් වන්නේ කෙසේද
+corrected_48.csv,වේවිද,වේවි ද,test,openslr,අවසානය කුමක් වේවිද
+corrected_48.csv,මොකක්ද,මොකක් ද,test,openslr,උණේ මොකක්ද කියලයි හොයන්නේ
+corrected_48.csv,කොහොමද,කොහොම ද,test,openslr,කොහොමද භාවිතා කරන්නේ.
+corrected_48.csv,කුමක්ද,කුමක් ද,test,openslr,ඔබගේ ජාතිය කුමක්ද කියා
+corrected_48.csv,තිබේද,තිබේ ද,test,openslr,දෙයක් තිබේද නැද්ද යන්න
+corrected_48.csv,කරන්නද,කරන්න ද,test,openslr,අපිව බය කරන්නද කොහෙද.
+corrected_48.csv,මොකක්ද,මොකක් ද,test,openslr,මොකක්ද මේ ලෝකයට වෙන්න
+corrected_48.csv,බවද,බව ද,test,openslr,රෝහල්ගත කර ඇති බවද පැවසී ය
+corrected_48.csv,බවද,බව ද,test,openslr,එම සංවාදය භාරගන්නා බවද කීහ.
+corrected_48.csv,මොනවාද,මොනවා ද,test,openslr,ඔබට අවශ්‍ය පොත් මොනවාද යන්න සහ
+corrected_48.csv,කොහොමද,කොහොම ද,test,openslr,ඉතින් කොහොමද ඒක නිසා කොම්පියුටරේ කැඩෙන්නේ
+corrected_48.csv,බවද,බව ද,test,openslr,ථූපාරාමයේ පිහිට වු බවද සඳහන් වේ.
+corrected_48.csv,මොකක්ද,මොකක් ද,test,openslr,අපොයි මට නම් මේ නෑකම මොකක්ද
+corrected_48.csv,කොහොමද,කොහොම ද,test,openslr,අලුතෙන් ආපු ඇපල් එක කොහොමද
+corrected_48.csv,මොකක්ද,මොකක් ද,test,openslr,මොකක්ද හිතන්න පුළුවන්.
+corrected_48.csv,හැකිද,හැකි ද,test,openslr,ගිහි ජීවිතයේ දී මාර්ගඵල ලැබිය හැකිද
+corrected_48.csv,කරන්නද,කරන්න ද,test,openslr,වෙන මොනවා කරන්නද
+corrected_48.csv,කොහොමද,කොහොම ද,test,openslr,එහෙනම් බලන්නකො කොහොමද හොඳ ද කියලා.
+corrected_48.csv,කොහොමද,කොහොම ද,test,openslr,අවසානය කොහොමද කියලා.
+corrected_48.csv,මොකක්ද,මොකක් ද,test,openslr,ඒක නැත්තේ මොකක්ද කියලා
+corrected_48.csv,වෙයිද,වෙයි ද,test,openslr,ඉදිරි කොටස්වලින් මොනා වෙයිද
+corrected_48.csv,කොහොමද,කොහොම ද,test,openslr,අපි දෙන්න කොහොමද
+corrected_48.csv,වෙයිද,වෙයි ද,test,openslr,ළඟට ගියොත් බැරි වෙයිද
+corrected_48.csv,කොහොමද,කොහොම ද,test,openslr,හයවෙනි වසර ගත වෙන්නේ කොහොමද කියලා තමා
+corrected_48.csv,බවද,බව ද,test,openslr,මනුෂ්‍යයන් කොටසක් බවද කියනු ලැබේ
+corrected_48.csv,මොනවාද,මොනවා ද,test,openslr,පවතින බාධක මොනවාද යන්නයි.
+corrected_48.csv,මොකක්ද,මොකක් ද,test,openslr,අර මොකක්ද වචනයක්
+corrected_48.csv,කොහොමද,කොහොම ද,test,openslr,එතකොට කොහොමද
+corrected_48.csv,වෙයිද,වෙයි ද,test,openslr,කැමති වෙයිද කියලා.
+corrected_48.csv,වේවිද,වේවි ද,test,openslr,එහෙම වේවිද
+corrected_48.csv,වේවිද,වේවි ද,test,openslr,පහසුවෙන් යන්න පුළුවන් වේවිද කියලා.
+corrected_48.csv,මොකක්ද,මොකක් ද,test,openslr,මොකක්ද කියලා දන්න කෙනෙක්
+corrected_48.csv,මොකක්ද,මොකක් ද,test,openslr,මොකක්ද මේ අළුත් කලාව කියලා.
+corrected_48.csv,බවද,බව ද,test,openslr,මීට පෙර විවාහ වූ පුද්ගලයෙකු බවද වාර්තා වේ.
+corrected_48.csv,බවද,බව ද,test,openslr,ගුණවත් සිල්වත් හිමිනමක් බවද කියති.
+corrected_48.csv,කොහොමද,කොහොම ද,test,openslr,රූපවාහිනී තිරයට එකතු වෙන්නේ කොහොමද කියමු?
+corrected_48.csv,බවද,බව ද,test,openslr,ඉවත් වන ලෙස දැනුම් දී ඇති බවද කියා සිටියේය.
+corrected_48.csv,බැරිද,බැරි ද,test,openslr,බැරිද පාර්ලිමේන්තු යන්න ට්‍රයි එකක් දෙන්න
+corrected_48.csv,බවද,බව ද,test,openslr,පිහිටි ගලෙහි කොටා ඇති බවද දක්නට ඇත
+corrected_48.csv,මොකක්ද,මොකක් ද,test,openslr,මොකක්ද ඔයාලාගේ අදහස්?
+corrected_48.csv,කොහොමද,කොහොම ද,test,openslr,දැන් උපසිරැසිවල තත්ත්වය කොහොමද කියලා
+corrected_48.csv,කොහොමද,කොහොම ද,test,openslr,ඒවා කියලා කොහොමද නේද
+corrected_48.csv,කොහොමද,කොහොම ද,test,openslr,කොහොමද කියලා
+corrected_48.csv,වේවිද,වේවි ද,test,openslr,පහසුවෙන් යන්න පුළුවන් වේවිද කියලා.
+corrected_48.csv,හින්ද,හින්දා,test,openslr,ඒක හින්ද ලු
+corrected_48.csv,කෙසේද,කෙසේ ද,test,openslr,යහපත් වන්නේ කෙසේද යන්නත්
+corrected_48.csv,මොකක්ද,මොකක් ද,test,openslr,අපේ පුවත්පත් කලාවේදීන්ට තියන අවසරය මොකක්ද
+corrected_48.csv,බවද,බව ද,test,openslr,ගුණවත් සිල්වත් හිමිනමක් බවද කියති.
+corrected_48.csv,සිටියද,සිටිය ද,test,openslr,අච්චර ජන සන්නිපාතයක් සිටියද
+corrected_48.csv,මොකක්ද,මොකක් ද,test,openslr,මොකක්ද ඇති වැඩේ?
+corrected_48.csv,බවද,බව ද,test,openslr,ආරම්භ වූ බවද සඳහන් කළ යුතු ය.
+corrected_48.csv,භාණ්ඩද,භාණ්ඩ ද,test,openslr,නිවසට අවශ්‍ය ගෘහ භාණ්ඩද ගෙනාවේ බිරිඳගේ ආදරය මුවහත් කරමිනි.
+corrected_48.csv,මොකක්ද,මොකක් ද,test,openslr,අර මොකක්ද එකේ දාලවත්
+corrected_48.csv,මොකක්ද,මොකක් ද,test,openslr,මොකක්ද ඔය එවුන්ට ලැබෙන්නේ.

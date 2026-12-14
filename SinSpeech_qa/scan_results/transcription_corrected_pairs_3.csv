@@ -1,0 +1,654 @@
+﻿source_file,row_index,source_dataset,error_type,missed_pairs,text_original,text_corrected,suggested_correction
+test_transcripts_corrected.csv,224,youtube,particle_spacing,කොහෙද -> කොහෙ ද,drinks දෙකක්. ඔව් මම කිව්වේ නෑනේ අපි මේ කොහෙද ඉන්නේ කියලා. අපි ආවේ pettah වල තියෙන real silk කියන,drinks දෙකක්. ඔව් මම කිව්වේ නෑ නේ අපි මේ කොහෙද ඉන්නේ කියලා. අපි ආවේ pettah වල තියෙන real silk කියන,drinks දෙකක්. ඔව් මම කිව්වේ නෑ නේ අපි මේ කොහෙ ද ඉන්නේ කියලා. අපි ආවේ pettah වල තියෙන real silk කියන
+test_transcripts_corrected.csv,409,openslr,particle_spacing,තිබුණද -> තිබුණ ද,ඊබට් කටයුතු යොදා තිබුණද,ඊබට් කටයුතු යොදා තිබුණද,ඊබට් කටයුතු යොදා තිබුණ ද
+test_transcripts_corrected.csv,789,openslr,spelling_normalization,තත්වයට -> තත්ත්වයට,අවිශ්වසනීය තත්වයට පත් කිරීමයි.,අවිශ්වසනීය තත්වයට පත් කිරීමයි.,අවිශ්වසනීය තත්ත්වයට පත් කිරීමයි.
+test_transcripts_corrected.csv,845,openslr,particle_spacing,කොහෙද -> කොහෙ ද,අපි වයස වැඩි නිසා ද කොහෙද,අපි වයස වැඩි නිසා ද කොහෙද,අපි වයස වැඩි නිසා ද කොහෙ ද
+test_transcripts_corrected.csv,1323,openslr,spelling_normalization,තත්වයන් -> තත්ත්වයන්,එම තත්වයන්,එම තත්වයන්,එම තත්ත්වයන්
+test_transcripts_corrected.csv,1324,openslr,particle_spacing,එකනම් -> එක නම්,ගතවෙලා තියනවා කියන එකනම්,ගතවෙලා තියනවා කියන එකනම්,ගතවෙලා තියනවා කියන එක නම්
+test_transcripts_corrected.csv,1369,openslr,particle_spacing,කොහෙද -> කොහෙ ද,උගේ මාමා කෙනෙක් ද කොහෙද,උගේ මාමා කෙනෙක් ද කොහෙද,උගේ මාමා කෙනෙක් ද කොහෙ ද
+test_transcripts_corrected.csv,1479,openslr,spelling_normalization,තත්වයට -> තත්ත්වයට,මෙතුමා අනාගාමී තත්වයට සිත දියුණු කළ ගිහි ශ්‍රාවකයෙක්.,මෙතුමා අනාගාමී තත්වයට සිත දියුණු කළ ගිහි ශ්‍රාවකයෙක්.,මෙතුමා අනාගාමී තත්ත්වයට සිත දියුණු කළ ගිහි ශ්‍රාවකයෙක්.
+test_transcripts_corrected.csv,1608,openslr,particle_spacing,නොවේද? -> නො වේ ද?,පරමාර්ථය වැරදිනම් නොවේද?,පරමාර්ථය වැරදිනම් නොවේද?,පරමාර්ථය වැරදිනම් නො වේ ද?
+test_transcripts_corrected.csv,1865,openslr,particle_spacing,මේකනම් -> මේක නම්,ඒත් ඉතින් මේකනම් එහෙමයි කියලා,ඒත් ඉතින් මේකනම් එහෙමයි කියලා,ඒත් ඉතින් මේක නම් එහෙමයි කියලා
+test_transcripts_corrected.csv,2466,openslr,particle_spacing,කොහෙද -> කොහෙ ද,අලියෙක්ගේ නැට්ටක කෙඳි ටිකක් ද කොහෙද,අලියෙක්ගේ නැට්ටක කෙඳි ටිකක් ද කොහෙද,අලියෙක්ගේ නැට්ටක කෙඳි ටිකක් ද කොහෙ ද
+test_transcripts_corrected.csv,2473,openslr,particle_spacing,හිටියනම් -> හිටිය නම්,මට නමකුයි ලිපියකුයි නොදී හිටියනම්,මට නමකුයි ලිපියකුයි නොදී හිටියනම්,මට නමකුයි ලිපියකුයි නොදී හිටිය නම්
+test_transcripts_corrected.csv,2494,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,පොලිසියට ඉදිරිපත් කළාද?,පොලිසියට ඉදිරිපත් කළා ද?,පොලීසියට ඉදිරිපත් කළා ද?
+test_transcripts_corrected.csv,2733,openslr,particle_spacing,වුවද -> වුව ද,ප්‍රකාශ වුවද හෙගලියානු සරල නිශ්චය වාදය ම ය.,ප්‍රකාශ වුවද හෙගලියානු සරල නිශ්චය වාදය ම ය.,ප්‍රකාශ වුව ද හෙගලියානු සරල නිශ්චය වාදය ම ය.
+test_transcripts_corrected.csv,2882,openslr,particle_spacing,වුවද -> වුව ද,උපසම්පදාවෙන් වස් සියයක භික්‍ෂුණියක වුවද,උපසම්පදාවෙන් වස් සියයක භික්‍ෂුණියක වුවද,උපසම්පදාවෙන් වස් සියයක භික්‍ෂුණියක වුව ද
+test_transcripts_corrected.csv,2996,openslr,spelling_normalization,පොලිසියෙන් -> පොලීසියෙන්,එදා හවස වත්තට පොලිසියෙන් පැනලා,එදා හවස වත්තට පොලිසියෙන් පැනලා,එදා හවස වත්තට පොලීසියෙන් පැනලා
+test_transcripts_corrected.csv,3981,openslr,particle_spacing,කොහෙද -> කොහෙ ද,මෙයාලා බලලා තියෙන්නේ ඇඩ් විතර ද කොහෙද,මෙයාලා බලලා තියෙන්නේ ඇඩ් විතර ද කොහෙද,මෙයාලා බලලා තියෙන්නේ ඇඩ් විතර ද කොහෙ ද
+test_transcripts_corrected.csv,4163,openslr,particle_spacing,වුවද -> වුව ද,උපසම්පදාවෙන් වස් සියයක භික්‍ෂුණියක වුවද,උපසම්පදාවෙන් වස් සියයක භික්‍ෂුණියක වුවද,උපසම්පදාවෙන් වස් සියයක භික්‍ෂුණියක වුව ද
+test_transcripts_corrected.csv,4408,openslr,spelling_normalization,තත්වේ -> තත්ත්වේ,අද තියන තත්වේ හැටියට,අද තියන තත්වේ හැටියට,අද තියන තත්ත්වේ හැටියට
+test_transcripts_corrected.csv,4510,openslr,particle_spacing,වුවද -> වුව ද,බුදුරදුන් ජීවමාන ව නොසිටින කාලයක වුවද,බුදුරදුන් ජීවමාන ව නොසිටින කාලයක වුවද,බුදුරදුන් ජීවමාන ව නොසිටින කාලයක වුව ද
+test_transcripts_corrected.csv,4749,openslr,particle_spacing,වුවද -> වුව ද,මාධ්‍ය රළු වුවද චේතනාව පිරිසුදු නම්,මාධ්‍ය රළු වුවද චේතනාව පිරිසුදු නම්,මාධ්‍ය රළු වුව ද චේතනාව පිරිසුදු නම්
+test_transcripts_corrected.csv,5156,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,රට තුළ මහත් කැළඹිලි සහගත තත්වයක් ඇති වීමයි,රට තුළ මහත් කැළඹිලි සහගත තත්වයක් ඇති වීමයි,රට තුළ මහත් කැළඹිලි සහගත තත්ත්වයක් ඇති වීමයි
+test_transcripts_corrected.csv,5423,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,ඉතාමත් කනගාටු දායක තත්වයක් උද්ගත වී ඇති නිසා,ඉතාමත් කනගාටු දායක තත්වයක් උද්ගත වී ඇති නිසා,ඉතාමත් කනගාටු දායක තත්ත්වයක් උද්ගත වී ඇති නිසා
+test_transcripts_corrected.csv,5695,openslr,particle_spacing,මොනාද -> මොනා ද,මොනාද තියෙන්නේ කියලා.,මොනාද තියෙන්නේ කියලා.,මොනා ද තියෙන්නේ කියලා.
+test_transcripts_corrected.csv,5724,openslr,particle_spacing,වුවද -> වුව ද,සැලසුම බටහිර වුවද,සැලසුම බටහිර වුවද,සැලසුම බටහිර වුව ද
+test_transcripts_corrected.csv,5926,openslr,particle_spacing,නොවේද? -> නො වේ ද?,මෙයට විරුද්ධ වන අය උත්සාහ ගන්නා බව නොවේද?,මෙයට විරුද්ධ වන අය උත්සාහ ගන්නා බව නොවේද?,මෙයට විරුද්ධ වන අය උත්සාහ ගන්නා බව නො වේ ද?
+test_transcripts_corrected.csv,6113,openslr,particle_spacing,වුවද -> වුව ද,එසේ වුවද ඒ ජවනිකා තුළ,එසේ වුවද ඒ ජවනිකා තුළ,එසේ වුව ද ඒ ජවනිකා තුළ
+test_transcripts_corrected.csv,6521,openslr,particle_spacing,නොවේද? -> නො වේ ද?,අකාලික ගුණයන් නොවේද?,අකාලික ගුණයන් නොවේද?,අකාලික ගුණයන් නො වේ ද?
+test_transcripts_corrected.csv,6807,openslr,particle_spacing,හිටියනම් -> හිටිය නම්,දෙතුන් දෙනෙක් හිටියනම් එහෙම,දෙතුන් දෙනෙක් හිටියනම් එහෙම,දෙතුන් දෙනෙක් හිටිය නම් එහෙම
+test_transcripts_corrected.csv,6842,openslr,spelling_and_particle_spacing,හොදද? -> හොඳ ද?,ශිෂ්ඨසම්පන්න උනානම් කොච්චර හොදද?,ශිෂ්ඨසම්පන්න වුණා නම් කොච්චර හොදද?,ශිෂ්ඨසම්පන්න වුණා නම් කොච්චර හොඳ ද?
+test_transcripts_corrected.csv,6872,openslr,particle_spacing,කොහෙද. -> කොහෙ ද.,අපිව බය කරන්නද කොහෙද.,අපිව බය කරන්න ද කොහෙද.,අපිව බය කරන්න ද කොහෙ ද.
+test_transcripts_corrected.csv,6989,openslr,spelling_and_particle_spacing,සිදුවුන -> සිදු වුණ,ඔබට සිදුවුන හොත් ඔබ මොකද කරන්නේ?,ඔබට සිදුවුන හොත් ඔබ මොකද කරන්නේ?,ඔබට සිදු වුණ හොත් ඔබ මොකද කරන්නේ?
+test_transcripts_corrected.csv,7030,openslr,particle_spacing,වුවද -> වුව ද,එනිසා ක්‍රියාව යහපත් වුවද,එනිසා ක්‍රියාව යහපත් වුවද,එනිසා ක්‍රියාව යහපත් වුව ද
+test_transcripts_corrected.csv,7168,openslr,spelling_normalization,තත්වයන් -> තත්ත්වයන්,ළමා අතවර හා දූෂණ තත්වයන් බව රහසක් නොවේ,ළමා අතවර හා දූෂණ තත්වයන් බව රහසක් නො වේ,ළමා අතවර හා දූෂණ තත්ත්වයන් බව රහසක් නො වේ
+test_transcripts_corrected.csv,7171,openslr,particle_spacing,කොහෙද -> කොහෙ ද,දැන් කොහෙද යන්න,දැන් කොහෙද යන්න,දැන් කොහෙ ද යන්න
+test_transcripts_corrected.csv,7259,openslr,spelling_normalization,තත්වයන්ට -> තත්ත්වයන්ට,මුහුණ දුන් සියළු තත්වයන්ට,මුහුණ දුන් සියළු තත්වයන්ට,මුහුණ දුන් සියළු තත්ත්වයන්ට
+test_transcripts_corrected.csv,7461,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,පොලිසියට ඉදිරිපත් කළාද?,පොලිසියට ඉදිරිපත් කළා ද?,පොලීසියට ඉදිරිපත් කළා ද?
+test_transcripts_corrected.csv,9163,openslr,particle_spacing,වුවද -> වුව ද,ගනුදෙනුකාර පිරිමියා වුවද,ගනුදෙනුකාර පිරිමියා වුවද,ගනුදෙනුකාර පිරිමියා වුව ද
+test_transcripts_corrected.csv,9848,openslr,particle_spacing,වුවද -> වුව ද,සිංහයාට වුවද සිදුවන්නේ,සිංහයාට වුවද සිදුවන්නේ,සිංහයාට වුව ද සිදුවන්නේ
+test_transcripts_corrected.csv,9878,openslr,spelling_normalization,තත්වයකට -> තත්ත්වයකට,යන තත්වයකට පත් නොවේ යැයි,යන තත්වයකට පත් නො වේ යැයි,යන තත්ත්වයකට පත් නො වේ යැයි
+test_transcripts_corrected.csv,9907,openslr,particle_spacing,වුවද -> වුව ද,මේවා මෙලෙස වුවද,මේවා මෙලෙස වුවද,මේවා මෙලෙස වුව ද
+test_transcripts_corrected.csv,10019,openslr,missing_space_after_punctuation,ඩබ්ලිව්.ආර් -> ඩබ්ලිව්. ආර්,එස්.ඩබ්ලිව්.ආර්.ඩී .බණ්ඩාරනායක,එස්. ඩබ්ලිව්.ආර්. ඩී .බණ්ඩාරනායක,එස්. ඩබ්ලිව්. ආර්. ඩී .බණ්ඩාරනායක
+test_transcripts_corrected.csv,10370,openslr,particle_spacing,කොහෙද? -> කොහෙ ද?,ඒවා තිබුණේ කොහෙද?,ඒවා තිබුණේ කොහෙද?,ඒවා තිබුණේ කොහෙ ද?
+test_transcripts_corrected.csv,10459,openslr,spelling_normalization,නොවුන -> නොවුණ,ඒත් බලාපොරොත්තු නොවුන විදිහට,ඒත් බලාපොරොත්තු නොවුන විදිහට,ඒත් බලාපොරොත්තු නොවුණ විදිහට
+test_transcripts_corrected.csv,10497,openslr,spelling_normalization,පොලිසියේ -> පොලීසියේ,පොලිසියේ ඉහළම නිලධාරීන්ට,පොලිසියේ ඉහළම නිලධාරීන්ට,පොලීසියේ ඉහළම නිලධාරීන්ට
+test_transcripts_corrected.csv,10571,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,එරෙහි ව පොලිසියට හෝ අධිකරණයට යාමට පහසුකම් තිබේ.,එරෙහි ව පොලිසියට හෝ අධිකරණයට යාමට පහසුකම් තිබේ.,එරෙහි ව පොලීසියට හෝ අධිකරණයට යාමට පහසුකම් තිබේ.
+test_transcripts_corrected.csv,10691,openslr,particle_spacing,එකනම් -> එක නම්,දිනකට වීදුරු පහක් බොන එකනම් ?,දිනකට වීදුරු පහක් බොන එකනම් ?,දිනකට වීදුරු පහක් බොන එක නම් ?
+test_transcripts_corrected.csv,10942,openslr,particle_spacing,මේකනම් -> මේක නම්,ඒත් මේකනම් හෝල් එකට ගිහිල්ලා,ඒත් මේකනම් හෝල් එකට ගිහිල්ලා,ඒත් මේක නම් හෝල් එකට ගිහිල්ලා
+test_transcripts_corrected.csv,10953,openslr,particle_spacing,කොහෙද -> කොහෙ ද,ඒත් කොහෙද වැඩිපුරම කෙල්ලෝ ප්‍රශ්න අහනව ලු,ඒත් කොහෙද වැඩිපුරම කෙල්ලෝ ප්‍රශ්න අහනවා ලු,ඒත් කොහෙ ද වැඩිපුරම කෙල්ලෝ ප්‍රශ්න අහනවා ලු
+test_transcripts_corrected.csv,11102,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,බැරි තත්වයක් ඇති වෙලා තියෙන්නේ,බැරි තත්වයක් ඇති වෙලා තියෙන්නේ,බැරි තත්ත්වයක් ඇති වෙලා තියෙන්නේ
+test_transcripts_corrected.csv,11222,openslr,particle_spacing,එකනම් -> එක නම්,එහෙව් එකක් මෙහෙ ම දෙන එකනම්,එහෙව් එකක් මෙහෙ ම දෙන එකනම්,එහෙව් එකක් මෙහෙ ම දෙන එක නම්
+test_transcripts_corrected.csv,11856,openslr,spelling_normalization,පොලිසියේ -> පොලීසියේ,මිරිහාන පොලිසියේ රාළහාමි කෙනෙක්,මිරිහාන පොලිසියේ රාළහාමි කෙනෙක්,මිරිහාන පොලීසියේ රාළහාමි කෙනෙක්
+test_transcripts_corrected.csv,11989,openslr,particle_spacing,වුවද -> වුව ද,මම ඔබගේ ඇවෑමෙන් වුවද,මම ඔබගේ ඇවෑමෙන් වුවද,මම ඔබගේ ඇවෑමෙන් වුව ද
+test_transcripts_corrected.csv,12274,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,බුද්ධාගමේ සංගීතයට හිතකර තත්වයක්,බුද්ධාගමේ සංගීතයට හිතකර තත්වයක්,බුද්ධාගමේ සංගීතයට හිතකර තත්ත්වයක්
+test_transcripts_corrected.csv,12441,openslr,particle_spacing,හිටියනම් -> හිටිය නම්,බුදුහාමුදුරුවෝ අද කාලේ හිටියනම්,බුදුහාමුදුරුවෝ අද කාලේ හිටියනම්,බුදුහාමුදුරුවෝ අද කාලේ හිටිය නම්
+test_transcripts_corrected.csv,13625,openslr,spelling_normalization,පොලිසියෙන් -> පොලීසියෙන්,එදා හවස වත්තට පොලිසියෙන් පැනලා,එදා හවස වත්තට පොලිසියෙන් පැනලා,එදා හවස වත්තට පොලීසියෙන් පැනලා
+test_transcripts_corrected.csv,14182,openslr,spelling_normalization,පොලිසියේ -> පොලීසියේ,ත්‍රිවිධ හමුදා සාමාජිකයන්ගේ පොලිසියේ,ත්‍රිවිධ හමුදා සාමාජිකයන්ගේ පොලිසියේ,ත්‍රිවිධ හමුදා සාමාජිකයන්ගේ පොලීසියේ
+test_transcripts_corrected.csv,14470,openslr,particle_spacing,වුවද -> වුව ද,ආණ්ඩු වෙනස් වුවද,ආණ්ඩු වෙනස් වුවද,ආණ්ඩු වෙනස් වුව ද
+test_transcripts_corrected.csv,14557,openslr,particle_spacing,තිබුණද -> තිබුණ ද,ප්‍රශ්නාර්ථ ලකුණු කිපයක් තිබුණද,ප්‍රශ්නාර්ථ ලකුණු කිපයක් තිබුණද,ප්‍රශ්නාර්ථ ලකුණු කිපයක් තිබුණ ද
+test_transcripts_corrected.csv,15275,openslr,spelling_normalization,පොලිසියෙන් -> පොලීසියෙන්,මිනිස්සු මැරුණ එකක් ගැන පොලිසියෙන් හොයන එකක්,මිනිස්සු මැරුණ එකක් ගැන පොලිසියෙන් හොයන එකක්,මිනිස්සු මැරුණ එකක් ගැන පොලීසියෙන් හොයන එකක්
+test_transcripts_corrected.csv,15486,openslr,particle_spacing,හිටියනම් -> හිටිය නම්,දෙතුන් දෙනෙක් හිටියනම් එහෙම,දෙතුන් දෙනෙක් හිටියනම් එහෙම,දෙතුන් දෙනෙක් හිටිය නම් එහෙම
+test_transcripts_corrected.csv,15782,openslr,particle_spacing,කොහෙද -> කොහෙ ද,මේ ෆිල්ම් එක විතර ද කොහෙද,මේ ෆිල්ම් එක විතර ද කොහෙද,මේ ෆිල්ම් එක විතර ද කොහෙ ද
+test_transcripts_corrected.csv,15803,openslr,spelling_normalization,ඉල්ලනව. -> ඉල්ලනවා.,හැමෝගෙන් ම ආදරයෙන් ඉල්ලනව.,හැමෝගෙන් ම ආදරයෙන් ඉල්ලනව.,හැමෝගෙන් ම ආදරයෙන් ඉල්ලනවා.
+validation_transcripts_corrected.csv,171,youtube,particle_spacing,හිටියනම් -> හිටිය නම්,ඒත් එක්කම මම ඉස්සරහදි කියලා දෙනවා මම මුලින්ම ගිග් එකක් දාද්දි මම මුලින්ම fiver එකෙ clients ලත් එක්ක වැඩ කරද්දි මේ ටික දැනගෙන හිටියනම්,ඒත් එක්ක ම මම ඉස්සරහදි කියලා දෙනවා මම මුලින් ම ගිග් එකක් දාද්දි මම මුලින් ම fiver එකෙ clients ලත් එක්ක වැඩ කරද්දි මේ ටික දැනගෙන හිටියනම්,ඒත් එක්ක ම මම ඉස්සරහදි කියලා දෙනවා මම මුලින් ම ගිග් එකක් දාද්දි මම මුලින් ම fiver එකෙ clients ලත් එක්ක වැඩ කරද්දි මේ ටික දැනගෙන හිටිය නම්
+validation_transcripts_corrected.csv,280,youtube,particle_spacing,එසේනම් -> එසේ නම්,මිතුරනි එසේනම් අද මගේ signs of වැඩසටහන අවසන් කරනවා ඔබ සැමට සුභ සතියක්,මිතුරනි එසේනම් අද මගේ signs of වැඩසටහන අවසන් කරනවා ඔබ සැමට සුභ සතියක්,මිතුරනි එසේ නම් අද මගේ signs of වැඩසටහන අවසන් කරනවා ඔබ සැමට සුභ සතියක්
+validation_transcripts_corrected.csv,407,youtube,particle_spacing,කොහෙද -> කොහෙ ද,වැඩිපුරම වෛරයේ එදිරිවාදිකම තියෙන්නේ කොහෙද ? පවුල ඇතුළේ,වැඩිපුරම වෛරයේ එදිරිවාදිකම තියෙන්නේ කොහෙද ? පවුල ඇතුළේ,වැඩිපුරම වෛරයේ එදිරිවාදිකම තියෙන්නේ කොහෙ ද ? පවුල ඇතුළේ
+validation_transcripts_corrected.csv,592,bizbrains,particle_spacing,කොහෙද -> කොහෙ ද,එතකොට ලකුණු එන්න ගත්ත පන්තියෙදි එතකොට කපද්දී අනිත් ළමයින්ගේ අම්මලා අහන්න ගත්තා පුතා කොහෙද ඔයා class,එතකොට ලකුණු එන්න ගත්ත පන්තියෙදි එතකොට කපද්දී අනිත් ළමයින්ගේ අම්මලා අහන්න ගත්තා පුතා කොහෙද ඔයා class,එතකොට ලකුණු එන්න ගත්ත පන්තියෙදි එතකොට කපද්දී අනිත් ළමයින්ගේ අම්මලා අහන්න ගත්තා පුතා කොහෙ ද ඔයා class
+validation_transcripts_corrected.csv,597,bizbrains,particle_spacing,කොහෙද -> කොහෙ ද | කොහෙද -> කොහෙ ද,"කොහෙද දුවන්නෙ, chairman ගේ statement එක, එයාගේ ඊළඟ investments ඒගොල්ලො කොහෙද කරන්නේ, ඒව ගැන කරන idea එක තමයි fundamental analysis එක කියලා කියන්නේ.","කොහෙද දුවන්නෙ, chairman ගේ statement එක, එයාගේ ඊළඟ investments ඒගොල්ලො කොහෙද කරන්නේ, ඒවා ගැන කරන idea එක තමයි fundamental analysis එක කියලා කියන්නේ.","කොහෙ ද දුවන්නෙ, chairman ගේ statement එක, එයාගේ ඊළඟ investments ඒගොල්ලො කොහෙ ද කරන්නේ, ඒවා ගැන කරන idea එක තමයි fundamental analysis එක කියලා කියන්නේ."
+validation_transcripts_corrected.csv,605,bizbrains,particle_spacing,කොහෙද -> කොහෙ ද,කොහෙද කියලා දන්නෑ බැංකුවලින් followup කරනවා ඉතිං ඒ දේවල් තියෙනව දැන් මේ වෙද්දි ඔයා journey එකේ ඇවිල්ලා emergency fund එකක් මාස තුන හතරක build වෙලා සහ ඔයා investment එකක් කරලා ඒකෙනුත් කීයක් හරි අතට එනවා සහ ඔයා skill building එකක් කරලා ඔයාගේ skill එකෙන් ඔයාට පොඩි පොඩි income එකක් එන්න පටන් අරන්,කොහෙද කියලා දන්නෑ බැංකුවලින් followup කරනවා ඉතිං ඒ දේවල් තියෙනවා දැන් මේ වෙද්දි ඔයා journey එකේ ඇවිල්ලා emergency fund එකක් මාස තුන හතරක build වෙලා සහ ඔයා investment එකක් කරලා ඒකෙනුත් කීයක් හරි අතට එනවා සහ ඔයා skill building එකක් කරලා ඔයාගේ skill එකෙන් ඔයාට පොඩි පොඩි income එකක් එන්න පටන් අරන්,කොහෙ ද කියලා දන්නෑ බැංකුවලින් followup කරනවා ඉතිං ඒ දේවල් තියෙනවා දැන් මේ වෙද්දි ඔයා journey එකේ ඇවිල්ලා emergency fund එකක් මාස තුන හතරක build වෙලා සහ ඔයා investment එකක් කරලා ඒකෙනුත් කීයක් හරි අතට එනවා සහ ඔයා skill building එකක් කරලා ඔයාගේ skill එකෙන් ඔයාට පොඩි පොඩි income එකක් එන්න පටන් අරන්
+validation_transcripts_corrected.csv,913,openslr,particle_spacing,ගැනනම් -> ගැන නම්,ගැනනම් මම නොදනිමි,ගැනනම් මම නොදනිමි,ගැන නම් මම නොදනිමි
+validation_transcripts_corrected.csv,1185,openslr,spelling_normalization,තත්වයන් -> තත්ත්වයන්,උසස් තත්වයන් සඳහා යොමු වන,උසස් තත්වයන් සඳහා යොමු වන,උසස් තත්ත්වයන් සඳහා යොමු වන
+validation_transcripts_corrected.csv,1545,openslr,particle_spacing,නොවේ. -> නො වේ.,මේ එක එක ඇඳුම් වෙනුවෙන් නොවේ.,මේ එක එක ඇඳුම් වෙනුවෙන් නොවේ.,මේ එක එක ඇඳුම් වෙනුවෙන් නො වේ.
+validation_transcripts_corrected.csv,1883,openslr,spelling_normalization,නොවුන -> නොවුණ,ඒත් උබලා අවුරුද්දක් කලවම් නොවුන නිසා,ඒත් උබලා අවුරුද්දක් කලවම් නොවුන නිසා,ඒත් උබලා අවුරුද්දක් කලවම් නොවුණ නිසා
+validation_transcripts_corrected.csv,2077,openslr,spelling_normalization,තත්වෙට -> තත්ත්වෙට,කිසි දෙයක් සිද්ධ වෙන්නේ නැති තත්වෙට රට වැටිලා,කිසි දෙයක් සිද්ධ වෙන්නේ නැති තත්වෙට රට වැටිලා,කිසි දෙයක් සිද්ධ වෙන්නේ නැති තත්ත්වෙට රට වැටිලා
+validation_transcripts_corrected.csv,2391,openslr,spelling_normalization,තත්වයන්ට -> තත්ත්වයන්ට,ඒ කළ මා මෙවැනි තත්වයන්ට,ඒ කළ මා මෙවැනි තත්වයන්ට,ඒ කළ මා මෙවැනි තත්ත්වයන්ට
+validation_transcripts_corrected.csv,2787,openslr,spelling_normalization,තත්වයට -> තත්ත්වයට,මේ විදිහට ම සැරව ගලන තත්වයට පත්වෙනවා,මේ විදිහට ම සැරව ගලන තත්වයට පත්වෙනවා,මේ විදිහට ම සැරව ගලන තත්ත්වයට පත්වෙනවා
+validation_transcripts_corrected.csv,3109,openslr,particle_spacing,නොවේද? -> නො වේ ද?,බලෙන් පැහැර ගැනීමක් නොවේද?,බලෙන් පැහැර ගැනීමක් නොවේද?,බලෙන් පැහැර ගැනීමක් නො වේ ද?
+validation_transcripts_corrected.csv,3224,openslr,spelling_normalization,තත්වයට -> තත්ත්වයට,කියන තත්වයට පත්වුනා.,කියන තත්වයට පත් වුණා.,කියන තත්ත්වයට පත් වුණා.
+validation_transcripts_corrected.csv,3679,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,සෙට් එක පොලිසියට කොටු වෙනවා.,සෙට් එක පොලිසියට කොටු වෙනවා.,සෙට් එක පොලීසියට කොටු වෙනවා.
+validation_transcripts_corrected.csv,4441,openslr,particle_spacing,තිබුණද -> තිබුණ ද,බලපත්‍රවල වලංගු කාලය මාස හතර පහක් ඉකුත් ව තිබුණද,බලපත්‍රවල වලංගු කාලය මාස හතර පහක් ඉකුත් ව තිබුණද,බලපත්‍රවල වලංගු කාලය මාස හතර පහක් ඉකුත් ව තිබුණ ද
+validation_transcripts_corrected.csv,4791,openslr,spelling_normalization,තත්වයකට -> තත්ත්වයකට,ඊට කලින් වෙන අසනීප තත්වයකට එහේ ගිහින්,ඊට කලින් වෙන අසනීප තත්වයකට එහේ ගිහින්,ඊට කලින් වෙන අසනීප තත්ත්වයකට එහේ ගිහින්
+validation_transcripts_corrected.csv,4824,openslr,particle_spacing,මොනාද -> මොනා ද,ඉතින් මේ බොන්ඩ් මොනාද කරන්නේ,ඉතින් මේ බොන්ඩ් මොනාද කරන්නේ,ඉතින් මේ බොන්ඩ් මොනා ද කරන්නේ
+validation_transcripts_corrected.csv,4913,openslr,particle_spacing,වුවද -> වුව ද,මේ කවර ආකාරයක උප්පත්තියක් වුවද,මේ කවර ආකාරයක උප්පත්තියක් වුවද,මේ කවර ආකාරයක උප්පත්තියක් වුව ද
+validation_transcripts_corrected.csv,4982,openslr,spelling_normalization,තත්වයට -> තත්ත්වයට,පරිපූර්ණ තත්වයට ගෙන ඒම සඳහා,පරිපූර්ණ තත්වයට ගෙන ඒම සඳහා,පරිපූර්ණ තත්ත්වයට ගෙන ඒම සඳහා
+validation_transcripts_corrected.csv,6081,openslr,particle_spacing,වුවද -> වුව ද,තමා රජතුමා වුවද බුදුරජාණන් වහන්සේ,තමා රජතුමා වුවද බුදුරජාණන් වහන්සේ,තමා රජතුමා වුව ද බුදුරජාණන් වහන්සේ
+validation_transcripts_corrected.csv,6089,openslr,spelling_normalization,තත්වයට -> තත්ත්වයට,අද රාජපක්ෂ ආණ්ඩුව පත්වෙලා තියෙන අවාසනාවන්ත තත්වයට,අද රාජපක්ෂ ආණ්ඩුව පත්වෙලා තියෙන අවාසනාවන්ත තත්වයට,අද රාජපක්ෂ ආණ්ඩුව පත්වෙලා තියෙන අවාසනාවන්ත තත්ත්වයට
+validation_transcripts_corrected.csv,6328,openslr,spelling_and_particle_spacing,බැරිඋන -> බැරි වුණ,මුවා අල්ලගන්න බැරිඋන තැන බූරැවට තලනවා කියලා,මුවා අල්ලගන්න බැරිඋන තැන බූරැවට තලනවා කියලා,මුවා අල්ලගන්න බැරි වුණ තැන බූරැවට තලනවා කියලා
+validation_transcripts_corrected.csv,6510,openslr,particle_spacing,වුවද -> වුව ද,ගිහි නම වුවද භාවිතා කළ හැකිය.,ගිහි නම වුවද භාවිතා කළ හැකි ය.,ගිහි නම වුව ද භාවිතා කළ හැකි ය.
+validation_transcripts_corrected.csv,6717,openslr,spelling_and_particle_spacing,බැරිවුන -> බැරි වුණ,ඉන්න බැරිවුන හැටි.,ඉන්න බැරිවුන හැටි.,ඉන්න බැරි වුණ හැටි.
+validation_transcripts_corrected.csv,6777,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,ඔහු මුදල් පොලිසියට බාර දුන්නේය.,ඔහු මුදල් පොලිසියට බාර දුන්නේය.,ඔහු මුදල් පොලීසියට බාර දුන්නේය.
+validation_transcripts_corrected.csv,6941,openslr,spelling_normalization,ලියවුනා. -> ලියවුණා.,නවකතාවක් පවා ලියවුනා.,නවකතාවක් පවා ලියවුනා.,නවකතාවක් පවා ලියවුණා.
+validation_transcripts_corrected.csv,7432,openslr,particle_spacing,කොහෙද -> කොහෙ ද,කොහෙද කියලා තියෙන්නේ?,කොහෙද කියලා තියෙන්නේ?,කොහෙ ද කියලා තියෙන්නේ?
+validation_transcripts_corrected.csv,8582,openslr,particle_spacing,එසේනම් -> එසේ නම්,එසේනම් මෙහි දී ද එම අනුදැනුම,එසේනම් මෙහි දී ද එම අනුදැනුම,එසේ නම් මෙහි දී ද එම අනුදැනුම
+validation_transcripts_corrected.csv,8799,openslr,particle_spacing,නොවේද? -> නො වේ ද?,ඒ උතුම් රහතන් වහන්සේලාට නොවේද?,ඒ උතුම් රහතන් වහන්සේලාට නොවේද?,ඒ උතුම් රහතන් වහන්සේලාට නො වේ ද?
+validation_transcripts_corrected.csv,8819,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,දැන් පොලිසියට නැත,දැන් පොලිසියට නැත,දැන් පොලීසියට නැත
+validation_transcripts_corrected.csv,9076,openslr,particle_spacing,වුවද -> වුව ද,ආදායම් තත්ත්වය යහපත් වුවද මුදල් ඉතිරිකර ගැනීමට අපහසුවේ.,ආදායම් තත්ත්වය යහපත් වුවද මුදල් ඉතිරිකර ගැනීමට අපහසුවේ.,ආදායම් තත්ත්වය යහපත් වුව ද මුදල් ඉතිරිකර ගැනීමට අපහසුවේ.
+validation_transcripts_corrected.csv,9455,openslr,particle_spacing,හිටියනම් -> හිටිය නම්,උඹ දුන්නේ නැති සෙට් එකේ හිටියනම්,උඹ දුන්නේ නැති සෙට් එකේ හිටියනම්,උඹ දුන්නේ නැති සෙට් එකේ හිටිය නම්
+validation_transcripts_corrected.csv,9632,openslr,particle_spacing,වුවද -> වුව ද,"බල්ලෙක්, බළලෙක් වුවද","බල්ලෙක්, බළලෙක් වුවද","බල්ලෙක්, බළලෙක් වුව ද"
+validation_transcripts_corrected.csv,9929,openslr,particle_spacing,වුවද -> වුව ද,අඩ අඳුර තුළින් වුවද,අඩ අඳුර තුළින් වුවද,අඩ අඳුර තුළින් වුව ද
+validation_transcripts_corrected.csv,9943,openslr,particle_spacing,වුවද -> වුව ද,බාධා මැද වුවද,බාධා මැද වුවද,බාධා මැද වුව ද
+validation_transcripts_corrected.csv,10133,openslr,spelling_normalization,පොලිසියේ -> පොලීසියේ,වේගයෙන් පදවමින් පොලිසියේ රැකවරණය සෙවීය.,වේගයෙන් පදවමින් පොලිසියේ රැකවරණය සෙවීය.,වේගයෙන් පදවමින් පොලීසියේ රැකවරණය සෙවීය.
+validation_transcripts_corrected.csv,10257,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,පොලිසියට නියෝග කළේය.,පොලිසියට නියෝග කළේ ය.,පොලීසියට නියෝග කළේ ය.
+validation_transcripts_corrected.csv,10325,openslr,particle_spacing,එකනම් -> එක නම්,දෙවෙනි එකනම්,දෙවෙනි එකනම්,දෙවෙනි එක නම්
+validation_transcripts_corrected.csv,10543,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,අද මාව පොලිසියට ගෙන,අද මාව පොලිසියට ගෙන,අද මාව පොලීසියට ගෙන
+validation_transcripts_corrected.csv,11134,openslr,particle_spacing,එකනම් -> එක නම්,මෙතන දාන එකනම්,මෙතන දාන එකනම්,මෙතන දාන එක නම්
+validation_transcripts_corrected.csv,12055,openslr,particle_spacing,වුවද -> වුව ද,ඇත්ත ජීවිතයේ අනියම් සම්බන්ධ සදාචාර විරෝධී වුවද,ඇත්ත ජීවිතයේ අනියම් සම්බන්ධ සදාචාර විරෝධී වුවද,ඇත්ත ජීවිතයේ අනියම් සම්බන්ධ සදාචාර විරෝධී වුව ද
+validation_transcripts_corrected.csv,12058,openslr,particle_spacing,නොවේද? -> නො වේ ද?,විරුද්ධ බව කියා පෑම නොවේද?,විරුද්ධ බව කියා පෑම නොවේද?,විරුද්ධ බව කියා පෑම නො වේ ද?
+validation_transcripts_corrected.csv,12616,openslr,particle_spacing,වුවද -> වුව ද,ගැටුම් ඇති වුවද,ගැටුම් ඇති වුවද,ගැටුම් ඇති වුව ද
+validation_transcripts_corrected.csv,12617,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,සාමාන්‍ය තත්වයක් බව කියවේ,සාමාන්‍ය තත්වයක් බව කියවේ,සාමාන්‍ය තත්ත්වයක් බව කියවේ
+validation_transcripts_corrected.csv,12889,openslr,spelling_normalization,තත්වයට -> තත්ත්වයට,ඔබත් එම තත්වයට පැමිණෙන බව,ඔබත් එම තත්වයට පැමිණෙන බව,ඔබත් එම තත්ත්වයට පැමිණෙන බව
+validation_transcripts_corrected.csv,12907,openslr,particle_spacing,කොහෙද -> කොහෙ ද,බුදුන් ඉපදුණේ කොහෙද කියලා,බුදුන් ඉපදුණේ කොහෙද කියලා,බුදුන් ඉපදුණේ කොහෙ ද කියලා
+validation_transcripts_corrected.csv,12980,openslr,particle_spacing,එකනම් -> එක නම්,වාත කරන එකනම්,වාත කරන එකනම්,වාත කරන එක නම්
+validation_transcripts_corrected.csv,13253,openslr,particle_spacing,වුවද -> වුව ද,ආර්ථික වශයෙන් යහපත් වුවද මුදල් ඉතිරි කර ගැනීමට අපොහොසත් වේ.,ආර්ථික වශයෙන් යහපත් වුවද මුදල් ඉතිරි කර ගැනීමට අපොහොසත් වේ.,ආර්ථික වශයෙන් යහපත් වුව ද මුදල් ඉතිරි කර ගැනීමට අපොහොසත් වේ.
+validation_transcripts_corrected.csv,13264,openslr,spelling_normalization,පොලිසියෙන් -> පොලීසියෙන්,ඉතිං මේ රොබරිය නිසා පොලිසියෙන් විල්ව අල්ලගෙන හිරේ දානවා,ඉතිං මේ රොබරිය නිසා පොලිසියෙන් විල්ව අල්ලගෙන හිරේ දානවා,ඉතිං මේ රොබරිය නිසා පොලීසියෙන් විල්ව අල්ලගෙන හිරේ දානවා
+validation_transcripts_corrected.csv,13524,openslr,spelling_normalization,පොලිසියේ -> පොලීසියේ,ඒත් පොලිසියේ දී,ඒත් පොලිසියේ දී,ඒත් පොලීසියේ දී
+validation_transcripts_corrected.csv,13814,openslr,spelling_normalization,තත්වයට -> තත්ත්වයට,ඔබත් එම තත්වයට පැමිණෙන බව,ඔබත් එම තත්වයට පැමිණෙන බව,ඔබත් එම තත්ත්වයට පැමිණෙන බව
+validation_transcripts_corrected.csv,13828,openslr,particle_spacing,මේකනම් -> මේක නම්,මේකනම් මම හිතන්නේ ගොඩ දෙනක් බලලා නැතුව ඇති.,මේකනම් මම හිතන්නේ ගොඩ දෙනක් බලලා නැතුව ඇති.,මේක නම් මම හිතන්නේ ගොඩ දෙනක් බලලා නැතුව ඇති.
+train_transcripts_corrected.csv,140,openslr,spelling_normalization,තත්වයක -> තත්ත්වයක,අද දිය බුබුළක් වන් අස්ථීර තත්වයක,අද දිය බුබුළක් වන් අස්ථීර තත්වයක,අද දිය බුබුළක් වන් අස්ථීර තත්ත්වයක
+train_transcripts_corrected.csv,245,openslr,particle_spacing,නොවේද? -> නො වේ ද?,සංකල්පයක් නොවේද?,සංකල්පයක් නොවේද?,සංකල්පයක් නො වේ ද?
+train_transcripts_corrected.csv,487,openslr,particle_spacing,මේකනම් -> මේක නම්,එළ එළ මේකනම් ජොලි,එළ එළ මේකනම් ජොලි,එළ එළ මේක නම් ජොලි
+train_transcripts_corrected.csv,542,openslr,spelling_normalization,පොලිසියෙන් -> පොලීසියෙන්,පොලිසියෙන් පුවත් අහනවා.,පොලිසියෙන් පුවත් අහනවා.,පොලීසියෙන් පුවත් අහනවා.
+train_transcripts_corrected.csv,592,openslr,spelling_and_particle_spacing,බැරිවුනා. -> බැරි වුණා.,සුරතලී බලන්න බැරිවුනා.,සුරතලී බලන්න බැරිවුනා.,සුරතලී බලන්න බැරි වුණා.
+train_transcripts_corrected.csv,824,openslr,particle_spacing,කොහෙද -> කොහෙ ද,ඔය කියන අන්‍යාගමිකයෝ කොහෙද ඉන්නේ,ඔය කියන අන්‍යාගමිකයෝ කොහෙද ඉන්නේ,ඔය කියන අන්‍යාගමිකයෝ කොහෙ ද ඉන්නේ
+train_transcripts_corrected.csv,906,openslr,particle_spacing,කොහෙද? -> කොහෙ ද?,මම නම් ඒ කාලේ මැද පු කමිස ඇන්දෙම නැද්ද කොහෙද?,මම නම් ඒ කාලේ මැද පු කමිස ඇන්දෙම නැද්ද කොහෙද?,මම නම් ඒ කාලේ මැද පු කමිස ඇන්දෙම නැද්ද කොහෙ ද?
+train_transcripts_corrected.csv,924,openslr,particle_spacing,වුවද -> වුව ද,මේ විහාරස්ථානය කාගේ් වුවද,මේ විහාරස්ථානය කාගේ් වුවද,මේ විහාරස්ථානය කාගේ් වුව ද
+train_transcripts_corrected.csv,1130,openslr,spelling_normalization,තත්වේ -> තත්ත්වේ,ඇත්ත තත්වේ කියලා,ඇත්ත තත්වේ කියලා,ඇත්ත තත්ත්වේ කියලා
+train_transcripts_corrected.csv,1172,openslr,spelling_normalization,තත්වයේ -> තත්ත්වයේ,කෝමා තත්වයේ හිටපු අවුරුදු දෙක අතරතුර,කෝමා තත්වයේ හිටපු අවුරුදු දෙක අතරතුර,කෝමා තත්ත්වයේ හිටපු අවුරුදු දෙක අතරතුර
+train_transcripts_corrected.csv,1411,openslr,spelling_normalization,තත්වයන් -> තත්ත්වයන්,අපි හිතමු අදාළ තත්වයන්,අපි හිතමු අදාළ තත්වයන්,අපි හිතමු අදාළ තත්ත්වයන්
+train_transcripts_corrected.csv,1816,openslr,particle_spacing,එකනම් -> එක නම්,එකම එකනම් ඒකට වෙන ම එකක් තියනවා,එකම එකනම් ඒකට වෙන ම එකක් තියනවා,එකම එක නම් ඒකට වෙන ම එකක් තියනවා
+train_transcripts_corrected.csv,1911,openslr,spelling_normalization,නොවුන -> නොවුණ,එසේ නොවුන හොත්,එසේ නොවුන හොත්,එසේ නොවුණ හොත්
+train_transcripts_corrected.csv,1921,openslr,particle_spacing,තිබුණද -> තිබුණ ද,අපිට තිබුණද කියලවත්,අපිට තිබුණද කියලවත්,අපිට තිබුණ ද කියලවත්
+train_transcripts_corrected.csv,1957,openslr,particle_spacing,වුවද -> වුව ද,ලක්දිව දෙසට පැමිණෙන කවරෙකුහට වුවද,ලක්දිව දෙසට පැමිණෙන කවරෙකුහට වුවද,ලක්දිව දෙසට පැමිණෙන කවරෙකුහට වුව ද
+train_transcripts_corrected.csv,2242,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,උණුසුම් තත්වයක් හට ගැනිණි,උණුසුම් තත්වයක් හට ගැනිණි,උණුසුම් තත්ත්වයක් හට ගැනිණි
+train_transcripts_corrected.csv,2564,openslr,spelling_and_particle_spacing,කලානම් -> කළා නම්,කොලේ බලාගෙන ටයිප් කලානම්,කොලේ බලාගෙන ටයිප් කලානම්,කොලේ බලාගෙන ටයිප් කළා නම්
+train_transcripts_corrected.csv,2707,openslr,particle_spacing,වුවද -> වුව ද,එය එසේ වුවද අභයභූමියෙහි භාරකරුවන්,එය එසේ වුවද අභයභූමියෙහි භාරකරුවන්,එය එසේ වුව ද අභයභූමියෙහි භාරකරුවන්
+train_transcripts_corrected.csv,2777,openslr,spelling_normalization,තත්වයේ -> තත්ත්වයේ,මේ අවස්ථාවෙ උද්ගත වී ඇති මානසික තත්වයේ,මේ අවස්ථාවෙ උද්ගත වී ඇති මානසික තත්වයේ,මේ අවස්ථාවෙ උද්ගත වී ඇති මානසික තත්ත්වයේ
+train_transcripts_corrected.csv,2827,openslr,spelling_normalization,අඬනව -> අඬනවා,අම්මෝ මම අඬනව ද කියලා,අම්මෝ මම අඬනව ද කියලා,අම්මෝ මම අඬනවා ද කියලා
+train_transcripts_corrected.csv,3353,openslr,spelling_normalization,තත්වයන් -> තත්ත්වයන්,මෙවැනි තත්වයන් ඇති වන්නේ,මෙවැනි තත්වයන් ඇති වන්නේ,මෙවැනි තත්ත්වයන් ඇති වන්නේ
+train_transcripts_corrected.csv,3367,youtube,spelling_normalization,තත්වයක් -> තත්ත්වයක්,ප්‍රධාන ප්‍රශ්නේ තියෙන්නේ සාමාන්‍ය තත්වයක් යටතේ නෙවෙයි මේ පාර්ලිමේන්තු මැතිවරණේ යන්නේ,ප්‍රධාන ප්‍රශ්නේ තියෙන්නේ සාමාන්‍ය තත්වයක් යටතේ නෙවෙයි මේ පාර්ලිමේන්තු මැතිවරණේ යන්නේ,ප්‍රධාන ප්‍රශ්නේ තියෙන්නේ සාමාන්‍ය තත්ත්වයක් යටතේ නෙවෙයි මේ පාර්ලිමේන්තු මැතිවරණේ යන්නේ
+train_transcripts_corrected.csv,3720,openslr,spelling_normalization,පොලිසියේ -> පොලීසියේ,ඉස්සර වේලාම එතැනට ආපු තංගල්ල පොලිසියේ අය,ඉස්සර වේලාම එතැනට ආපු තංගල්ල පොලිසියේ අය,ඉස්සර වේලාම එතැනට ආපු තංගල්ල පොලීසියේ අය
+train_transcripts_corrected.csv,4034,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,ඇයි දන්නේ නැ පොලිසියට ගියේ,ඇයි දන්නේ නැ පොලිසියට ගියේ,ඇයි දන්නේ නැ පොලීසියට ගියේ
+train_transcripts_corrected.csv,4121,openslr,spelling_normalization,පොලිසියේ -> පොලීසියේ,පොලිසියේ වෙනස් වීම් කිහිපයක් වෙලා තියෙනවා,පොලිසියේ වෙනස් වීම් කිහිපයක් වෙලා තියෙනවා,පොලීසියේ වෙනස් වීම් කිහිපයක් වෙලා තියෙනවා
+train_transcripts_corrected.csv,4198,openslr,particle_spacing,කොහෙද -> කොහෙ ද,අපි කොහෙද ඉන්නේ,අපි කොහෙද ඉන්නේ,අපි කොහෙ ද ඉන්නේ
+train_transcripts_corrected.csv,4242,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,ලෝක යුධ ඉතිහාසයේ සුවිශේෂ තත්වයක්,ලෝක යුධ ඉතිහාසයේ සුවිශේෂ තත්වයක්,ලෝක යුධ ඉතිහාසයේ සුවිශේෂ තත්ත්වයක්
+train_transcripts_corrected.csv,4297,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,කෝකටත් කියලා ගියා කතරගම පොලිසියට,කෝකටත් කියලා ගියා කතරගම පොලිසියට,කෝකටත් කියලා ගියා කතරගම පොලීසියට
+train_transcripts_corrected.csv,4308,openslr,spelling_normalization,පොලිසියේ -> පොලීසියේ,බුදු අම්මෝ අයියා පොලිසියේ ද පෝස්ටර් ගලවන්නේ?,බුදු අම්මෝ අයියා පොලිසියේ ද පෝස්ටර් ගලවන්නේ?,බුදු අම්මෝ අයියා පොලීසියේ ද පෝස්ටර් ගලවන්නේ?
+train_transcripts_corrected.csv,4389,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,ආරක්ෂාව තර කිරීමට පොලිසියට හැකි විය,ආරක්ෂාව තර කිරීමට පොලිසියට හැකි විය,ආරක්ෂාව තර කිරීමට පොලීසියට හැකි විය
+train_transcripts_corrected.csv,4498,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,බියගම පොලිසියට,බියගම පොලිසියට,බියගම පොලීසියට
+train_transcripts_corrected.csv,4526,openslr,particle_spacing,වුවද -> වුව ද,බාහිර බලවේග පාලනය කිරීම අපහසු වුවද,බාහිර බලවේග පාලනය කිරීම අපහසු වුවද,බාහිර බලවේග පාලනය කිරීම අපහසු වුව ද
+train_transcripts_corrected.csv,4663,openslr,particle_spacing,වුවද -> වුව ද,සතියක් පමණ කල් වුවද,සතියක් පමණ කල් වුවද,සතියක් පමණ කල් වුව ද
+train_transcripts_corrected.csv,4918,openslr,particle_spacing,නොවේද? -> නො වේ ද?,වඩා හොඳ ය කියා නොවේද?,වඩා හොඳ ය කියා නොවේද?,වඩා හොඳ ය කියා නො වේ ද?
+train_transcripts_corrected.csv,5011,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,එප්පාවල පොලිසියට පැමිණිලි කළා,එප්පාවල පොලිසියට පැමිණිලි කළා,එප්පාවල පොලීසියට පැමිණිලි කළා
+train_transcripts_corrected.csv,5327,youtube,particle_spacing,මොනාද -> මොනා ද,පුළුවන්නං guess කරන්න මං එයාට මොනාද මෙහෙන් ගෙනියන්න යන්නේ කියලා. Anyways but to දිවිතුරා,පුළුවන්නං guess කරන්න මං එයාට මොනාද මෙහෙන් ගෙනියන්න යන්නේ කියලා. Anyways but to දිවිතුරා,පුළුවන්නං guess කරන්න මං එයාට මොනා ද මෙහෙන් ගෙනියන්න යන්නේ කියලා. Anyways but to දිවිතුරා
+train_transcripts_corrected.csv,5636,openslr,spelling_and_particle_spacing,බැරිවුනු -> බැරි වුණු,දිනන්න බැරිවුනු නිසා,දිනන්න බැරිවුනු නිසා,දිනන්න බැරි වුණු නිසා
+train_transcripts_corrected.csv,5809,openslr,particle_spacing,වුවද -> වුව ද,විශ්ව විද්‍යාල තව අවුරුදු පහක් වුවද වසා තබන බව,විශ්ව විද්‍යාල තව අවුරුදු පහක් වුවද වසා තබන බව,විශ්ව විද්‍යාල තව අවුරුදු පහක් වුව ද වසා තබන බව
+train_transcripts_corrected.csv,5885,openslr,spelling_normalization,තත්වයට -> තත්ත්වයට,ක්‍රමයෙන් විෂ පැතිරී අංශභාග තත්වයට පත් වී මිය යාම සිදුවේ.,ක්‍රමයෙන් විෂ පැතිරී අංශභාග තත්වයට පත් වී මිය යාම සිදුවේ.,ක්‍රමයෙන් විෂ පැතිරී අංශභාග තත්ත්වයට පත් වී මිය යාම සිදුවේ.
+train_transcripts_corrected.csv,6260,openslr,particle_spacing,නොවේද? -> නො වේ ද?,බුදු බණ තරම් ම රසවත් නොවේද?,බුදු බණ තරම් ම රසවත් නොවේද?,බුදු බණ තරම් ම රසවත් නො වේ ද?
+train_transcripts_corrected.csv,6268,openslr,particle_spacing,වුවද -> වුව ද,රහත් භවයේ දී වුවද,රහත් භවයේ දී වුවද,රහත් භවයේ දී වුව ද
+train_transcripts_corrected.csv,6357,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,ඉතා පහත් තත්වයක් මතු ව ඇත,ඉතා පහත් තත්වයක් මතු ව ඇත,ඉතා පහත් තත්ත්වයක් මතු ව ඇත
+train_transcripts_corrected.csv,6434,openslr,particle_spacing,මේකනම් -> මේක නම්,මේකනම් ගොඩක් වටින වැඩක් යාළුවා!,මේකනම් ගොඩක් වටින වැඩක් යාළුවා!,මේක නම් ගොඩක් වටින වැඩක් යාළුවා!
+train_transcripts_corrected.csv,6881,openslr,particle_spacing,වුවද -> වුව ද,උත්තරයක් ලෙස සාමාන්‍ය මට්ටමට යටත් වුවද,උත්තරයක් ලෙස සාමාන්‍ය මට්ටමට යටත් වුවද,උත්තරයක් ලෙස සාමාන්‍ය මට්ටමට යටත් වුව ද
+train_transcripts_corrected.csv,6921,youtube,spelling_normalization,තත්වයන් -> තත්ත්වයන්,"මේ තත්වයන් අප තේරුම් ගත යුතුවෙනවා, ඉතින් එවැනි අරමුණක් ඇතිව","මේ තත්වයන් අප තේරුම් ගත යුතුවෙනවා, ඉතින් එවැනි අරමුණක් ඇති ව","මේ තත්ත්වයන් අප තේරුම් ගත යුතුවෙනවා, ඉතින් එවැනි අරමුණක් ඇති ව"
+train_transcripts_corrected.csv,7197,openslr,particle_spacing,මේකනම් -> මේක නම්,මේකනම් අනිවා බලන්න ඕන,මේකනම් අනිවා බලන්න ඕන,මේක නම් අනිවා බලන්න ඕන
+train_transcripts_corrected.csv,7278,openslr,particle_spacing,වුවද -> වුව ද,උත්තරයක් ලෙස සාමාන්‍ය මට්ටමට යටත් වුවද,උත්තරයක් ලෙස සාමාන්‍ය මට්ටමට යටත් වුවද,උත්තරයක් ලෙස සාමාන්‍ය මට්ටමට යටත් වුව ද
+train_transcripts_corrected.csv,7403,openslr,particle_spacing,වුවද -> වුව ද,අතීතය එසේ වුවද,අතීතය එසේ වුවද,අතීතය එසේ වුව ද
+train_transcripts_corrected.csv,7525,openslr,particle_spacing,තිබුණද -> තිබුණ ද,සමලිංගිකත්වය තිබුණද නැද්ද කියන්න,සමලිංගිකත්වය තිබුණද නැද්ද කියන්න,සමලිංගිකත්වය තිබුණ ද නැද්ද කියන්න
+train_transcripts_corrected.csv,7618,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,අපි පොලිසියට කතා කරලා,අපි පොලිසියට කතා කරලා,අපි පොලීසියට කතා කරලා
+train_transcripts_corrected.csv,7796,openslr,missing_space_after_punctuation,"ද්වේශ,මෝහාදිය -> ද්වේශ, මෝහාදිය","සිදුකෙරෙන දානය, ලෝභ,ද්වේශ,මෝහාදිය","සිදුකෙරෙන දානය, ලෝභ, ද්වේශ,මෝහාදිය","සිදුකෙරෙන දානය, ලෝභ, ද්වේශ, මෝහාදිය"
+train_transcripts_corrected.csv,7811,openslr,spelling_and_particle_spacing,බිහිවුනු -> බිහි වුණු,ඊට පසු බිහිවුනු නායකයන්,ඊට පසු බිහිවුනු නායකයන්,ඊට පසු බිහි වුණු නායකයන්
+train_transcripts_corrected.csv,7951,openslr,spelling_normalization,හැදෙනව. -> හැදෙනවා.,ක්‍රියාකරන ආකාරයට හැදෙනව.,ක්‍රියාකරන ආකාරයට හැදෙනව.,ක්‍රියාකරන ආකාරයට හැදෙනවා.
+train_transcripts_corrected.csv,7963,openslr,particle_spacing,කොහෙද -> කොහෙ ද,දැන් නැද්ද කොහෙද,දැන් නැද්ද කොහෙද,දැන් නැද්ද කොහෙ ද
+train_transcripts_corrected.csv,8076,openslr,spelling_normalization,පොලිසියේ -> පොලීසියේ,හමුදාවේ හා පොලිසියේ හැසිරීම,හමුදාවේ හා පොලිසියේ හැසිරීම,හමුදාවේ හා පොලීසියේ හැසිරීම
+train_transcripts_corrected.csv,8427,openslr,particle_spacing,හිටියනම්. -> හිටිය නම්.,එයාලා බලයේ හිටියනම්.,එයාලා බලයේ හිටියනම්.,එයාලා බලයේ හිටිය නම්.
+train_transcripts_corrected.csv,8573,openslr,particle_spacing,කොහෙද -> කොහෙ ද,උඹ කතරගම තියෙන්නේ කොහෙද කියලා දන්නේ නැති ව,උඹ කතරගම තියෙන්නේ කොහෙද කියලා දන්නේ නැති ව,උඹ කතරගම තියෙන්නේ කොහෙ ද කියලා දන්නේ නැති ව
+train_transcripts_corrected.csv,8669,openslr,particle_spacing,හිටියනම් -> හිටිය නම්,කඩේ නොගිහින් හිටියනම් හොඳයි.,කඩේ නොගිහින් හිටියනම් හොඳයි.,කඩේ නොගිහින් හිටිය නම් හොඳයි.
+train_transcripts_corrected.csv,8828,openslr,particle_spacing,"වුවද, -> වුව ද,","පුනර්භවය කර්මයේ ම විපාකය වුවද,","පුනර්භවය කර්මයේ ම විපාකය වුවද,","පුනර්භවය කර්මයේ ම විපාකය වුව ද,"
+train_transcripts_corrected.csv,9354,openslr,particle_spacing,ගැනනම් -> ගැන නම්,ජාතිවාදෙ ආදේශ කිරීමට දැගලීම ගැනනම්,ජාතිවාදෙ ආදේශ කිරීමට දැගලීම ගැනනම්,ජාතිවාදෙ ආදේශ කිරීමට දැගලීම ගැන නම්
+train_transcripts_corrected.csv,9533,openslr,particle_spacing,වුවද -> වුව ද,එමෙන් කුසලය ස්වල්ප වුවද,එමෙන් කුසලය ස්වල්ප වුවද,එමෙන් කුසලය ස්වල්ප වුව ද
+train_transcripts_corrected.csv,9655,openslr,particle_spacing,වුවද -> වුව ද,එක නමකට වුවද දෙන දානය,එක නමකට වුවද දෙන දානය,එක නමකට වුව ද දෙන දානය
+train_transcripts_corrected.csv,10080,openslr,particle_spacing,නොවේද? -> නො වේ ද?,බුද්ධපරිනිර්වානයට පසු ඉදිකළ නිසා නොවේද?,බුද්ධපරිනිර්වානයට පසු ඉදිකළ නිසා නොවේද?,බුද්ධපරිනිර්වානයට පසු ඉදිකළ නිසා නො වේ ද?
+train_transcripts_corrected.csv,10583,openslr,spelling_normalization,තත්වේ -> තත්ත්වේ,ඇත්ත තත්වේ කියලා,ඇත්ත තත්වේ කියලා,ඇත්ත තත්ත්වේ කියලා
+train_transcripts_corrected.csv,11515,openslr,spelling_normalization,ලියවුන -> ලියවුණ,අභිධර්ම පිටකය තුල පසුකාලීන ව ලියවුන දේ,අභිධර්ම පිටකය තුල පසුකාලීන ව ලියවුන දේ,අභිධර්ම පිටකය තුල පසුකාලීන ව ලියවුණ දේ
+train_transcripts_corrected.csv,11577,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,පොලිසියට පැමිණිල්ලක් කළා නේද?,පොලිසියට පැමිණිල්ලක් කළා නේද?,පොලීසියට පැමිණිල්ලක් කළා නේද?
+train_transcripts_corrected.csv,11808,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,පොලිසියට පැමිණිල්ලක් දෙකක් කළේ ය,පොලිසියට පැමිණිල්ලක් දෙකක් කළේ ය,පොලීසියට පැමිණිල්ලක් දෙකක් කළේ ය
+train_transcripts_corrected.csv,12017,openslr,particle_spacing,මොනාද -> මොනා ද,මේකේ මොනාද බන්,මේකේ මොනාද බන්,මේකේ මොනා ද බන්
+train_transcripts_corrected.csv,12088,openslr,particle_spacing,මොනාද -> මොනා ද,මොනාද යකෝ අපෙ අයියට කුටු කුටු ගාල කිව්වේ?,මොනාද යකෝ අපෙ අයියට කුටු කුටු ගාල කිව්වේ?,මොනා ද යකෝ අපෙ අයියට කුටු කුටු ගාල කිව්වේ?
+train_transcripts_corrected.csv,12102,openslr,particle_spacing,තිබුණද -> තිබුණ ද,කායික හා මානසික වෙනස්කම් තිබුණද,කායික හා මානසික වෙනස්කම් තිබුණද,කායික හා මානසික වෙනස්කම් තිබුණ ද
+train_transcripts_corrected.csv,12159,openslr,spelling_normalization,තත්වයේ -> තත්ත්වයේ,කෝමා තත්වයේ හිටපු අවුරුදු දෙක අතරතුර,කෝමා තත්වයේ හිටපු අවුරුදු දෙක අතරතුර,කෝමා තත්ත්වයේ හිටපු අවුරුදු දෙක අතරතුර
+train_transcripts_corrected.csv,12174,openslr,particle_spacing,වුවද -> වුව ද,එක නමකට වුවද දෙන දානය,එක නමකට වුවද දෙන දානය,එක නමකට වුව ද දෙන දානය
+train_transcripts_corrected.csv,12315,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,පොලිසියට ඩෙරෙක් ගැන දන්වලා,පොලිසියට ඩෙරෙක් ගැන දන්වලා,පොලීසියට ඩෙරෙක් ගැන දන්වලා
+train_transcripts_corrected.csv,12591,openslr,spelling_normalization,පොලිසියෙන් -> පොලීසියෙන්,තලවකැලේ පොලිසියෙන් මාරුකර යවා තිබිණි,තලවකැලේ පොලිසියෙන් මාරුකර යවා තිබිණි,තලවකැලේ පොලීසියෙන් මාරුකර යවා තිබිණි
+train_transcripts_corrected.csv,12849,openslr,spelling_and_particle_spacing,හම්බවුනු -> හම්බ වුණු,ඇත්ත කතාවක් වගේ හම්බවුනු එකක් නෑ.,ඇත්ත කතාවක් වගේ හම්බවුනු එකක් නෑ.,ඇත්ත කතාවක් වගේ හම්බ වුණු එකක් නෑ.
+train_transcripts_corrected.csv,13197,openslr,spelling_and_particle_spacing,විරුද්ධවුනා. -> විරුද්ධ වුණා.,මේ යහපත් කාර්යට විරුද්ධවුනා.,මේ යහපත් කාර්යට විරුද්ධවුනා.,මේ යහපත් කාර්යට විරුද්ධ වුණා.
+train_transcripts_corrected.csv,13246,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,පොලිසියට පැමිණිලි කරලා තිබුණා.,පොලිසියට පැමිණිලි කරලා තිබුණා.,පොලීසියට පැමිණිලි කරලා තිබුණා.
+train_transcripts_corrected.csv,13507,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,ගැටුම්කාරී තත්වයක් ඇති විය,ගැටුම්කාරී තත්වයක් ඇති විය,ගැටුම්කාරී තත්ත්වයක් ඇති විය
+train_transcripts_corrected.csv,13635,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,තත්වයක් උදා වී ඇති බවද කොමසාරිස්වරයා පවසයි.,තත්වයක් උදා වී ඇති බව ද කොමසාරිස්වරයා පවසයි.,තත්ත්වයක් උදා වී ඇති බව ද කොමසාරිස්වරයා පවසයි.
+train_transcripts_corrected.csv,13757,openslr,spelling_normalization,පොලිසියත් -> පොලීසියත්,ගුවන් හමුදාවත් පොලිසියත් එය සොයාගැනීමට උත්සාහ කළද,ගුවන් හමුදාවත් පොලිසියත් එය සොයාගැනීමට උත්සාහ කළද,ගුවන් හමුදාවත් පොලීසියත් එය සොයාගැනීමට උත්සාහ කළද
+train_transcripts_corrected.csv,13872,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,ඉතා පහත් තත්වයක් මතු ව ඇත,ඉතා පහත් තත්වයක් මතු ව ඇත,ඉතා පහත් තත්ත්වයක් මතු ව ඇත
+train_transcripts_corrected.csv,14058,openslr,particle_spacing,වුවද -> වුව ද,අපි යාන්තම් සිරි පොදක් පින්නක් වැටෙන විටක වුවද,අපි යාන්තම් සිරි පොදක් පින්නක් වැටෙන විටක වුවද,අපි යාන්තම් සිරි පොදක් පින්නක් වැටෙන විටක වුව ද
+train_transcripts_corrected.csv,14769,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,ඉතා පහත් තත්වයක් මතු ව ඇත,ඉතා පහත් තත්වයක් මතු ව ඇත,ඉතා පහත් තත්ත්වයක් මතු ව ඇත
+train_transcripts_corrected.csv,14871,openslr,particle_spacing,මේකනම් -> මේක නම්,මේකනම් ගොඩක් වටින වැඩක් යාළුවා!,මේකනම් ගොඩක් වටින වැඩක් යාළුවා!,මේක නම් ගොඩක් වටින වැඩක් යාළුවා!
+train_transcripts_corrected.csv,15419,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,කොහොම හරි පොලිසියට අහුවෙලා,කොහොම හරි පොලිසියට අහුවෙලා,කොහොම හරි පොලීසියට අහුවෙලා
+train_transcripts_corrected.csv,15491,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,එය දුරදිග යන ලකුණු පහළ වී ඇති තත්වයක් තුළ,එය දුරදිග යන ලකුණු පහළ වී ඇති තත්වයක් තුළ,එය දුරදිග යන ලකුණු පහළ වී ඇති තත්ත්වයක් තුළ
+train_transcripts_corrected.csv,15601,openslr,spelling_normalization,මැකෙනව. -> මැකෙනවා.,හිටිය කියන සිදුවීමත් මැකෙනව.,හිටිය කියන සිදුවීමත් මැකෙනව.,හිටිය කියන සිදුවීමත් මැකෙනවා.
+train_transcripts_corrected.csv,15651,openslr,particle_spacing,වුවද -> වුව ද,නේටෝව ශක්තිමත් වුවද,නේටෝව ශක්තිමත් වුවද,නේටෝව ශක්තිමත් වුව ද
+train_transcripts_corrected.csv,15715,openslr,spelling_normalization,පොලිසි -> පොලීසි,ඉන්දිකම පොලිසි ගිහින්,ඉන්දිකම පොලිසි ගිහින්,ඉන්දිකම පොලීසි ගිහින්
+train_transcripts_corrected.csv,15984,openslr,spelling_normalization,පොලිසියෙන් -> පොලීසියෙන්,ඒකට පොලිසියෙන් උනත්,ඒකට පොලිසියෙන් වුණත්,ඒකට පොලීසියෙන් වුණත්
+train_transcripts_corrected.csv,16384,openslr,spelling_normalization,පොලිසියේ -> පොලීසියේ,එහෙත් ඇටැම්පිටිය පොලිසියේ මෙම සිද්ධිය,එහෙත් ඇටැම්පිටිය පොලිසියේ මෙම සිද්ධිය,එහෙත් ඇටැම්පිටිය පොලීසියේ මෙම සිද්ධිය
+train_transcripts_corrected.csv,16525,openslr,spelling_normalization,තත්වයේ -> තත්ත්වයේ,පැවති තත්වයේ,පැවති තත්වයේ,පැවති තත්ත්වයේ
+train_transcripts_corrected.csv,16550,openslr,spelling_normalization,ඉල්ලනව. -> ඉල්ලනවා.,සමාව ඉල්ලනව.,සමාව ඉල්ලනව.,සමාව ඉල්ලනවා.
+train_transcripts_corrected.csv,16633,youtube,particle_spacing,මොනාද -> මොනා ද,ඉතින් මොනාද තොරතුරු,ඉතින් මොනාද තොරතුරු,ඉතින් මොනා ද තොරතුරු
+train_transcripts_corrected.csv,17026,openslr,spelling_and_particle_spacing,රැස්වුනොත් -> රැස් වුණොත්,පව් රැස්වුනොත්,පව් රැස්වුනොත්,පව් රැස් වුණොත්
+train_transcripts_corrected.csv,17099,openslr,spelling_normalization,තත්වේ -> තත්ත්වේ,ඔය තත්වේ ඇති වෙලා තියෙන්නේ.,ඔය තත්වේ ඇති වෙලා තියෙන්නේ.,ඔය තත්ත්වේ ඇති වෙලා තියෙන්නේ.
+train_transcripts_corrected.csv,17462,openslr,spelling_normalization,මැකෙනව. -> මැකෙනවා.,හිටිය කියන සිදුවීමත් මැකෙනව.,හිටිය කියන සිදුවීමත් මැකෙනව.,හිටිය කියන සිදුවීමත් මැකෙනවා.
+train_transcripts_corrected.csv,17790,openslr,particle_spacing,එකනම් -> එක නම්,ස්තුතියිවත් නොකියන එකනම්,ස්තුතියිවත් නොකියන එකනම්,ස්තුතියිවත් නොකියන එක නම්
+train_transcripts_corrected.csv,17846,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,එවැනි තත්වයක් තිබෙන බව පිළිගන්නා,එවැනි තත්වයක් තිබෙන බව පිළිගන්නා,එවැනි තත්ත්වයක් තිබෙන බව පිළිගන්නා
+train_transcripts_corrected.csv,18208,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,මුදලේ හිමිකරුවා සොයා ගැනීමට වසර තුනක් යනතුරුත් ඕස්ට්‍රේලියා පොලිසියට නොහැකි විය.,මුදලේ හිමිකරුවා සොයා ගැනීමට වසර තුනක් යනතුරුත් ඕස්ට්‍රේලියා පොලිසියට නොහැකි විය.,මුදලේ හිමිකරුවා සොයා ගැනීමට වසර තුනක් යනතුරුත් ඕස්ට්‍රේලියා පොලීසියට නොහැකි විය.
+train_transcripts_corrected.csv,18307,openslr,particle_spacing,කොහෙද -> කොහෙ ද,තිබ්බා නිසා ද කොහෙද,තිබ්බා නිසා ද කොහෙද,තිබ්බා නිසා ද කොහෙ ද
+train_transcripts_corrected.csv,18814,openslr,spelling_and_particle_spacing,කලානම් -> කළා නම්,මෙයා කලානම් නානවා,මෙයා කලානම් නානවා,මෙයා කළා නම් නානවා
+train_transcripts_corrected.csv,18826,openslr,particle_spacing,වුවද -> වුව ද,සැමියාගේ චර්යාවන් වුවද,සැමියාගේ චර්යාවන් වුවද,සැමියාගේ චර්යාවන් වුව ද
+train_transcripts_corrected.csv,19005,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,පොලිසියට පැමිණිල්ලක් කළා නේද?,පොලිසියට පැමිණිල්ලක් කළා නේද?,පොලීසියට පැමිණිල්ලක් කළා නේද?
+train_transcripts_corrected.csv,19153,openslr,particle_spacing,කොහෙද. -> කොහෙ ද.,හොල්මන් කරනවද කොහෙද.,හොල්මන් කරනවා ද කොහෙද.,හොල්මන් කරනවා ද කොහෙ ද.
+train_transcripts_corrected.csv,19227,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,එතකොට ඒ මොහොතේ ම ඔබ පොලිසියට පැමිණිලි කළාද?,එතකොට ඒ මොහොතේ ම ඔබ පොලිසියට පැමිණිලි කළා ද?,එතකොට ඒ මොහොතේ ම ඔබ පොලීසියට පැමිණිලි කළා ද?
+train_transcripts_corrected.csv,19320,youtube,particle_spacing,කොහෙද -> කොහෙ ද,කොහෙද යන්නේ. වහන්නද ගේට්ටුව? . ඔයා මට තෑගිත් ගෙනාවද අනේ?,කොහෙද යන්නේ. වහන්නද ගේට්ටුව? . ඔයා මට තෑගිත් ගෙනාවද අනේ?,කොහෙ ද යන්නේ. වහන්නද ගේට්ටුව? . ඔයා මට තෑගිත් ගෙනාවද අනේ?
+train_transcripts_corrected.csv,19356,openslr,spelling_normalization,තත්වයට -> තත්ත්වයට,පෙර තිබූ සම්බන්ධකම් යථා තත්වයට,පෙර තිබූ සම්බන්ධකම් යථා තත්වයට,පෙර තිබූ සම්බන්ධකම් යථා තත්ත්වයට
+train_transcripts_corrected.csv,19437,openslr,particle_spacing,වුවද -> වුව ද,ආණ්ඩු මාරු වුවද නොවෙනස් විය යුතු ය,ආණ්ඩු මාරු වුවද නොවෙනස් විය යුතු ය,ආණ්ඩු මාරු වුව ද නොවෙනස් විය යුතු ය
+train_transcripts_corrected.csv,19864,openslr,particle_spacing,කොහෙද -> කොහෙ ද,මෙතන කියන්නේ කොහෙද,මෙතන කියන්නේ කොහෙද,මෙතන කියන්නේ කොහෙ ද
+train_transcripts_corrected.csv,19875,openslr,spelling_normalization,පොලිසි -> පොලීසි,ඉන්දිකම පොලිසි ගිහින්,ඉන්දිකම පොලිසි ගිහින්,ඉන්දිකම පොලීසි ගිහින්
+train_transcripts_corrected.csv,19877,openslr,spelling_normalization,සැඟවුන -> සැඟවුණ,හැබැයි මෙවන් සැඟවුන පුරාවිද්‍යා ස්ථාන සොයා යාමේ දී,හැබැයි මෙවන් සැඟවුන පුරාවිද්‍යා ස්ථාන සොයා යාමේ දී,හැබැයි මෙවන් සැඟවුණ පුරාවිද්‍යා ස්ථාන සොයා යාමේ දී
+train_transcripts_corrected.csv,19957,openslr,spelling_normalization,තත්වයේ -> තත්ත්වයේ,ඔවුන්ගේ ආරක්ෂක තත්වයේ ඇති අඩුපාඩු කම්,ඔවුන්ගේ ආරක්ෂක තත්වයේ ඇති අඩුපාඩු කම්,ඔවුන්ගේ ආරක්ෂක තත්ත්වයේ ඇති අඩුපාඩු කම්
+train_transcripts_corrected.csv,20133,bizbrains,spelling_normalization,කියවුනා. -> කියවුණා.,deal එකක් break කරගන්න තියන chance එකක්. ඒක හොඳ වාහනේක ගිහිල්ලා බැස්සොත් තමන්ගේ ගාන හොඳ ගාණක් කියන්න පුලුවන්. අමුවෙන්ම කියවුනා. ඒක මොකද වාහනේ brand එකට value එකක් තියනවා.,deal එකක් break කරගන්න තියන chance එකක්. ඒක හොඳ වාහනේක ගිහිල්ලා බැස්සොත් තමන්ගේ ගාන හොඳ ගාණක් කියන්න පුළුවන්. අමුවෙන් ම කියවුනා. ඒක මොකද වාහනේ brand එකට value එකක් තියනවා.,deal එකක් break කරගන්න තියන chance එකක්. ඒක හොඳ වාහනේක ගිහිල්ලා බැස්සොත් තමන්ගේ ගාන හොඳ ගාණක් කියන්න පුළුවන්. අමුවෙන් ම කියවුණා. ඒක මොකද වාහනේ brand එකට value එකක් තියනවා.
+train_transcripts_corrected.csv,20204,openslr,particle_spacing,මොනාද -> මොනා ද,හැබැයි පින් කියන්නේ මොනාද කියලා මුලින් ඉගෙන ගන්න.,හැබැයි පින් කියන්නේ මොනාද කියලා මුලින් ඉගෙන ගන්න.,හැබැයි පින් කියන්නේ මොනා ද කියලා මුලින් ඉගෙන ගන්න.
+train_transcripts_corrected.csv,20336,openslr,particle_spacing,තිබුණද -> තිබුණ ද,කායික හා මානසික වෙනස්කම් තිබුණද,කායික හා මානසික වෙනස්කම් තිබුණද,කායික හා මානසික වෙනස්කම් තිබුණ ද
+train_transcripts_corrected.csv,20427,openslr,spelling_and_particle_spacing,පැවිදිවුන -> පැවිදි වුණ,උන්වහන්සේ පැවිදිවුන,උන්වහන්සේ පැවිදිවුන,උන්වහන්සේ පැවිදි වුණ
+train_transcripts_corrected.csv,20505,openslr,spelling_and_particle_spacing,හම්බවුන -> හම්බ වුණ,උන්ට කාලෙකින් සිංහල යහලුවෙකු හම්බවුන,උන්ට කාලෙකින් සිංහල යහලුවෙකු හම්බවුන,උන්ට කාලෙකින් සිංහල යහලුවෙකු හම්බ වුණ
+train_transcripts_corrected.csv,20998,bizbrains,spelling_normalization,තත්වයට -> තත්ත්වයට,brand එකක පෙට්‍රල් හෝ ඩීසල් වාහනයක් තමන්ගේ සමාජ තත්වයට සහ තමන්ට හොද deal එකක් break කරගන්න තියන chance එකක්.,brand එකක පෙට්‍රල් හෝ ඩීසල් වාහනයක් තමන්ගේ සමාජ තත්වයට සහ තමන්ට හොඳ deal එකක් break කරගන්න තියන chance එකක්.,brand එකක පෙට්‍රල් හෝ ඩීසල් වාහනයක් තමන්ගේ සමාජ තත්ත්වයට සහ තමන්ට හොඳ deal එකක් break කරගන්න තියන chance එකක්.
+train_transcripts_corrected.csv,21172,openslr,spelling_normalization,ඉල්ලනව. -> ඉල්ලනවා.,සමාව ඉල්ලනව.,සමාව ඉල්ලනව.,සමාව ඉල්ලනවා.
+train_transcripts_corrected.csv,21589,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,රටේ ඉන්න බැරි තත්වයක්,රටේ ඉන්න බැරි තත්වයක්,රටේ ඉන්න බැරි තත්ත්වයක්
+train_transcripts_corrected.csv,21602,openslr,spelling_and_particle_spacing,හමුවුනාම -> හමු වුණා ම,නමුත් මෑතක දී ඔහු මට හමුවුනාම,නමුත් මෑතක දී ඔහු මට හමුවුනාම,නමුත් මෑතක දී ඔහු මට හමු වුණා ම
+train_transcripts_corrected.csv,22104,openslr,particle_spacing,තිබුණද -> තිබුණ ද,එම සොහොන වත්තේ කෙළවරක තිබුණද,එම සොහොන වත්තේ කෙළවරක තිබුණද,එම සොහොන වත්තේ කෙළවරක තිබුණ ද
+train_transcripts_corrected.csv,22344,openslr,spelling_normalization,තත්වයට -> තත්ත්වයට,පැහැදුණූ කෝලිත උපතිස්සගේ තත්වයට පත්වුනා.,පැහැදුණූ කෝලිත උපතිස්සගේ තත්වයට පත් වුණා.,පැහැදුණූ කෝලිත උපතිස්සගේ තත්ත්වයට පත් වුණා.
+train_transcripts_corrected.csv,22709,openslr,spelling_normalization,පොලිසියේ -> පොලීසියේ,පොලිසියේ ප්‍රධාන ඉලක්කය වෙයි,පොලිසියේ ප්‍රධාන ඉලක්කය වෙයි,පොලීසියේ ප්‍රධාන ඉලක්කය වෙයි
+train_transcripts_corrected.csv,23191,openslr,particle_spacing,වුවද -> වුව ද,අතීතය එසේ වුවද,අතීතය එසේ වුවද,අතීතය එසේ වුව ද
+train_transcripts_corrected.csv,23303,openslr,spelling_and_particle_spacing,බැරිඋන -> බැරි වුණ,එක නවත්වන්න කටවත් බැරිඋන මතක ද මන්දා,එක නවත්වන්න කටවත් බැරිඋන මතක ද මන්දා,එක නවත්වන්න කටවත් බැරි වුණ මතක ද මන්දා
+train_transcripts_corrected.csv,23490,openslr,particle_spacing,වුවද -> වුව ද,එසේ වුවද ක්‍රිකට් ක්‍රීඩාව,එසේ වුවද ක්‍රිකට් ක්‍රීඩාව,එසේ වුව ද ක්‍රිකට් ක්‍රීඩාව
+train_transcripts_corrected.csv,23509,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,බැරිම තැන මම පොලිසියට ගිහින් කිව්වා,බැරිම තැන මම පොලිසියට ගිහින් කිව්වා,බැරිම තැන මම පොලීසියට ගිහින් කිව්වා
+train_transcripts_corrected.csv,23707,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,ලෝක යුධ ඉතිහාසයේ සුවිශේෂ තත්වයක්,ලෝක යුධ ඉතිහාසයේ සුවිශේෂ තත්වයක්,ලෝක යුධ ඉතිහාසයේ සුවිශේෂ තත්ත්වයක්
+train_transcripts_corrected.csv,24154,openslr,spelling_normalization,තත්වයට -> තත්ත්වයට,ඉක්මනට යථා තත්වයට පත් කර,ඉක්මනට යථා තත්වයට පත් කර,ඉක්මනට යථා තත්ත්වයට පත් කර
+train_transcripts_corrected.csv,24707,openslr,particle_spacing,කොහෙද. -> කොහෙ ද.,හොල්මන් කරනවද කොහෙද.,හොල්මන් කරනවා ද කොහෙද.,හොල්මන් කරනවා ද කොහෙ ද.
+train_transcripts_corrected.csv,24710,openslr,particle_spacing,එකනම් -> එක නම්,කොපි ගහන එකනම් හරි මදි.,කොපි ගහන එකනම් හරි මදි.,කොපි ගහන එක නම් හරි මදි.
+train_transcripts_corrected.csv,24757,openslr,particle_spacing,කොහෙද -> කොහෙ ද,කොහෙද යන්නේ මල්ලේ පොල්.,කොහෙද යන්නේ මල්ලේ පොල්.,කොහෙ ද යන්නේ මල්ලේ පොල්.
+train_transcripts_corrected.csv,25130,openslr,particle_spacing,වුවද -> වුව ද,පුද්ගලයා විශ්වයේ නිර්මාණයක් වුවද,පුද්ගලයා විශ්වයේ නිර්මාණයක් වුවද,පුද්ගලයා විශ්වයේ නිර්මාණයක් වුව ද
+train_transcripts_corrected.csv,25182,openslr,spelling_normalization,තත්වෙට -> තත්ත්වෙට,ඒත් අපි ඒ තත්වෙට පත් උනානම්,ඒත් අපි ඒ තත්වෙට පත් වුණා නම්,ඒත් අපි ඒ තත්ත්වෙට පත් වුණා නම්
+train_transcripts_corrected.csv,26138,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,පොලිසියට ඇති වගකීම ගැන,පොලිසියට ඇති වගකීම ගැන,පොලීසියට ඇති වගකීම ගැන
+train_transcripts_corrected.csv,26225,openslr,particle_spacing,තිබුණද -> තිබුණ ද,පොත්පත්වල කොතෙක් තිබුණද,පොත්පත්වල කොතෙක් තිබුණද,පොත්පත්වල කොතෙක් තිබුණ ද
+train_transcripts_corrected.csv,26615,openslr,spelling_normalization,ඇලවුනොත් -> ඇලවුණොත්,බිම ඇලවුනොත් විතරයි,බිම ඇලවුනොත් විතරයි,බිම ඇලවුණොත් විතරයි
+train_transcripts_corrected.csv,26823,openslr,particle_spacing,වුවද -> වුව ද,ලොව විවිධ ඛේදවාචකයන් සිදු වුවද,ලොව විවිධ ඛේදවාචකයන් සිදු වුවද,ලොව විවිධ ඛේදවාචකයන් සිදු වුව ද
+train_transcripts_corrected.csv,26993,openslr,spelling_normalization,තත්වයන් -> තත්ත්වයන්,බඩවැල්වල පිළිකාමය තත්වයන්,බඩවැල්වල පිළිකාමය තත්වයන්,බඩවැල්වල පිළිකාමය තත්ත්වයන්
+train_transcripts_corrected.csv,27134,youtube,spelling_normalization,තත්වයන් -> තත්ත්වයන්,පරිහානිකර තත්ත්වයන් වගේම මේ සාකච්ඡා කරපු පරිහර කර තත්වයන් වගේම සාධනීය ලක්ෂණත් තියෙනවා,පරිහානිකර තත්ත්වයන් වගේම මේ සාකච්ඡා කරපු පරිහර කර තත්වයන් වගේම සාධනීය ලක්ෂණත් තියෙනවා,පරිහානිකර තත්ත්වයන් වගේම මේ සාකච්ඡා කරපු පරිහර කර තත්ත්වයන් වගේම සාධනීය ලක්ෂණත් තියෙනවා
+train_transcripts_corrected.csv,27273,openslr,spelling_and_particle_spacing,බැරිඋනා -> බැරි වුණා,මට තවම හිත හදාගන්න බැරිඋනා,මට තවම හිත හදාගන්න බැරිඋනා,මට තවම හිත හදාගන්න බැරි වුණා
+train_transcripts_corrected.csv,27282,openslr,spelling_normalization,තත්වයන් -> තත්ත්වයන්,අපි හිතමු අදාළ තත්වයන්,අපි හිතමු අදාළ තත්වයන්,අපි හිතමු අදාළ තත්ත්වයන්
+train_transcripts_corrected.csv,27308,openslr,spelling_normalization,තත්වෙට -> තත්ත්වෙට,රට ඒ තත්වෙට ආපු දවසට,රට ඒ තත්වෙට ආපු දවසට,රට ඒ තත්ත්වෙට ආපු දවසට
+train_transcripts_corrected.csv,27631,openslr,spelling_and_particle_spacing,හොදද? -> හොඳ ද?,මුල පිරුම කොයිතරම් හොදද?,මුල පිරුම කොයිතරම් හොදද?,මුල පිරුම කොයිතරම් හොඳ ද?
+train_transcripts_corrected.csv,27709,openslr,spelling_and_particle_spacing,රැස්වුනොත් -> රැස් වුණොත්,පව් රැස්වුනොත්,පව් රැස්වුනොත්,පව් රැස් වුණොත්
+train_transcripts_corrected.csv,27853,openslr,spelling_normalization,පොලිසියේ -> පොලීසියේ,ඊට අමතර ව එම ස්ථානයේ සිටි පොලිසියේ නිලධාරීන්,ඊට අමතර ව එම ස්ථානයේ සිටි පොලිසියේ නිලධාරීන්,ඊට අමතර ව එම ස්ථානයේ සිටි පොලීසියේ නිලධාරීන්
+train_transcripts_corrected.csv,27896,openslr,particle_spacing,කොහෙද -> කොහෙ ද,කොහෙද මාව දැක්ක ම උන් පැනලා ඇවිත් කඩ්ඩ දානවා,කොහෙද මාව දැක්ක ම උන් පැනලා ඇවිත් කඩ්ඩ දානවා,කොහෙ ද මාව දැක්ක ම උන් පැනලා ඇවිත් කඩ්ඩ දානවා
+train_transcripts_corrected.csv,27982,openslr,particle_spacing,වුවද -> වුව ද,රජ බමුණු ආදී පිරිස් මැද වුවද,රජ බමුණු ආදී පිරිස් මැද වුවද,රජ බමුණු ආදී පිරිස් මැද වුව ද
+train_transcripts_corrected.csv,28705,openslr,spelling_normalization,මැකෙනව. -> මැකෙනවා.,හිටිය කියන සිදුවීමත් මැකෙනව.,හිටිය කියන සිදුවීමත් මැකෙනව.,හිටිය කියන සිදුවීමත් මැකෙනවා.
+train_transcripts_corrected.csv,29082,openslr,spelling_and_particle_spacing,කලානම් -> කළා නම්,ටිකහරි පරිගණකගත කලානම් හරි,ටිකහරි පරිගණකගත කලානම් හරි,ටිකහරි පරිගණකගත කළා නම් හරි
+train_transcripts_corrected.csv,29135,openslr,particle_spacing,වුවද -> වුව ද,කහ කුරුල්ලා අපහසුවෙන් වුවද පියෑඹුවේය.,කහ කුරුල්ලා අපහසුවෙන් වුවද පියෑඹුවේය.,කහ කුරුල්ලා අපහසුවෙන් වුව ද පියෑඹුවේය.
+train_transcripts_corrected.csv,29390,openslr,particle_spacing,එකනම් -> එක නම්,ස්තුතියිවත් නොකියන එකනම්,ස්තුතියිවත් නොකියන එකනම්,ස්තුතියිවත් නොකියන එක නම්
+train_transcripts_corrected.csv,29412,openslr,particle_spacing,වුවද -> වුව ද,එසේ වුවද ඇමෙරිකාව පැන වූ ආර්ථික තහනම,එසේ වුවද ඇමෙරිකාව පැන වූ ආර්ථික තහනම,එසේ වුව ද ඇමෙරිකාව පැන වූ ආර්ථික තහනම
+train_transcripts_corrected.csv,29796,openslr,particle_spacing,කොහෙද -> කොහෙ ද,උඹ කතරගම තියෙන්නේ කොහෙද කියලා දන්නේ නැති ව,උඹ කතරගම තියෙන්නේ කොහෙද කියලා දන්නේ නැති ව,උඹ කතරගම තියෙන්නේ කොහෙ ද කියලා දන්නේ නැති ව
+train_transcripts_corrected.csv,29834,openslr,particle_spacing,මේකනම් -> මේක නම්,මේකනම් කොහොම හරි බලනවාමයි.,මේකනම් කොහොම හරි බලනවාමයි.,මේක නම් කොහොම හරි බලනවාමයි.
+train_transcripts_corrected.csv,29995,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,අසනීප තත්වයක් නිසා,අසනීප තත්වයක් නිසා,අසනීප තත්ත්වයක් නිසා
+train_transcripts_corrected.csv,30045,openslr,spelling_and_particle_spacing,බැරිඋනා -> බැරි වුණා,එයින් පස්සේ ස්ටාර්ස් ලාට තමන්ගේ ගීතවලින් ඉදිරියට එන්න බැරිඋනා,එයින් පස්සේ ස්ටාර්ස් ලාට තමන්ගේ ගීතවලින් ඉදිරියට එන්න බැරිඋනා,එයින් පස්සේ ස්ටාර්ස් ලාට තමන්ගේ ගීතවලින් ඉදිරියට එන්න බැරි වුණා
+train_transcripts_corrected.csv,30160,openslr,particle_spacing,කොහෙද -> කොහෙ ද,කොහෙද යන්නේ මල්ලේ පොල්.,කොහෙද යන්නේ මල්ලේ පොල්.,කොහෙ ද යන්නේ මල්ලේ පොල්.
+train_transcripts_corrected.csv,30173,openslr,particle_spacing,කොහෙද. -> කොහෙ ද.,මුලින් ම කොමෙන්ටුවක් දැම්මම ද කොහෙද.,මුලින් ම කොමෙන්ටුවක් දැම්ම ම ද කොහෙද.,මුලින් ම කොමෙන්ටුවක් දැම්ම ම ද කොහෙ ද.
+train_transcripts_corrected.csv,30229,openslr,particle_spacing,කොහෙද -> කොහෙ ද,අපි කොහෙද ගියේ කියලා දැනගන්න,අපි කොහෙද ගියේ කියලා දැනගන්න,අපි කොහෙ ද ගියේ කියලා දැනගන්න
+train_transcripts_corrected.csv,30308,youtube,particle_spacing,මොනාද -> මොනා ද,මොනාද මෙහෙම තව ටික බලනකොට හිතෙන්නේ,මොනාද මෙහෙම තව ටික බලනකොට හිතෙන්නේ,මොනා ද මෙහෙම තව ටික බලනකොට හිතෙන්නේ
+train_transcripts_corrected.csv,30657,openslr,particle_spacing,වුවද -> වුව ද,මට නිකාබයට අකැමැත්තෙන් වුවද,මට නිකාබයට අකැමැත්තෙන් වුවද,මට නිකාබයට අකැමැත්තෙන් වුව ද
+train_transcripts_corrected.csv,30826,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,ලංකාවේ බ්ලොග් වර්ගීකරණය පිළිබඳ ව කිසියම් ගැටලුකාරී තත්වයක් තිබෙන බැව් මම පිළිගන්නවා.,ලංකාවේ බ්ලොග් වර්ගීකරණය පිළිබඳ ව කිසියම් ගැටලුකාරී තත්වයක් තිබෙන බැව් මම පිළිගන්නවා.,ලංකාවේ බ්ලොග් වර්ගීකරණය පිළිබඳ ව කිසියම් ගැටලුකාරී තත්ත්වයක් තිබෙන බැව් මම පිළිගන්නවා.
+train_transcripts_corrected.csv,30932,openslr,particle_spacing,මොනාද -> මොනා ද,අපේ රටේ මොනාද කරන්නේ,අපේ රටේ මොනාද කරන්නේ,අපේ රටේ මොනා ද කරන්නේ
+train_transcripts_corrected.csv,31024,openslr,spelling_normalization,තත්වයට -> තත්ත්වයට,පැහැදුණූ කෝලිත උපතිස්සගේ තත්වයට පත්වුනා.,පැහැදුණූ කෝලිත උපතිස්සගේ තත්වයට පත් වුණා.,පැහැදුණූ කෝලිත උපතිස්සගේ තත්ත්වයට පත් වුණා.
+train_transcripts_corrected.csv,31352,openslr,particle_spacing,එසේනම් -> එසේ නම්,එසේනම් ධර්මාවබෝධය ලද්දෙකු ලෙස,එසේනම් ධර්මාවබෝධය ලද්දෙකු ලෙස,එසේ නම් ධර්මාවබෝධය ලද්දෙකු ලෙස
+train_transcripts_corrected.csv,31399,openslr,particle_spacing,වුවද -> වුව ද,බෞද්ධ නොවන කෙනෙකු වුවද,බෞද්ධ නොවන කෙනෙකු වුවද,බෞද්ධ නොවන කෙනෙකු වුව ද
+train_transcripts_corrected.csv,31626,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,මෙම අපරාධය වෙන්න කලින් අපි පොලිසියට ගිහිල්ලා පැමිණිලි කළා.,මෙම අපරාධය වෙන්න කලින් අපි පොලිසියට ගිහිල්ලා පැමිණිලි කළා.,මෙම අපරාධය වෙන්න කලින් අපි පොලීසියට ගිහිල්ලා පැමිණිලි කළා.
+train_transcripts_corrected.csv,31780,youtube,particle_spacing,කොහෙද -> කොහෙ ද,කොහෙද ආසාවට කෑම දැක්කට කන්න තිබ්බේ නැහැ ඉඩ,කොහෙද ආසාවට කෑම දැක්කට කන්න තිබ්බේ නැහැ ඉඩ,කොහෙ ද ආසාවට කෑම දැක්කට කන්න තිබ්බේ නැහැ ඉඩ
+train_transcripts_corrected.csv,32194,openslr,particle_spacing,කොහෙද -> කොහෙ ද,අතන කියන්නේ කොහෙද,අතන කියන්නේ කොහෙද,අතන කියන්නේ කොහෙ ද
+train_transcripts_corrected.csv,32318,openslr,spelling_and_particle_spacing,බැරිවුනු -> බැරි වුණු,දිනන්න බැරිවුනු නිසා,දිනන්න බැරිවුනු නිසා,දිනන්න බැරි වුණු නිසා
+train_transcripts_corrected.csv,32539,openslr,spelling_normalization,තත්වයන් -> තත්ත්වයන්,මෙවැනි තත්වයන් ඇති වන්නේ,මෙවැනි තත්වයන් ඇති වන්නේ,මෙවැනි තත්ත්වයන් ඇති වන්නේ
+train_transcripts_corrected.csv,33145,openslr,particle_spacing,වුවද -> වුව ද,සත්තාහකරණයෙන් නැති ව වුවද වැඩම කළ හැක.,සත්තාහකරණයෙන් නැති ව වුවද වැඩම කළ හැක.,සත්තාහකරණයෙන් නැති ව වුව ද වැඩම කළ හැක.
+train_transcripts_corrected.csv,33324,openslr,spelling_normalization,තත්වයන් -> තත්ත්වයන්,ආනයනික කිරිපිටි සම්බන්ධයෙන් දැනට පැන නැඟී ඇති ගැටළු සහගත තත්වයන්,ආනයනික කිරිපිටි සම්බන්ධයෙන් දැනට පැන නැඟී ඇති ගැටළු සහගත තත්වයන්,ආනයනික කිරිපිටි සම්බන්ධයෙන් දැනට පැන නැඟී ඇති ගැටළු සහගත තත්ත්වයන්
+train_transcripts_corrected.csv,33365,openslr,particle_spacing,නොවේද? -> නො වේ ද?,ඉහළට නැගීමේ තණ්හාව නොවේද?,ඉහළට නැගීමේ තණ්හාව නොවේද?,ඉහළට නැගීමේ තණ්හාව නො වේ ද?
+train_transcripts_corrected.csv,33546,openslr,particle_spacing,වුවද -> වුව ද,එසේ වුවද ඇමරිකාවට පක්ෂපාති කැරලිකරුවෝ,එසේ වුවද ඇමරිකාවට පක්ෂපාති කැරලිකරුවෝ,එසේ වුව ද ඇමරිකාවට පක්ෂපාති කැරලිකරුවෝ
+train_transcripts_corrected.csv,33750,openslr,particle_spacing,වුවද -> වුව ද,සාමාන්‍ය ගොවි නිවසක වුවද,සාමාන්‍ය ගොවි නිවසක වුවද,සාමාන්‍ය ගොවි නිවසක වුව ද
+train_transcripts_corrected.csv,34032,openslr,particle_spacing,කොහෙද -> කොහෙ ද,පිස්සු හැදිලා ද කොහෙද මෙයාට,පිස්සු හැදිලා ද කොහෙද මෙයාට,පිස්සු හැදිලා ද කොහෙ ද මෙයාට
+train_transcripts_corrected.csv,34035,openslr,particle_spacing,ගැනනම් -> ගැන නම්,අර අන්තිමට කියපු දේ ගැනනම්,අර අන්තිමට කියපු දේ ගැනනම්,අර අන්තිමට කියපු දේ ගැන නම්
+train_transcripts_corrected.csv,34181,openslr,particle_spacing,වුවද -> වුව ද,දේවාභරණ සහිත දේව ප්‍රතිමාවක් වුවද,දේවාභරණ සහිත දේව ප්‍රතිමාවක් වුවද,දේවාභරණ සහිත දේව ප්‍රතිමාවක් වුව ද
+train_transcripts_corrected.csv,34598,openslr,spelling_normalization,තත්වයන් -> තත්ත්වයන්,මෙම හිතකර තත්වයන් විශාල ලෙස වෙනස් වී ඇත.,මෙම හිතකර තත්වයන් විශාල ලෙස වෙනස් වී ඇත.,මෙම හිතකර තත්ත්වයන් විශාල ලෙස වෙනස් වී ඇත.
+train_transcripts_corrected.csv,34634,openslr,particle_spacing,වුවද -> වුව ද,තුලා කාර්යබහුල වුවද,තුලා කාර්යබහුල වුවද,තුලා කාර්යබහුල වුව ද
+train_transcripts_corrected.csv,34749,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,මීට එක් හේතුවක් වී තිබෙන්නේ උසාවියට ඉදිරිපත් කළ පසු ගව පට්ටිය බලා ගැනීමට සිදු වී තිබෙන්නේ ද පොලිසියට බැවිනි.,මීට එක් හේතුවක් වී තිබෙන්නේ උසාවියට ඉදිරිපත් කළ පසු ගව පට්ටිය බලා ගැනීමට සිදු වී තිබෙන්නේ ද පොලිසියට බැවිනි.,මීට එක් හේතුවක් වී තිබෙන්නේ උසාවියට ඉදිරිපත් කළ පසු ගව පට්ටිය බලා ගැනීමට සිදු වී තිබෙන්නේ ද පොලීසියට බැවිනි.
+train_transcripts_corrected.csv,35612,openslr,particle_spacing,තිබුණද -> තිබුණ ද,පොත්පත්වල කොතෙක් තිබුණද,පොත්පත්වල කොතෙක් තිබුණද,පොත්පත්වල කොතෙක් තිබුණ ද
+train_transcripts_corrected.csv,35763,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,පොලිසියට පැමිණිල්ලක් දෙකක් කළේ ය,පොලිසියට පැමිණිල්ලක් දෙකක් කළේ ය,පොලීසියට පැමිණිල්ලක් දෙකක් කළේ ය
+train_transcripts_corrected.csv,35930,openslr,spelling_and_particle_spacing,සිදුවුන -> සිදු වුණ,ඒත් ඒක තමන්ගෙන් සිදුවුන අත්වැරැද්දක්,ඒත් ඒක තමන්ගෙන් සිදුවුන අත්වැරැද්දක්,ඒත් ඒක තමන්ගෙන් සිදු වුණ අත්වැරැද්දක්
+train_transcripts_corrected.csv,36060,openslr,particle_spacing,වුවද -> වුව ද,පිරිනිවන් පා තිබීමට වුවද හැකියි,පිරිනිවන් පා තිබීමට වුවද හැකියි,පිරිනිවන් පා තිබීමට වුව ද හැකියි
+train_transcripts_corrected.csv,36074,openslr,spelling_normalization,තත්වයකි. -> තත්ත්වයකි.,සිටීම ඛේදනීය තත්වයකි.,සිටීම ඛේදනීය තත්වයකි.,සිටීම ඛේදනීය තත්ත්වයකි.
+train_transcripts_corrected.csv,36359,openslr,spelling_normalization,තත්වෙට -> තත්ත්වෙට,බැරි වෙන තත්වෙට පත්වේගන එනකොට,බැරි වෙන තත්වෙට පත්වේගන එනකොට,බැරි වෙන තත්ත්වෙට පත්වේගන එනකොට
+train_transcripts_corrected.csv,36717,openslr,missing_space_after_punctuation,"භය,වෛර -> භය, වෛර","එනම් දුක්, රෝග භය,වෛර සෝක","එනම් දුක්, රෝග භය,වෛර සෝක","එනම් දුක්, රෝග භය, වෛර සෝක"
+train_transcripts_corrected.csv,36945,openslr,spelling_normalization,තත්වයේ -> තත්ත්වයේ,ඔවුන්ගේ ආරක්ෂක තත්වයේ ඇති අඩුපාඩු කම්,ඔවුන්ගේ ආරක්ෂක තත්වයේ ඇති අඩුපාඩු කම්,ඔවුන්ගේ ආරක්ෂක තත්ත්වයේ ඇති අඩුපාඩු කම්
+train_transcripts_corrected.csv,37142,openslr,particle_spacing,ගැනනම් -> ගැන නම්,හැබැයි සංචාරකයාට පුංචියට හරි ජාතිවාදී ලේබලයක් ඇලවීම ගැනනම්,හැබැයි සංචාරකයාට පුංචියට හරි ජාතිවාදී ලේබලයක් ඇලවීම ගැනනම්,හැබැයි සංචාරකයාට පුංචියට හරි ජාතිවාදී ලේබලයක් ඇලවීම ගැන නම්
+train_transcripts_corrected.csv,37214,openslr,spelling_normalization,පොලිසියේ -> පොලීසියේ,එම අවස්ථාවේ මාතර පොලිසියේ නිළධාරින් පිරිසක් පැමිණ,එම අවස්ථාවේ මාතර පොලිසියේ නිළධාරින් පිරිසක් පැමිණ,එම අවස්ථාවේ මාතර පොලීසියේ නිළධාරින් පිරිසක් පැමිණ
+train_transcripts_corrected.csv,37450,openslr,spelling_and_particle_spacing,කලානම් -> කළා නම්,ඔයත් සාර්ථක සිත එකඟ කිරීමේ මනෝවිද්‍යාත්මක ක්‍රියාවලියක් අනුගමනය කලානම් ඔයාගේ සිත ආචාර්ය වරයාට වඩා ශක්තිමත් වෙන්න ඉඩ තිබුනා.,ඔයත් සාර්ථක සිත එකඟ කිරීමේ මනෝවිද්‍යාත්මක ක්‍රියාවලියක් අනුගමනය කලානම් ඔයාගේ සිත ආචාර්ය වරයාට වඩා ශක්තිමත් වෙන්න ඉඩ තිබුනා.,ඔයත් සාර්ථක සිත එකඟ කිරීමේ මනෝවිද්‍යාත්මක ක්‍රියාවලියක් අනුගමනය කළා නම් ඔයාගේ සිත ආචාර්ය වරයාට වඩා ශක්තිමත් වෙන්න ඉඩ තිබුනා.
+train_transcripts_corrected.csv,37491,openslr,particle_spacing,හිටියනම් -> හිටිය නම්,උඹටත් හාමිනෙයි පැටියයි ළඟ හිටියනම් එහෙම නොහිතෙයිද?,උඹටත් හාමිනෙයි පැටියයි ළඟ හිටියනම් එහෙම නොහිතෙයිද?,උඹටත් හාමිනෙයි පැටියයි ළඟ හිටිය නම් එහෙම නොහිතෙයිද?
+train_transcripts_corrected.csv,37760,openslr,particle_spacing,එසේනම් -> එසේ නම්,එසේනම් ජනතාව යනු කවරෙක් ද,එසේනම් ජනතාව යනු කවරෙක් ද,එසේ නම් ජනතාව යනු කවරෙක් ද
+train_transcripts_corrected.csv,38123,openslr,particle_spacing,වුවද -> වුව ද,හිත රිදවෙන කියමනක් වුවද,හිත රිදවෙන කියමනක් වුවද,හිත රිදවෙන කියමනක් වුව ද
+train_transcripts_corrected.csv,38277,openslr,particle_spacing,කොහෙද? -> කොහෙ ද?,මුහුදු මට්ටමේ ඉඳන් මීටර් සම්මතය තියෙන්නේ කොහෙද?,මුහුදු මට්ටමේ ඉඳන් මීටර් සම්මතය තියෙන්නේ කොහෙද?,මුහුදු මට්ටමේ ඉඳන් මීටර් සම්මතය තියෙන්නේ කොහෙ ද?
+train_transcripts_corrected.csv,38845,openslr,particle_spacing,එසේනම් -> එසේ නම්,එසේනම් ශාක්‍ය වංශයේ උප්පත්තිය ලබනා,එසේනම් ශාක්‍ය වංශයේ උප්පත්තිය ලබනා,එසේ නම් ශාක්‍ය වංශයේ උප්පත්තිය ලබනා
+train_transcripts_corrected.csv,39504,openslr,particle_spacing,එකනම් -> එක නම්,අනිත් එකනම් හරි පොඩ්ඩක් බලන්නකෝ,අනිත් එකනම් හරි පොඩ්ඩක් බලන්නකෝ,අනිත් එක නම් හරි පොඩ්ඩක් බලන්නකෝ
+train_transcripts_corrected.csv,39608,openslr,particle_spacing,වුවද -> වුව ද,බෞද්ධ නොවන කෙනෙකු වුවද,බෞද්ධ නොවන කෙනෙකු වුවද,බෞද්ධ නොවන කෙනෙකු වුව ද
+train_transcripts_corrected.csv,39869,openslr,particle_spacing,කොහෙද -> කොහෙ ද,නමුත් කොහෙද තියෙන්නේ,නමුත් කොහෙද තියෙන්නේ,නමුත් කොහෙ ද තියෙන්නේ
+train_transcripts_corrected.csv,40314,openslr,particle_spacing,වුවද -> වුව ද,බුදුරජාණන් වහන්සේගේ මෙම දේශන ක්‍රමයේ වුවද,බුදුරජාණන් වහන්සේගේ මෙම දේශන ක්‍රමයේ වුවද,බුදුරජාණන් වහන්සේගේ මෙම දේශන ක්‍රමයේ වුව ද
+train_transcripts_corrected.csv,40803,openslr,particle_spacing,වුවද -> වුව ද,එසේ වුවද කතන්දර බ්ලොගය හරහා,එසේ වුවද කතන්දර බ්ලොගය හරහා,එසේ වුව ද කතන්දර බ්ලොගය හරහා
+train_transcripts_corrected.csv,40841,openslr,spelling_normalization,හැදෙනව. -> හැදෙනවා.,ක්‍රියාකරන ආකාරයට හැදෙනව.,ක්‍රියාකරන ආකාරයට හැදෙනව.,ක්‍රියාකරන ආකාරයට හැදෙනවා.
+train_transcripts_corrected.csv,41385,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,කවුරුවත් පොලිසියට ගියේ නැහැ.,කවුරුවත් පොලිසියට ගියේ නැහැ.,කවුරුවත් පොලීසියට ගියේ නැහැ.
+train_transcripts_corrected.csv,42134,openslr,particle_spacing,කොහෙද? -> කොහෙ ද?,මුහුදු මට්ටමේ ඉඳන් මීටර් සම්මතය තියෙන්නේ කොහෙද?,මුහුදු මට්ටමේ ඉඳන් මීටර් සම්මතය තියෙන්නේ කොහෙද?,මුහුදු මට්ටමේ ඉඳන් මීටර් සම්මතය තියෙන්නේ කොහෙ ද?
+train_transcripts_corrected.csv,42442,openslr,spelling_normalization,තත්වයන් -> තත්ත්වයන්,පරිසර තත්වයන් අනූව එය ස්වංක්‍රීයව ම සුසර වේ.,පරිසර තත්වයන් අනූව එය ස්වංක්‍රීයව ම සුසර වේ.,පරිසර තත්ත්වයන් අනූව එය ස්වංක්‍රීයව ම සුසර වේ.
+train_transcripts_corrected.csv,42524,openslr,missing_space_after_punctuation,"භය,වෛර -> භය, වෛර","එනම් දුක්, රෝග භය,වෛර සෝක","එනම් දුක්, රෝග භය,වෛර සෝක","එනම් දුක්, රෝග භය, වෛර සෝක"
+train_transcripts_corrected.csv,43019,openslr,spelling_and_particle_spacing,බැරිඋන -> බැරි වුණ,එක නවත්වන්න කටවත් බැරිඋන මතක ද මන්දා,එක නවත්වන්න කටවත් බැරිඋන මතක ද මන්දා,එක නවත්වන්න කටවත් බැරි වුණ මතක ද මන්දා
+train_transcripts_corrected.csv,43429,openslr,particle_spacing,වුවද -> වුව ද,බැංකුවලට එපිටින් කවර ක්‍රමයකට රටට ඇතුළු වුවද,බැංකුවලට එපිටින් කවර ක්‍රමයකට රටට ඇතුළු වුවද,බැංකුවලට එපිටින් කවර ක්‍රමයකට රටට ඇතුළු වුව ද
+train_transcripts_corrected.csv,43449,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,පොලිසියට සහ හමුදාවට නම් කර ගන්නට,පොලිසියට සහ හමුදාවට නම් කර ගන්නට,පොලීසියට සහ හමුදාවට නම් කර ගන්නට
+train_transcripts_corrected.csv,43617,openslr,spelling_normalization,පොලිසියෙන් -> පොලීසියෙන්,මෙතනට පොලිසියෙන් පැනලා,මෙතනට පොලිසියෙන් පැනලා,මෙතනට පොලීසියෙන් පැනලා
+train_transcripts_corrected.csv,43929,openslr,particle_spacing,නොවේද? -> නො වේ ද?,ඉතාම මිහිරි හඬින් දේශනා කරනවා නොවේද?,ඉතාම මිහිරි හඬින් දේශනා කරනවා නොවේද?,ඉතාම මිහිරි හඬින් දේශනා කරනවා නො වේ ද?
+train_transcripts_corrected.csv,43930,openslr,particle_spacing,වුවද -> වුව ද,අසාධ්‍ය තත්ත්වයෙන් පසු වුවද,අසාධ්‍ය තත්ත්වයෙන් පසු වුවද,අසාධ්‍ය තත්ත්වයෙන් පසු වුව ද
+train_transcripts_corrected.csv,44037,youtube,particle_spacing,කොහෙද -> කොහෙ ද,ඒ මුදලම වතුරේ. ඊට අමතරව මේක හදන්න මේ building එකට මං හිතන්නේ ඒ කාලේ හැටියට ලක්ශ 35ක් ද කොහෙද වියදම් කරලා තිබුනා.,ඒ මුදලම වතුරේ. ඊට අමතරව මේක හදන්න මේ building එකට මං හිතන්නේ ඒ කාලේ හැටියට ලක්ශ 35ක් ද කොහෙද වියදම් කරලා තිබුනා.,ඒ මුදලම වතුරේ. ඊට අමතරව මේක හදන්න මේ building එකට මං හිතන්නේ ඒ කාලේ හැටියට ලක්ශ 35ක් ද කොහෙ ද වියදම් කරලා තිබුනා.
+train_transcripts_corrected.csv,44341,openslr,spelling_normalization,තත්වයට -> තත්ත්වයට,ඒ තත්වයට මුහුණ දෙන්නගේ මානසිකත්වය,ඒ තත්වයට මුහුණ දෙන්නගේ මානසිකත්වය,ඒ තත්ත්වයට මුහුණ දෙන්නගේ මානසිකත්වය
+train_transcripts_corrected.csv,44486,openslr,spelling_normalization,පොලිසි -> පොලීසි,අපි පොලිසි ගියේ,අපි පොලිසි ගියේ,අපි පොලීසි ගියේ
+train_transcripts_corrected.csv,44529,openslr,spelling_normalization,තත්වයන් -> තත්ත්වයන්,යම් යම් පරිසර තත්වයන්,යම් යම් පරිසර තත්වයන්,යම් යම් පරිසර තත්ත්වයන්
+train_transcripts_corrected.csv,44799,openslr,particle_spacing,කොහෙද -> කොහෙ ද,මම කොහෙද යන වල්බූරුවෙක්ගෙ යූ ටියුබ් රංගනයටත් ගාවනවා,මම කොහෙද යන වල්බූරුවෙක්ගෙ යූ ටියුබ් රංගනයටත් ගාවනවා,මම කොහෙ ද යන වල්බූරුවෙක්ගෙ යූ ටියුබ් රංගනයටත් ගාවනවා
+train_transcripts_corrected.csv,45002,openslr,particle_spacing,කොහෙද -> කොහෙ ද,මේ කථාව මහායාන බුද්ධාගමේ සුත්‍රයක ද කොහෙද දැක්වෙන බව.,මේ කථාව මහායාන බුද්ධාගමේ සුත්‍රයක ද කොහෙද දැක්වෙන බව.,මේ කථාව මහායාන බුද්ධාගමේ සුත්‍රයක ද කොහෙ ද දැක්වෙන බව.
+train_transcripts_corrected.csv,45155,openslr,spelling_and_particle_spacing,හොදකරන්න -> හොඳ කරන්න,මේකාව හොදකරන්න,මේකාව හොදකරන්න,මේකාව හොඳ කරන්න
+train_transcripts_corrected.csv,45259,openslr,particle_spacing,වුවද -> වුව ද,පෘථිවියේ සිට අඟහරු ග්‍රහයා කරා වුවද,පෘථිවියේ සිට අඟහරු ග්‍රහයා කරා වුවද,පෘථිවියේ සිට අඟහරු ග්‍රහයා කරා වුව ද
+train_transcripts_corrected.csv,45377,openslr,spelling_normalization,තත්වයේ -> තත්ත්වයේ,පැවති තත්වයේ,පැවති තත්වයේ,පැවති තත්ත්වයේ
+train_transcripts_corrected.csv,45609,openslr,particle_spacing,එසේනම් -> එසේ නම්,එසේනම් ජනතාව යනු කවරෙක් ද,එසේනම් ජනතාව යනු කවරෙක් ද,එසේ නම් ජනතාව යනු කවරෙක් ද
+train_transcripts_corrected.csv,46247,openslr,particle_spacing,වුවද -> වුව ද,මේ විහාරස්ථානය කාගේ් වුවද,මේ විහාරස්ථානය කාගේ් වුවද,මේ විහාරස්ථානය කාගේ් වුව ද
+train_transcripts_corrected.csv,46377,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,බැරිම තැන මම පොලිසියට ගිහින් කිව්වා,බැරිම තැන මම පොලිසියට ගිහින් කිව්වා,බැරිම තැන මම පොලීසියට ගිහින් කිව්වා
+train_transcripts_corrected.csv,46562,openslr,particle_spacing,එසේනම් -> එසේ නම්,එසේනම් ජනතාව යනු කවරෙක් ද,එසේනම් ජනතාව යනු කවරෙක් ද,එසේ නම් ජනතාව යනු කවරෙක් ද
+train_transcripts_corrected.csv,46624,youtube,particle_spacing,මොනාද -> මොනා ද,එවයින් අපේ day-to-day life එක වෙනස් වෙන දේවල් ඔයා මොනාද දකින්නෙ,එවයින් අපේ day-to-day life එක වෙනස් වෙන දේවල් ඔයා මොනාද දකින්නෙ,එවයින් අපේ day-to-day life එක වෙනස් වෙන දේවල් ඔයා මොනා ද දකින්නෙ
+train_transcripts_corrected.csv,47218,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,මේ අයව පොලිසියට ගෙනියන්න,මේ අයව පොලිසියට ගෙනියන්න,මේ අයව පොලීසියට ගෙනියන්න
+train_transcripts_corrected.csv,47233,openslr,particle_spacing,වුවද -> වුව ද,උපේක්ෂාගේ මීට පෙර විවාහය මවගේ අකමැත්ත උඩ සිදු වුවද,උපේක්ෂාගේ මීට පෙර විවාහය මවගේ අකමැත්ත උඩ සිදු වුවද,උපේක්ෂාගේ මීට පෙර විවාහය මවගේ අකමැත්ත උඩ සිදු වුව ද
+train_transcripts_corrected.csv,47337,openslr,particle_spacing,වුවද -> වුව ද,මේ බයිසිකලයට ජල තලයක් මතින් වුවද,මේ බයිසිකලයට ජල තලයක් මතින් වුවද,මේ බයිසිකලයට ජල තලයක් මතින් වුව ද
+train_transcripts_corrected.csv,47351,openslr,spelling_and_particle_spacing,පැවිදිවුන -> පැවිදි වුණ,උන්වහන්සේ පැවිදිවුන,උන්වහන්සේ පැවිදිවුන,උන්වහන්සේ පැවිදි වුණ
+train_transcripts_corrected.csv,47372,openslr,particle_spacing,"වුවද, -> වුව ද,","පිනට දහමට ඔවුන් කැමති අය වුවද,","පිනට දහමට ඔවුන් කැමති අය වුවද,","පිනට දහමට ඔවුන් කැමති අය වුව ද,"
+train_transcripts_corrected.csv,47433,openslr,particle_spacing,තිබුණද -> තිබුණ ද,යම් ඇල්මක් තිබුණද,යම් ඇල්මක් තිබුණද,යම් ඇල්මක් තිබුණ ද
+train_transcripts_corrected.csv,47442,bizbrains,particle_spacing,මොනාද -> මොනා ද,"ඉතිං ඒක හන්දා, ඔන්න ඔය දේවල් ටික හොඳට මතක තියාගන්න. අර මං කිව්වේ social media handle කරද්දි avoid කරන්න ඕනේ, තමන්ගේ outer appearance එක කොහොමද maintain කරන්නේ, තමන් දේවල් endorse කරද්දි මොනාද කරන්න ඕන. අනිත් එක තමන් දේවල් endorse කරද්දි social media වල මාර පරිස්සම් වෙන්න ඕන.","ඉතිං ඒක හන්දා, ඔන්න ඔය දේවල් ටික හොඳට මතක තියාගන්න. අර මං කිව්වේ social media handle කරද්දි avoid කරන්න ඕනේ, තමන්ගේ outer appearance එක කොහොම ද maintain කරන්නේ, තමන් දේවල් endorse කරද්දි මොනාද කරන්න ඕන. අනිත් එක තමන් දේවල් endorse කරද්දි social media වල මාර පරිස්සම් වෙන්න ඕන.","ඉතිං ඒක හන්දා, ඔන්න ඔය දේවල් ටික හොඳට මතක තියාගන්න. අර මං කිව්වේ social media handle කරද්දි avoid කරන්න ඕනේ, තමන්ගේ outer appearance එක කොහොම ද maintain කරන්නේ, තමන් දේවල් endorse කරද්දි මොනා ද කරන්න ඕන. අනිත් එක තමන් දේවල් endorse කරද්දි social media වල මාර පරිස්සම් වෙන්න ඕන."
+train_transcripts_corrected.csv,47560,openslr,particle_spacing,වුවද -> වුව ද,එය එසේ වුවද අභයභූමියෙහි භාරකරුවන්,එය එසේ වුවද අභයභූමියෙහි භාරකරුවන්,එය එසේ වුව ද අභයභූමියෙහි භාරකරුවන්
+train_transcripts_corrected.csv,47650,openslr,particle_spacing,වුවද -> වුව ද,එක්සත් ජනතා නිදහස් සන්ධානයෙන් ඉදිරිපත් වුවද,එක්සත් ජනතා නිදහස් සන්ධානයෙන් ඉදිරිපත් වුවද,එක්සත් ජනතා නිදහස් සන්ධානයෙන් ඉදිරිපත් වුව ද
+train_transcripts_corrected.csv,47662,bizbrains,particle_spacing,කොහෙද -> කොහෙ ද,"අපිට මතක නෑ අපි ඉන්න town එකේ වුණත් අපිට බැංකුව කොහෙද තියෙන්නේ කියලා මතක නෑ, ටක් ගාල bank එක යන්න ඕනේ නම් අපි map එකේ ගහලා බලනවා location එක කොහේද කියලා එතෙනට් ගියා.","අපිට මතක නෑ අපි ඉන්න town එකේ වුණත් අපිට බැංකුව කොහෙද තියෙන්නේ කියලා මතක නෑ, ටක් ගාල bank එක යන්න ඕනේ නම් අපි map එකේ ගහලා බලනවා location එක කොහේ ද කියලා එතෙනට් ගියා.","අපිට මතක නෑ අපි ඉන්න town එකේ වුණත් අපිට බැංකුව කොහෙ ද තියෙන්නේ කියලා මතක නෑ, ටක් ගාල bank එක යන්න ඕනේ නම් අපි map එකේ ගහලා බලනවා location එක කොහේ ද කියලා එතෙනට් ගියා."
+train_transcripts_corrected.csv,47807,openslr,particle_spacing,"වුවද, -> වුව ද,","බුදු දහමේ නිජ භූමිය ඉන්දියාව වුවද,","බුදු දහමේ නිජ භූමිය ඉන්දියාව වුවද,","බුදු දහමේ නිජ භූමිය ඉන්දියාව වුව ද,"
+train_transcripts_corrected.csv,47835,openslr,particle_spacing,මොනාද -> මොනා ද,හැබැයි පින් කියන්නේ මොනාද කියලා මුලින් ඉගෙන ගන්න.,හැබැයි පින් කියන්නේ මොනාද කියලා මුලින් ඉගෙන ගන්න.,හැබැයි පින් කියන්නේ මොනා ද කියලා මුලින් ඉගෙන ගන්න.
+train_transcripts_corrected.csv,48020,openslr,particle_spacing,වුවද -> වුව ද,එකම ප්‍රවෘත්තියේ වුවද,එකම ප්‍රවෘත්තියේ වුවද,එකම ප්‍රවෘත්තියේ වුව ද
+train_transcripts_corrected.csv,48130,openslr,spelling_and_particle_spacing,කලානම් -> කළා නම්,"""පිය වරු"" කියලා වෙනස් කලානම්","""පිය වරු"" කියලා වෙනස් කලානම්","""පිය වරු"" කියලා වෙනස් කළා නම්"
+train_transcripts_corrected.csv,48283,youtube,spelling_normalization,තත්වයකට -> තත්ත්වයකට,යම්කිසි ගැටලුකාරී තත්වයකට මුහුණ දෙනවා. ජපානය මේ යුද්දෙට අවතීර්ණ වීමත්,යම්කිසි ගැටලුකාරී තත්වයකට මුහුණ දෙනවා. ජපානය මේ යුද්දෙට අවතීර්ණ වීමත්,යම්කිසි ගැටලුකාරී තත්ත්වයකට මුහුණ දෙනවා. ජපානය මේ යුද්දෙට අවතීර්ණ වීමත්
+train_transcripts_corrected.csv,48326,openslr,particle_spacing,හිටියනම් -> හිටිය නම්,හරක් කිරි නොබී ම හිටියනම් ඉවරනේ.,හරක් කිරි නොබී ම හිටියනම් ඉවරනේ.,හරක් කිරි නොබී ම හිටිය නම් ඉවරනේ.
+train_transcripts_corrected.csv,48442,openslr,spelling_and_particle_spacing,පැවිදිවුන -> පැවිදි වුණ,උන්වහන්සේ පැවිදිවුන,උන්වහන්සේ පැවිදිවුන,උන්වහන්සේ පැවිදි වුණ
+train_transcripts_corrected.csv,48471,openslr,particle_spacing,වුවද -> වුව ද,මේ විහාරස්ථානය කාගේ් වුවද,මේ විහාරස්ථානය කාගේ් වුවද,මේ විහාරස්ථානය කාගේ් වුව ද
+train_transcripts_corrected.csv,48951,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,එවැනි තත්වයක් ළඟා කර ගැනීමට,එවැනි තත්වයක් ළඟා කර ගැනීමට,එවැනි තත්ත්වයක් ළඟා කර ගැනීමට
+train_transcripts_corrected.csv,49020,openslr,particle_spacing,වුවද -> වුව ද,විශ්ව විද්‍යාල තව අවුරුදු පහක් වුවද වසා තබන බව,විශ්ව විද්‍යාල තව අවුරුදු පහක් වුවද වසා තබන බව,විශ්ව විද්‍යාල තව අවුරුදු පහක් වුව ද වසා තබන බව
+train_transcripts_corrected.csv,49412,openslr,spelling_and_particle_spacing,උදාවුනා. -> උදා වුණා.,බිම්බිසාර රජතුමාටත් උදාවුනා.,බිම්බිසාර රජතුමාටත් උදාවුනා.,බිම්බිසාර රජතුමාටත් උදා වුණා.
+train_transcripts_corrected.csv,49693,openslr,spelling_normalization,පොලිසියේ -> පොලීසියේ,ඉස්සර වේලාම එතැනට ආපු තංගල්ල පොලිසියේ අය,ඉස්සර වේලාම එතැනට ආපු තංගල්ල පොලිසියේ අය,ඉස්සර වේලාම එතැනට ආපු තංගල්ල පොලීසියේ අය
+train_transcripts_corrected.csv,49720,openslr,spelling_normalization,වහිනව. -> වහිනවා.,අගෝස්තු වලත් අකල් වැහි වහිනව.,අගෝස්තු වලත් අකල් වැහි වහිනව.,අගෝස්තු වලත් අකල් වැහි වහිනවා.
+train_transcripts_corrected.csv,50298,openslr,spelling_and_particle_spacing,හමුවුනාම -> හමු වුණා ම,නමුත් මෑතක දී ඔහු මට හමුවුනාම,නමුත් මෑතක දී ඔහු මට හමුවුනාම,නමුත් මෑතක දී ඔහු මට හමු වුණා ම
+train_transcripts_corrected.csv,50499,openslr,spelling_normalization,වහිනව. -> වහිනවා.,අගෝස්තු වලත් අකල් වැහි වහිනව.,අගෝස්තු වලත් අකල් වැහි වහිනව.,අගෝස්තු වලත් අකල් වැහි වහිනවා.
+train_transcripts_corrected.csv,51410,youtube,particle_spacing,කොහෙද -> කොහෙ ද,රාජපක්ෂ පවුල තාත්තාගෙන් ලොකු තාත්තගෙන් ද කොහෙද රාජපක්ෂගේ තාත්තට ආවා. අයියාගෙන් මල්ලිට ආවා,රාජපක්ෂ පවුල තාත්තාගෙන් ලොකු තාත්තගෙන් ද කොහෙද රාජපක්ෂගේ තාත්තට ආවා. අයියාගෙන් මල්ලිට ආවා,රාජපක්ෂ පවුල තාත්තාගෙන් ලොකු තාත්තගෙන් ද කොහෙ ද රාජපක්ෂගේ තාත්තට ආවා. අයියාගෙන් මල්ලිට ආවා
+train_transcripts_corrected.csv,51486,openslr,spelling_and_particle_spacing,බැරිවුනු -> බැරි වුණු,දිනන්න බැරිවුනු නිසා,දිනන්න බැරිවුනු නිසා,දිනන්න බැරි වුණු නිසා
+train_transcripts_corrected.csv,51585,openslr,particle_spacing,වුවද -> වුව ද,අන්තර්ජාලයේ සම්බන්ධයක් නොමැති වටපිටාවක වුවද,අන්තර්ජාලයේ සම්බන්ධයක් නොමැති වටපිටාවක වුවද,අන්තර්ජාලයේ සම්බන්ධයක් නොමැති වටපිටාවක වුව ද
+train_transcripts_corrected.csv,51640,youtube,spelling_normalization,ලියවුනා. -> ලියවුණා.,ඔන්න code එක ලියවුනා. අපිට මේක මේ run button එක click කරලා run කරලා බලන්න පුළුවන්,ඔන්න code එක ලියවුනා. අපිට මේක මේ run button එක click කරලා run කරලා බලන්න පුළුවන්,ඔන්න code එක ලියවුණා. අපිට මේක මේ run button එක click කරලා run කරලා බලන්න පුළුවන්
+train_transcripts_corrected.csv,51745,openslr,spelling_normalization,වහිනව. -> වහිනවා.,අගෝස්තු වලත් අකල් වැහි වහිනව.,අගෝස්තු වලත් අකල් වැහි වහිනව.,අගෝස්තු වලත් අකල් වැහි වහිනවා.
+train_transcripts_corrected.csv,53109,openslr,particle_spacing,මේකනම් -> මේක නම්,මේකනම් මා ගාව තියෙනවා,මේකනම් මා ගාව තියෙනවා,මේක නම් මා ගාව තියෙනවා
+train_transcripts_corrected.csv,53159,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,එම කලාපයේ හදිසි තත්වයක්,එම කලාපයේ හදිසි තත්වයක්,එම කලාපයේ හදිසි තත්ත්වයක්
+train_transcripts_corrected.csv,53551,openslr,particle_spacing,වුවද -> වුව ද,මෙහි ඇති අගය කොතරම් වුවද,මෙහි ඇති අගය කොතරම් වුවද,මෙහි ඇති අගය කොතරම් වුව ද
+train_transcripts_corrected.csv,53603,openslr,particle_spacing,කොහෙද -> කොහෙ ද,කොහෙද යන්නේ මල්ලේ පොල්.,කොහෙද යන්නේ මල්ලේ පොල්.,කොහෙ ද යන්නේ මල්ලේ පොල්.
+train_transcripts_corrected.csv,53618,openslr,spelling_normalization,තත්වයයි. -> තත්ත්වයයි.,එයින් හටගන්නා රෝග තත්වයයි.,එයින් හටගන්නා රෝග තත්වයයි.,එයින් හටගන්නා රෝග තත්ත්වයයි.
+train_transcripts_corrected.csv,53747,openslr,particle_spacing,වුවද -> වුව ද,ඔබට වැනි මෘදුකාංග සමඟ වුවද,ඔබට වැනි මෘදුකාංග සමඟ වුවද,ඔබට වැනි මෘදුකාංග සමඟ වුව ද
+train_transcripts_corrected.csv,53821,openslr,spelling_and_particle_spacing,කලානම් -> කළා නම්,අපේ එකෙක් හේනක් එළි කලානම්,අපේ එකෙක් හේනක් එළි කලානම්,අපේ එකෙක් හේනක් එළි කළා නම්
+train_transcripts_corrected.csv,54241,openslr,particle_spacing,එසේනම් -> එසේ නම්,එසේනම් එතෑන තියෙන්නේ,එසේනම් එතෑන තියෙන්නේ,එසේ නම් එතෑන තියෙන්නේ
+train_transcripts_corrected.csv,54333,openslr,particle_spacing,නොවේද? -> නො වේ ද?,ඖෂධ ජාවාරම්කරුවන්ට හා හොරුන්ට උඩගෙඩි දීමක් නොවේද?,ඖෂධ ජාවාරම්කරුවන්ට හා හොරුන්ට උඩගෙඩි දීමක් නොවේද?,ඖෂධ ජාවාරම්කරුවන්ට හා හොරුන්ට උඩගෙඩි දීමක් නො වේ ද?
+train_transcripts_corrected.csv,54487,openslr,particle_spacing,මොනාද -> මොනා ද,නත්තලට මොනාද විශේෂ දෙයක් දෙනවද,නත්තලට මොනාද විශේෂ දෙයක් දෙනවා ද,නත්තලට මොනා ද විශේෂ දෙයක් දෙනවා ද
+train_transcripts_corrected.csv,55132,openslr,spelling_normalization,පොලිසියත් -> පොලීසියත්,ගුවන් හමුදාවත් පොලිසියත් එය සොයාගැනීමට උත්සාහ කළද,ගුවන් හමුදාවත් පොලිසියත් එය සොයාගැනීමට උත්සාහ කළද,ගුවන් හමුදාවත් පොලීසියත් එය සොයාගැනීමට උත්සාහ කළද
+train_transcripts_corrected.csv,55234,openslr,particle_spacing,වුවද -> වුව ද,තමාගේ ජීවිතයට වුවද හොඳ තත්ත්වයකි.,තමාගේ ජීවිතයට වුවද හොඳ තත්ත්වයකි.,තමාගේ ජීවිතයට වුව ද හොඳ තත්ත්වයකි.
+train_transcripts_corrected.csv,56002,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,ඔය වගේ තත්වයක් නෙවෙයි,ඔය වගේ තත්වයක් නෙවෙයි,ඔය වගේ තත්ත්වයක් නෙවෙයි
+train_transcripts_corrected.csv,56087,openslr,spelling_normalization,තත්වෙ -> තත්ත්වෙ,දෙවනි පරම්පරාවෙ තත්වෙ,දෙවනි පරම්පරාවෙ තත්වෙ,දෙවනි පරම්පරාවෙ තත්ත්වෙ
+train_transcripts_corrected.csv,56184,openslr,particle_spacing,මේකනම් -> මේක නම්,මේකනම් සහතික ඇත්ත,මේකනම් සහතික ඇත්ත,මේක නම් සහතික ඇත්ත
+train_transcripts_corrected.csv,56297,openslr,spelling_normalization,පොලිසි -> පොලීසි,අපි පොලිසි ගියේ,අපි පොලිසි ගියේ,අපි පොලීසි ගියේ
+train_transcripts_corrected.csv,56325,openslr,particle_spacing,වුවද -> වුව ද,නමුත් මතුපිට එසේ වුවද,නමුත් මතුපිට එසේ වුවද,නමුත් මතුපිට එසේ වුව ද
+train_transcripts_corrected.csv,56556,openslr,particle_spacing,එකනම් -> එක නම්,ස්වාමි පුරුෂය කියන එකනම් ඉතින්,ස්වාමි පුරුෂය කියන එකනම් ඉතින්,ස්වාමි පුරුෂය කියන එක නම් ඉතින්
+train_transcripts_corrected.csv,56829,openslr,spelling_normalization,කියවුනා. -> කියවුණා.,කතන්දර එහෙම ගොඩක් කියවුනා.,කතන්දර එහෙම ගොඩක් කියවුනා.,කතන්දර එහෙම ගොඩක් කියවුණා.
+train_transcripts_corrected.csv,57170,openslr,spelling_normalization,හැදෙනව. -> හැදෙනවා.,ක්‍රියාකරන ආකාරයට හැදෙනව.,ක්‍රියාකරන ආකාරයට හැදෙනව.,ක්‍රියාකරන ආකාරයට හැදෙනවා.
+train_transcripts_corrected.csv,57267,openslr,particle_spacing,කොහෙද. -> කොහෙ ද.,හදපු එකක් ද කොහෙද.,හදපු එකක් ද කොහෙද.,හදපු එකක් ද කොහෙ ද.
+train_transcripts_corrected.csv,57460,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,කියන්න ඕනේ මාතර පොලිසියට,කියන්න ඕනේ මාතර පොලිසියට,කියන්න ඕනේ මාතර පොලීසියට
+train_transcripts_corrected.csv,57510,openslr,spelling_normalization,කියවුනා. -> කියවුණා.,කතන්දර එහෙම ගොඩක් කියවුනා.,කතන්දර එහෙම ගොඩක් කියවුනා.,කතන්දර එහෙම ගොඩක් කියවුණා.
+train_transcripts_corrected.csv,57748,openslr,particle_spacing,වුවද -> වුව ද,තුලා කාර්යබහුල වුවද,තුලා කාර්යබහුල වුවද,තුලා කාර්යබහුල වුව ද
+train_transcripts_corrected.csv,58461,openslr,spelling_and_particle_spacing,විරුද්ධවුනා. -> විරුද්ධ වුණා.,මේ යහපත් කාර්යට විරුද්ධවුනා.,මේ යහපත් කාර්යට විරුද්ධවුනා.,මේ යහපත් කාර්යට විරුද්ධ වුණා.
+train_transcripts_corrected.csv,58476,openslr,particle_spacing,කොහෙද -> කොහෙ ද,කොහෙද වගේ මතක,කොහෙද වගේ මතක,කොහෙ ද වගේ මතක
+train_transcripts_corrected.csv,58546,openslr,spelling_normalization,පොලිසියේ -> පොලීසියේ,බුදු අම්මෝ අයියා පොලිසියේ ද පෝස්ටර් ගලවන්නේ?,බුදු අම්මෝ අයියා පොලිසියේ ද පෝස්ටර් ගලවන්නේ?,බුදු අම්මෝ අයියා පොලීසියේ ද පෝස්ටර් ගලවන්නේ?
+train_transcripts_corrected.csv,58629,openslr,particle_spacing,නොවේද? -> නො වේ ද?,ඊට සවන් දී ම ඇත්තට ම ආශ්චර්යයක් නොවේද?,ඊට සවන් දී ම ඇත්තට ම ආශ්චර්යයක් නොවේද?,ඊට සවන් දී ම ඇත්තට ම ආශ්චර්යයක් නො වේ ද?
+train_transcripts_corrected.csv,58804,openslr,particle_spacing,කොහෙද -> කොහෙ ද,'ඔබ නොදුටු ලොවක්' ද කොහෙද,'ඔබ නොදුටු ලොවක්' ද කොහෙද,'ඔබ නොදුටු ලොවක්' ද කොහෙ ද
+train_transcripts_corrected.csv,59140,openslr,particle_spacing,වුවද -> වුව ද,ඔහු කළ සුළු අකුසල කර්මයක් වුවද බලපෑ හැකිය.,ඔහු කළ සුළු අකුසල කර්මයක් වුවද බලපෑ හැකි ය.,ඔහු කළ සුළු අකුසල කර්මයක් වුව ද බලපෑ හැකි ය.
+train_transcripts_corrected.csv,59191,openslr,particle_spacing,එකනම් -> එක නම්,අන්න එකනම් පිළිකුලෙන් හෙළා දකිනවා,අන්න එකනම් පිළිකුලෙන් හෙළා දකිනවා,අන්න එක නම් පිළිකුලෙන් හෙළා දකිනවා
+train_transcripts_corrected.csv,59215,openslr,spelling_normalization,තත්වයයි. -> තත්ත්වයයි.,එයින් හටගන්නා රෝග තත්වයයි.,එයින් හටගන්නා රෝග තත්වයයි.,එයින් හටගන්නා රෝග තත්ත්වයයි.
+train_transcripts_corrected.csv,59897,openslr,particle_spacing,නොවේද? -> නො වේ ද?,ඒකාධිපති මානසිකත්වය නිරූපණය කිරීමක් නොවේද?,ඒකාධිපති මානසිකත්වය නිරූපණය කිරීමක් නොවේද?,ඒකාධිපති මානසිකත්වය නිරූපණය කිරීමක් නො වේ ද?
+train_transcripts_corrected.csv,59991,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,එවැනි තත්වයක් තිබෙන බව පිළිගන්නා,එවැනි තත්වයක් තිබෙන බව පිළිගන්නා,එවැනි තත්ත්වයක් තිබෙන බව පිළිගන්නා
+train_transcripts_corrected.csv,60129,openslr,spelling_normalization,ඇලවුනොත් -> ඇලවුණොත්,බිම ඇලවුනොත් විතරයි,බිම ඇලවුනොත් විතරයි,බිම ඇලවුණොත් විතරයි
+train_transcripts_corrected.csv,60214,openslr,spelling_and_particle_spacing,බැරිවුන -> බැරි වුණ,ග්‍රේසන් අයිති කරගන්න බැරිවුන නිසා,ග්‍රේසන් අයිති කරගන්න බැරිවුන නිසා,ග්‍රේසන් අයිති කරගන්න බැරි වුණ නිසා
+train_transcripts_corrected.csv,60334,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,කියන්න ඕනේ මාතර පොලිසියට,කියන්න ඕනේ මාතර පොලිසියට,කියන්න ඕනේ මාතර පොලීසියට
+train_transcripts_corrected.csv,60612,openslr,particle_spacing,නොවේද? -> නො වේ ද?,ඉහළට නැගීමේ තණ්හාව නොවේද?,ඉහළට නැගීමේ තණ්හාව නොවේද?,ඉහළට නැගීමේ තණ්හාව නො වේ ද?
+train_transcripts_corrected.csv,61121,openslr,spelling_and_particle_spacing,හොදකරන්න -> හොඳ කරන්න,මේකාව හොදකරන්න,මේකාව හොදකරන්න,මේකාව හොඳ කරන්න
+train_transcripts_corrected.csv,61687,openslr,spelling_normalization,අඬනව -> අඬනවා,අම්මෝ මම අඬනව ද කියලා,අම්මෝ මම අඬනව ද කියලා,අම්මෝ මම අඬනවා ද කියලා
+train_transcripts_corrected.csv,61737,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,එය ඉතා කණගාටුදායක තත්වයක්,එය ඉතා කණගාටුදායක තත්වයක්,එය ඉතා කණගාටුදායක තත්ත්වයක්
+train_transcripts_corrected.csv,61840,openslr,spelling_normalization,තත්වෙට -> තත්ත්වෙට,බැරි වෙන තත්වෙට පත්වේගන එනකොට,බැරි වෙන තත්වෙට පත්වේගන එනකොට,බැරි වෙන තත්ත්වෙට පත්වේගන එනකොට
+train_transcripts_corrected.csv,62054,openslr,particle_spacing,නොවේද? -> නො වේ ද?,ඊට සවන් දී ම ඇත්තට ම ආශ්චර්යයක් නොවේද?,ඊට සවන් දී ම ඇත්තට ම ආශ්චර්යයක් නොවේද?,ඊට සවන් දී ම ඇත්තට ම ආශ්චර්යයක් නො වේ ද?
+train_transcripts_corrected.csv,62175,linga,particle_spacing,වුවද -> වුව ද,උපේක්ෂාගේ මීට පෙර විවාහය මවගේ අකමැත්ත උඩ සිදුවුවද,උපේක්ෂාගේ මීට පෙර විවාහය මවගේ අකමැත්ත උඩ සිදු වුවද,උපේක්ෂාගේ මීට පෙර විවාහය මවගේ අකමැත්ත උඩ සිදු වුව ද
+train_transcripts_corrected.csv,62361,bizbrains,spelling_normalization,තත්වයයි -> තත්ත්වයයි,"එතකොට ඔය EPF එක, ETF එක හදුන්වල දීපු කාලේ තිබිච්ච ආර්ථික තත්වයයි ඒ දේවල් නෙවෙ ලංකාවේ දැන් තියෙන්නේ. දැන් අපි generation ගාණක් පහු කරලා. එතකොට EPF, ETF එක විතරක් මදි.","එතකොට ඔය EPF එක, ETF එක හදුන්වල දීපු කාලේ තිබිච්ච ආර්ථික තත්වයයි ඒ දේවල් නෙවෙ ලංකාවේ දැන් තියෙන්නේ. දැන් අපි generation ගාණක් පහු කරලා. එතකොට EPF, ETF එක විතරක් මදි.","එතකොට ඔය EPF එක, ETF එක හදුන්වල දීපු කාලේ තිබිච්ච ආර්ථික තත්ත්වයයි ඒ දේවල් නෙවෙ ලංකාවේ දැන් තියෙන්නේ. දැන් අපි generation ගාණක් පහු කරලා. එතකොට EPF, ETF එක විතරක් මදි."
+train_transcripts_corrected.csv,62639,openslr,particle_spacing,කොහෙද. -> කොහෙ ද.,මුවන්පැලැස්ස ගියා ද කොහෙද.,මුවන්පැලැස්ස ගියා ද කොහෙද.,මුවන්පැලැස්ස ගියා ද කොහෙ ද.
+train_transcripts_corrected.csv,62655,openslr,spelling_normalization,පොලිසියෙන් -> පොලීසියෙන්,පොලිසියෙන් බේරගන්න තිබුණා නේ?,පොලිසියෙන් බේරගන්න තිබුණා නේ?,පොලීසියෙන් බේරගන්න තිබුණා නේ?
+train_transcripts_corrected.csv,62894,openslr,particle_spacing,නොවේද? -> නො වේ ද?,තවමත් මුදා නොගත් ප්‍රදේශයක් බවය නොවේද?,තවමත් මුදා නොගත් ප්‍රදේශයක් බව ය නොවේද?,තවමත් මුදා නොගත් ප්‍රදේශයක් බව ය නො වේ ද?
+train_transcripts_corrected.csv,63521,youtube,spelling_normalization,තත්වයක් -> තත්ත්වයක්,ඩඩ්ලි සේනානායක මැතිතුමා සර් ජෝන් කොතලාවල මැතිතුමාත් අතර අග්‍රාමාත්‍ය තනතුර පිළිබඳ උණුසුම් තත්වයක්,ඩඩ්ලි සේනානායක මැතිතුමා සර් ජෝන් කොතලාවල මැතිතුමාත් අතර අග්‍රාමාත්‍ය තනතුර පිළිබඳ උණුසුම් තත්වයක්,ඩඩ්ලි සේනානායක මැතිතුමා සර් ජෝන් කොතලාවල මැතිතුමාත් අතර අග්‍රාමාත්‍ය තනතුර පිළිබඳ උණුසුම් තත්ත්වයක්
+train_transcripts_corrected.csv,63991,openslr,spelling_normalization,පොලිසියේ -> පොලීසියේ,ඉස්සර වේලාම එතැනට ආපු තංගල්ල පොලිසියේ අය,ඉස්සර වේලාම එතැනට ආපු තංගල්ල පොලිසියේ අය,ඉස්සර වේලාම එතැනට ආපු තංගල්ල පොලීසියේ අය
+train_transcripts_corrected.csv,64063,openslr,spelling_normalization,පොලිසියේ -> පොලීසියේ,හිඟුරක්ගොඩ පොලිසියේ රථවාහන අංශයේ,හිඟුරක්ගොඩ පොලිසියේ රථවාහන අංශයේ,හිඟුරක්ගොඩ පොලීසියේ රථවාහන අංශයේ
+train_transcripts_corrected.csv,64098,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,පොලිසියට පැමිණිලි කරලා තිබුණා.,පොලිසියට පැමිණිලි කරලා තිබුණා.,පොලීසියට පැමිණිලි කරලා තිබුණා.
+train_transcripts_corrected.csv,64297,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,පොලිසියට අල්ලල දෙන්නෙත් නෑ.,පොලිසියට අල්ලල දෙන්නෙත් නෑ.,පොලීසියට අල්ලල දෙන්නෙත් නෑ.
+train_transcripts_corrected.csv,64637,bizbrains,missing_space_after_punctuation,"මත,ඔයා -> මත, ඔයා","Digital media සම්බන්ධවත් ඔයාට strategy එකක් තියෙන්න ඕන කියලා,මොකද ඊළග අවුරුදු දහයේ business එකක් make or break වෙන එක determine වෙන්නේ තීරණය වෙන්නේ digital media මත. digital පැත්තේ ඔයා කොයි visibility එක create කිරීම මත,ඔයා කොච්චර පේන්න ඉන්නවද customer ට කියන එක මත තමයි.","Digital media සම්බන්ධවත් ඔයාට strategy එකක් තියෙන්න ඕන කියලා, මොකද ඊළග අවුරුදු දහයේ business එකක් make or break වෙන එක determine වෙන්නේ තීරණය වෙන්නේ digital media මත. digital පැත්තේ ඔයා කොයි visibility එක create කිරීම මත,ඔයා කොච්චර පේන්න ඉන්නවා ද customer ට කියන එක මත තමයි.","Digital media සම්බන්ධවත් ඔයාට strategy එකක් තියෙන්න ඕන කියලා, මොකද ඊළග අවුරුදු දහයේ business එකක් make or break වෙන එක determine වෙන්නේ තීරණය වෙන්නේ digital media මත. digital පැත්තේ ඔයා කොයි visibility එක create කිරීම මත, ඔයා කොච්චර පේන්න ඉන්නවා ද customer ට කියන එක මත තමයි."
+train_transcripts_corrected.csv,64854,openslr,spelling_and_particle_spacing,තනිවුන -> තනි වුණ,තනිවුන ගම්මානයක,තනිවුන ගම්මානයක,තනි වුණ ගම්මානයක
+train_transcripts_corrected.csv,64892,openslr,spelling_normalization,ඉල්ලනව. -> ඉල්ලනවා.,සමාව ඉල්ලනව.,සමාව ඉල්ලනව.,සමාව ඉල්ලනවා.
+train_transcripts_corrected.csv,65441,openslr,spelling_normalization,තත්වයක -> තත්ත්වයක,අද දිය බුබුළක් වන් අස්ථීර තත්වයක,අද දිය බුබුළක් වන් අස්ථීර තත්වයක,අද දිය බුබුළක් වන් අස්ථීර තත්ත්වයක
+train_transcripts_corrected.csv,65630,openslr,particle_spacing,කොහෙද -> කොහෙ ද,ඔය දවස්වල කොහෙද,ඔය දවස්වල කොහෙද,ඔය දවස්වල කොහෙ ද
+train_transcripts_corrected.csv,65709,openslr,spelling_and_particle_spacing,බැරිවුනා. -> බැරි වුණා.,ඒ අදහසේ ඉන්න බැරිවුනා.,ඒ අදහසේ ඉන්න බැරිවුනා.,ඒ අදහසේ ඉන්න බැරි වුණා.
+train_transcripts_corrected.csv,65781,openslr,spelling_normalization,තත්වයන් -> තත්ත්වයන්,මෙම හිතකර තත්වයන් විශාල ලෙස වෙනස් වී ඇත.,මෙම හිතකර තත්වයන් විශාල ලෙස වෙනස් වී ඇත.,මෙම හිතකර තත්ත්වයන් විශාල ලෙස වෙනස් වී ඇත.
+train_transcripts_corrected.csv,65823,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,පොලිසියට පැමිණිලි කරලා තිබුණා.,පොලිසියට පැමිණිලි කරලා තිබුණා.,පොලීසියට පැමිණිලි කරලා තිබුණා.
+train_transcripts_corrected.csv,65955,openslr,particle_spacing,වුවද -> වුව ද,එය කොතරම් දුෂ්කර වුවද,එය කොතරම් දුෂ්කර වුවද,එය කොතරම් දුෂ්කර වුව ද
+train_transcripts_corrected.csv,66135,openslr,particle_spacing,තිබුණද -> තිබුණ ද,මෙකල ජංගම දුරකතන තිබුණද මේ ප්‍රදේශය ඉන් ආවරණය නොවීය.,මෙකල ජංගම දුරකතන තිබුණද මේ ප්‍රදේශය ඉන් ආවරණය නොවී ය.,මෙකල ජංගම දුරකතන තිබුණ ද මේ ප්‍රදේශය ඉන් ආවරණය නොවී ය.
+train_transcripts_corrected.csv,66336,openslr,particle_spacing,වුවද -> වුව ද,තුලා කාර්යබහුල වුවද,තුලා කාර්යබහුල වුවද,තුලා කාර්යබහුල වුව ද
+train_transcripts_corrected.csv,66686,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,එහි දී දෙපා්ර්ශවය අතර ගැටුම්කාරී තත්වයක් හටගැනිණ,එහි දී දෙපා්ර්ශවය අතර ගැටුම්කාරී තත්වයක් හටගැනිණ,එහි දී දෙපා්ර්ශවය අතර ගැටුම්කාරී තත්ත්වයක් හටගැනිණ
+train_transcripts_corrected.csv,66703,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,එවැනි තත්වයක් යටතේ තමන්ට තිබෙන,එවැනි තත්වයක් යටතේ තමන්ට තිබෙන,එවැනි තත්ත්වයක් යටතේ තමන්ට තිබෙන
+train_transcripts_corrected.csv,66933,openslr,spelling_normalization,තත්වයන්ට -> තත්ත්වයන්ට,එම පරස්පර විරෝධී තත්වයන්ට,එම පරස්පර විරෝධී තත්වයන්ට,එම පරස්පර විරෝධී තත්ත්වයන්ට
+train_transcripts_corrected.csv,66976,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,එහෙම වෙද්දිත් මේ වගේ තත්වයක් උදාවුනේනම් මේ හැමෝගෙම වරදින් කියලයි පේන්නේ.,එහෙම වෙද්දිත් මේ වගේ තත්වයක් උදාවුනේනම් මේ හැමෝගෙම වරදින් කියලයි පේන්නේ.,එහෙම වෙද්දිත් මේ වගේ තත්ත්වයක් උදාවුනේනම් මේ හැමෝගෙම වරදින් කියලයි පේන්නේ.
+train_transcripts_corrected.csv,66992,openslr,spelling_normalization,තත්වයකි -> තත්ත්වයකි,මෙය මීටත් වඩා භයානක තත්වයකි,මෙය මීටත් වඩා භයානක තත්වයකි,මෙය මීටත් වඩා භයානක තත්ත්වයකි
+train_transcripts_corrected.csv,67159,openslr,particle_spacing,වුවද -> වුව ද,එසේ වුවද ඇමෙරිකාව පැන වූ ආර්ථික තහනම,එසේ වුවද ඇමෙරිකාව පැන වූ ආර්ථික තහනම,එසේ වුව ද ඇමෙරිකාව පැන වූ ආර්ථික තහනම
+train_transcripts_corrected.csv,67765,openslr,particle_spacing,වුවද -> වුව ද,තැන්පත් ධනය වර්ධනය කරගත හැකි වුවද,තැන්පත් ධනය වර්ධනය කරගත හැකි වුවද,තැන්පත් ධනය වර්ධනය කරගත හැකි වුව ද
+train_transcripts_corrected.csv,67974,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,ලෝක යුධ ඉතිහාසයේ සුවිශේෂ තත්වයක්,ලෝක යුධ ඉතිහාසයේ සුවිශේෂ තත්වයක්,ලෝක යුධ ඉතිහාසයේ සුවිශේෂ තත්ත්වයක්
+train_transcripts_corrected.csv,67991,youtube,particle_spacing,කොහෙද -> කොහෙ ද,උනන්දු වෙන්න. මේ ළඟදිත් මට ඊයේ ද කොහෙද අහන්න හමු උනා ලොකු data breach එකක් වෙලා කියලා,උනන්දු වෙන්න. මේ ළඟදිත් මට ඊයේ ද කොහෙද අහන්න හමු වුණා ලොකු data breach එකක් වෙලා කියලා,උනන්දු වෙන්න. මේ ළඟදිත් මට ඊයේ ද කොහෙ ද අහන්න හමු වුණා ලොකු data breach එකක් වෙලා කියලා
+train_transcripts_corrected.csv,68162,openslr,particle_spacing,මේකනම් -> මේක නම්,මේකනම් අනිවා බලන්න ඕන,මේකනම් අනිවා බලන්න ඕන,මේක නම් අනිවා බලන්න ඕන
+train_transcripts_corrected.csv,68165,openslr,particle_spacing,නොවේද? -> නො වේ ද?,හැකිතාක් විසිතුරු වස්ත්‍රයෙන් සැරසෙන්නට නොවේද?,හැකිතාක් විසිතුරු වස්ත්‍රයෙන් සැරසෙන්නට නොවේද?,හැකිතාක් විසිතුරු වස්ත්‍රයෙන් සැරසෙන්නට නො වේ ද?
+train_transcripts_corrected.csv,68319,openslr,spelling_and_particle_spacing,කලානම් -> කළා නම්,සම්පුර්ණ රාජාවලිය ම සැකෙවින් ඉදිරිපත් කලානම්,සම්පුර්ණ රාජාවලිය ම සැකෙවින් ඉදිරිපත් කලානම්,සම්පුර්ණ රාජාවලිය ම සැකෙවින් ඉදිරිපත් කළා නම්
+train_transcripts_corrected.csv,68976,openslr,spelling_normalization,පොලිසියත් -> පොලීසියත්,අම්මපා අපෙ පොලිසියත් නිකං බලං ඉදී.,අම්මපා අපෙ පොලිසියත් නිකං බලං ඉදී.,අම්මපා අපෙ පොලීසියත් නිකං බලං ඉදී.
+train_transcripts_corrected.csv,69258,openslr,spelling_normalization,පොලිසියෙන් -> පොලීසියෙන්,පොලිසියෙන් හැංගිලා ඉන්න.,පොලිසියෙන් හැංගිලා ඉන්න.,පොලීසියෙන් හැංගිලා ඉන්න.
+train_transcripts_corrected.csv,69433,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,උණුසුම් තත්වයක් හට ගැනිණි,උණුසුම් තත්වයක් හට ගැනිණි,උණුසුම් තත්ත්වයක් හට ගැනිණි
+train_transcripts_corrected.csv,69506,openslr,spelling_normalization,තත්වයකට -> තත්ත්වයකට,අවාසනාවන්ත තත්වයකට ඇද වටුනේ.,අවාසනාවන්ත තත්වයකට ඇද වටුනේ.,අවාසනාවන්ත තත්ත්වයකට ඇද වටුනේ.
+train_transcripts_corrected.csv,69743,openslr,particle_spacing,නොවේද? -> නො වේ ද?,මේ ඇත්ත යථාර්ථය මගහරින්නට නොවේද?,මේ ඇත්ත යථාර්ථය මගහරින්නට නොවේද?,මේ ඇත්ත යථාර්ථය මගහරින්නට නො වේ ද?
+train_transcripts_corrected.csv,69822,openslr,spelling_and_particle_spacing,බැරිඋනා -> බැරි වුණා,මට තවම හිත හදාගන්න බැරිඋනා,මට තවම හිත හදාගන්න බැරිඋනා,මට තවම හිත හදාගන්න බැරි වුණා
+train_transcripts_corrected.csv,70014,openslr,spelling_and_particle_spacing,කඩවුන -> කඩ වුණ,නමුත් ඔවුන්ගේ බලපොරොත්තු කඩවුන නිසා,නමුත් ඔවුන්ගේ බලපොරොත්තු කඩවුන නිසා,නමුත් ඔවුන්ගේ බලපොරොත්තු කඩ වුණ නිසා
+train_transcripts_corrected.csv,70236,youtube,spelling_normalization,තත්වයක් -> තත්ත්වයක්,"කණ්ඩ හතර අසමාන වීමෙදී දැන් අපි අසමමිතික carbon කියලා කියන්න පුළුවන් මේ carbon ට, මේකට අපි අසමමිතික නොවන තත්වයක් තමයි මෙතන නිරූපණය වෙන්නේ.","කණ්ඩ හතර අසමාන වීමෙදී දැන් අපි අසමමිතික carbon කියලා කියන්න පුළුවන් මේ carbon ට, මේකට අපි අසමමිතික නොවන තත්වයක් තමයි මෙතන නිරූපණය වෙන්නේ.","කණ්ඩ හතර අසමාන වීමෙදී දැන් අපි අසමමිතික carbon කියලා කියන්න පුළුවන් මේ carbon ට, මේකට අපි අසමමිතික නොවන තත්ත්වයක් තමයි මෙතන නිරූපණය වෙන්නේ."
+train_transcripts_corrected.csv,70426,openslr,spelling_and_particle_spacing,තනිවුන -> තනි වුණ,තනිවුන ගම්මානයක,තනිවුන ගම්මානයක,තනි වුණ ගම්මානයක
+train_transcripts_corrected.csv,70504,openslr,particle_spacing,තිබුණද -> තිබුණ ද,අද කාලේ නම් වෙනත් පිළිතුරක් දෙන්නට ඉඩ තිබුණද,අද කාලේ නම් වෙනත් පිළිතුරක් දෙන්නට ඉඩ තිබුණද,අද කාලේ නම් වෙනත් පිළිතුරක් දෙන්නට ඉඩ තිබුණ ද
+train_transcripts_corrected.csv,70778,openslr,spelling_normalization,තත්වයන් -> තත්ත්වයන්,මෙම හිතකර තත්වයන් විශාල ලෙස වෙනස් වී ඇත.,මෙම හිතකර තත්වයන් විශාල ලෙස වෙනස් වී ඇත.,මෙම හිතකර තත්ත්වයන් විශාල ලෙස වෙනස් වී ඇත.
+train_transcripts_corrected.csv,70883,openslr,particle_spacing,නොවේද? -> නො වේ ද?,ඉහළට නැගීමේ තණ්හාව නොවේද?,ඉහළට නැගීමේ තණ්හාව නොවේද?,ඉහළට නැගීමේ තණ්හාව නො වේ ද?
+train_transcripts_corrected.csv,70905,openslr,spelling_normalization,තත්වයන්ට -> තත්ත්වයන්ට,එම පරස්පර විරෝධී තත්වයන්ට,එම පරස්පර විරෝධී තත්වයන්ට,එම පරස්පර විරෝධී තත්ත්වයන්ට
+train_transcripts_corrected.csv,71302,openslr,particle_spacing,එසේනම් -> එසේ නම්,ස්වාමිනි එසේනම් මට,ස්වාමිනි එසේනම් මට,ස්වාමිනි එසේ නම් මට
+train_transcripts_corrected.csv,71806,openslr,particle_spacing,කොහෙද -> කොහෙ ද,අපි දෙන්න ම එක කාලෙද කොහෙද,අපි දෙන්න ම එක කාලෙද කොහෙද,අපි දෙන්න ම එක කාලෙද කොහෙ ද
+train_transcripts_corrected.csv,71979,openslr,spelling_normalization,පොලිසියේ -> පොලීසියේ,හිඟුරක්ගොඩ පොලිසියේ රථවාහන අංශයේ,හිඟුරක්ගොඩ පොලිසියේ රථවාහන අංශයේ,හිඟුරක්ගොඩ පොලීසියේ රථවාහන අංශයේ
+train_transcripts_corrected.csv,72054,openslr,particle_spacing,වුවද -> වුව ද,හිත රිදවෙන කියමනක් වුවද,හිත රිදවෙන කියමනක් වුවද,හිත රිදවෙන කියමනක් වුව ද
+train_transcripts_corrected.csv,72157,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,එකිනෙකා අමාරු වේ දාන සහ අනෙකා අමාරු වේ වැටෙන තත්වයක් තමයි,එකිනෙකා අමාරු වේ දාන සහ අනෙකා අමාරු වේ වැටෙන තත්වයක් තමයි,එකිනෙකා අමාරු වේ දාන සහ අනෙකා අමාරු වේ වැටෙන තත්ත්වයක් තමයි
+train_transcripts_corrected.csv,72193,openslr,particle_spacing,ගැනනම් -> ගැන නම්,අම්මා ගැනනම් කියන්න වචන නෑ !,අම්මා ගැනනම් කියන්න වචන නෑ !,අම්මා ගැන නම් කියන්න වචන නෑ !
+train_transcripts_corrected.csv,72299,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,ඊට පසු ඔබ පොලිසියට පැමිණිල්ලක් කළාද?,ඊට පසු ඔබ පොලිසියට පැමිණිල්ලක් කළා ද?,ඊට පසු ඔබ පොලීසියට පැමිණිල්ලක් කළා ද?
+train_transcripts_corrected.csv,72369,openslr,particle_spacing,වුවද -> වුව ද,තැන්පත් ධනය වර්ධනය කරගත හැකි වුවද,තැන්පත් ධනය වර්ධනය කරගත හැකි වුවද,තැන්පත් ධනය වර්ධනය කරගත හැකි වුව ද
+train_transcripts_corrected.csv,72491,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,මේ දෙන්න ම පොලිසියට භාරදුන්නා.,මේ දෙන්න ම පොලිසියට භාරදුන්නා.,මේ දෙන්න ම පොලීසියට භාරදුන්නා.
+train_transcripts_corrected.csv,73049,openslr,particle_spacing,එසේනම් -> එසේ නම්,ස්වාමිනි එසේනම් මට,ස්වාමිනි එසේනම් මට,ස්වාමිනි එසේ නම් මට
+train_transcripts_corrected.csv,73288,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,ඉතා පහත් තත්වයක් මතු ව ඇත,ඉතා පහත් තත්වයක් මතු ව ඇත,ඉතා පහත් තත්ත්වයක් මතු ව ඇත
+train_transcripts_corrected.csv,74104,openslr,particle_spacing,වුවද -> වුව ද,මේ කවර සිතක් වුවද,මේ කවර සිතක් වුවද,මේ කවර සිතක් වුව ද
+train_transcripts_corrected.csv,74119,openslr,particle_spacing,හිටියනම් -> හිටිය නම්,දැනගෙන හිටියනම් හොඳයි නේද,දැනගෙන හිටියනම් හොඳයි නේද,දැනගෙන හිටිය නම් හොඳයි නේද
+train_transcripts_corrected.csv,74231,openslr,particle_spacing,ගැනනම් -> ගැන නම්,අම්මා ගැනනම් කියන්න වචන නෑ !,අම්මා ගැනනම් කියන්න වචන නෑ !,අම්මා ගැන නම් කියන්න වචන නෑ !
+train_transcripts_corrected.csv,74473,openslr,spelling_normalization,පොලිසියේ -> පොලීසියේ,ඇටසැකිල්ල තනි කොටසක් ලෙස ගොඩ ගැනීම පොලිසියේ උත්සාහයයි.,ඇටසැකිල්ල තනි කොටසක් ලෙස ගොඩ ගැනීම පොලිසියේ උත්සාහයයි.,ඇටසැකිල්ල තනි කොටසක් ලෙස ගොඩ ගැනීම පොලීසියේ උත්සාහයයි.
+train_transcripts_corrected.csv,75026,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,එප්පාවල පොලිසියට පැමිණිලි කළා,එප්පාවල පොලිසියට පැමිණිලි කළා,එප්පාවල පොලීසියට පැමිණිලි කළා
+train_transcripts_corrected.csv,75261,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,ඔය වගේ තත්වයක් නෙවෙයි,ඔය වගේ තත්වයක් නෙවෙයි,ඔය වගේ තත්ත්වයක් නෙවෙයි
+train_transcripts_corrected.csv,75703,openslr,particle_spacing,නොවේද? -> නො වේ ද?,ඒ නිසා නොවේද?,ඒ නිසා නොවේද?,ඒ නිසා නො වේ ද?
+train_transcripts_corrected.csv,75748,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,එවැනි තත්වයක් ළඟා කර ගැනීමට,එවැනි තත්වයක් ළඟා කර ගැනීමට,එවැනි තත්ත්වයක් ළඟා කර ගැනීමට
+train_transcripts_corrected.csv,75949,openslr,particle_spacing,එකනම් -> එක නම්,හිනාවෙන එකනම් එච්චර හොඳ නැහැ,හිනාවෙන එකනම් එච්චර හොඳ නැහැ,හිනාවෙන එක නම් එච්චර හොඳ නැහැ
+train_transcripts_corrected.csv,75969,openslr,spelling_and_particle_spacing,සිදුවුන -> සිදු වුණ,ඒත් ඒක තමන්ගෙන් සිදුවුන අත්වැරැද්දක්,ඒත් ඒක තමන්ගෙන් සිදුවුන අත්වැරැද්දක්,ඒත් ඒක තමන්ගෙන් සිදු වුණ අත්වැරැද්දක්
+train_transcripts_corrected.csv,76330,openslr,spelling_normalization,සහොදරයා -> සහෝදරයා,ස්තුතියි කාලිංග සහොදරයා,ස්තුතියි කාලිංග සහොදරයා,ස්තුතියි කාලිංග සහෝදරයා
+train_transcripts_corrected.csv,76409,openslr,spelling_normalization,තත්වයක -> තත්ත්වයක,කොහොම තත්වයක පවතියි ද කියලා,කොහොම තත්වයක පවතියි ද කියලා,කොහොම තත්ත්වයක පවතියි ද කියලා
+train_transcripts_corrected.csv,76453,openslr,spelling_and_particle_spacing,බැරිවුනු -> බැරි වුණු,දිනන්න බැරිවුනු නිසා,දිනන්න බැරිවුනු නිසා,දිනන්න බැරි වුණු නිසා
+train_transcripts_corrected.csv,76517,openslr,particle_spacing,මොනාද -> මොනා ද,මොනාද කරන්න ඕන කියලා,මොනාද කරන්න ඕන කියලා,මොනා ද කරන්න ඕන කියලා
+train_transcripts_corrected.csv,76969,openslr,particle_spacing,නොවේද? -> නො වේ ද?,ඒ නිසා නොවේද?,ඒ නිසා නොවේද?,ඒ නිසා නො වේ ද?
+train_transcripts_corrected.csv,77466,openslr,particle_spacing,එකනම් -> එක නම්,අනිත් එකනම් හරි පොඩ්ඩක් බලන්නකෝ,අනිත් එකනම් හරි පොඩ්ඩක් බලන්නකෝ,අනිත් එක නම් හරි පොඩ්ඩක් බලන්නකෝ
+train_transcripts_corrected.csv,77865,openslr,particle_spacing,වුවද -> වුව ද,ඒක කර වුවද සොයාගන්න පුළුවන්.,ඒක කර වුවද සොයාගන්න පුළුවන්.,ඒක කර වුව ද සොයාගන්න පුළුවන්.
+train_transcripts_corrected.csv,78108,openslr,spelling_and_particle_spacing,උදාවුනා. -> උදා වුණා.,බිම්බිසාර රජතුමාටත් උදාවුනා.,බිම්බිසාර රජතුමාටත් උදාවුනා.,බිම්බිසාර රජතුමාටත් උදා වුණා.
+train_transcripts_corrected.csv,78167,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,ඉතා පහත් තත්වයක් මතු ව ඇත,ඉතා පහත් තත්වයක් මතු ව ඇත,ඉතා පහත් තත්ත්වයක් මතු ව ඇත
+train_transcripts_corrected.csv,78200,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,පොලිසියට අත තියන්නේ නෑ මේ වගේ,පොලිසියට අත තියන්නේ නෑ මේ වගේ,පොලීසියට අත තියන්නේ නෑ මේ වගේ
+train_transcripts_corrected.csv,78352,openslr,particle_spacing,එකනම් -> එක නම්,ඒ අයට ප්‍රශ්නයක් නෑ කියන එකනම්,ඒ අයට ප්‍රශ්නයක් නෑ කියන එකනම්,ඒ අයට ප්‍රශ්නයක් නෑ කියන එක නම්
+train_transcripts_corrected.csv,78386,openslr,spelling_normalization,පොලිසියේ -> පොලීසියේ,පොලිසියේ ප්‍රධාන ඉලක්කය වෙයි,පොලිසියේ ප්‍රධාන ඉලක්කය වෙයි,පොලීසියේ ප්‍රධාන ඉලක්කය වෙයි
+train_transcripts_corrected.csv,78755,openslr,spelling_and_particle_spacing,බිහිවුනු -> බිහි වුණු,ඒ දශක දෙකේ බිහිවුනු,ඒ දශක දෙකේ බිහිවුනු,ඒ දශක දෙකේ බිහි වුණු
+train_transcripts_corrected.csv,78772,youtube,particle_spacing,කොහෙද -> කොහෙ ද,බෝ ටෝක්ස්ද මොකක්ද මං දන්නේ නෑ මං දන්නේ ඒ දෙක විතරද කොහෙද එහෙම තියෙනවනේ ගොඩ technology ලස්සන වෙන්න පාවිච්චි කරන,බෝ ටෝක්ස්ද මොකක් ද මං දන්නේ නෑ මං දන්නේ ඒ දෙක විතර ද කොහෙද එහෙම තියෙනවා නේ ගොඩ technology ලස්සන වෙන්න පාවිච්චි කරන,බෝ ටෝක්ස්ද මොකක් ද මං දන්නේ නෑ මං දන්නේ ඒ දෙක විතර ද කොහෙ ද එහෙම තියෙනවා නේ ගොඩ technology ලස්සන වෙන්න පාවිච්චි කරන
+train_transcripts_corrected.csv,79180,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,පසු ව පොලිසියට හෙළි වී ඇත,පසු ව පොලිසියට හෙළි වී ඇත,පසු ව පොලීසියට හෙළි වී ඇත
+train_transcripts_corrected.csv,79287,openslr,particle_spacing,හිටියනම් -> හිටිය නම්,දැනගෙන හිටියනම් හොඳයි නේද,දැනගෙන හිටියනම් හොඳයි නේද,දැනගෙන හිටිය නම් හොඳයි නේද
+train_transcripts_corrected.csv,79465,openslr,spelling_normalization,තත්වේ -> තත්ත්වේ,ඔය තත්වේ ඇති වෙලා තියෙන්නේ.,ඔය තත්වේ ඇති වෙලා තියෙන්නේ.,ඔය තත්ත්වේ ඇති වෙලා තියෙන්නේ.
+train_transcripts_corrected.csv,79726,openslr,particle_spacing,වුවද -> වුව ද,බෞද්ධ නොවන කෙනෙකු වුවද,බෞද්ධ නොවන කෙනෙකු වුවද,බෞද්ධ නොවන කෙනෙකු වුව ද
+train_transcripts_corrected.csv,79819,openslr,particle_spacing,වුවද -> වුව ද,අසාධ්‍ය තත්ත්වයෙන් පසු වුවද,අසාධ්‍ය තත්ත්වයෙන් පසු වුවද,අසාධ්‍ය තත්ත්වයෙන් පසු වුව ද
+train_transcripts_corrected.csv,80020,openslr,spelling_and_particle_spacing,සිදුවුන -> සිදු වුණ,මේ කථාව පශ්චාත් යුධ අවධියේ සිදුවුන,මේ කථාව පශ්චාත් යුධ අවධියේ සිදුවුන,මේ කථාව පශ්චාත් යුධ අවධියේ සිදු වුණ
+train_transcripts_corrected.csv,80236,openslr,spelling_normalization,නොවුන -> නොවුණ,එසේ නොවුන හොත්,එසේ නොවුන හොත්,එසේ නොවුණ හොත්
+train_transcripts_corrected.csv,80384,openslr,spelling_normalization,පොලිසියේ -> පොලීසියේ,පොලිසියේ වෙනස් වීම් කිහිපයක් වෙලා තියෙනවා,පොලිසියේ වෙනස් වීම් කිහිපයක් වෙලා තියෙනවා,පොලීසියේ වෙනස් වීම් කිහිපයක් වෙලා තියෙනවා
+train_transcripts_corrected.csv,80551,openslr,spelling_normalization,තත්වයකට -> තත්ත්වයකට,උසස් තත්වයකට ගේන්න තිබුණා නේද?,උසස් තත්වයකට ගේන්න තිබුණා නේද?,උසස් තත්ත්වයකට ගේන්න තිබුණා නේද?
+train_transcripts_corrected.csv,80768,openslr,particle_spacing,තිබුණද -> තිබුණ ද,බැසගැනීමක් තිබුණද ඒ ඔක්කෝම,බැසගැනීමක් තිබුණද ඒ ඔක්කෝම,බැසගැනීමක් තිබුණ ද ඒ ඔක්කෝම
+train_transcripts_corrected.csv,81050,openslr,particle_spacing,මොනාද -> මොනා ද,ඒක මොනාද බන්,ඒක මොනාද බන්,ඒක මොනා ද බන්
+train_transcripts_corrected.csv,81283,openslr,spelling_normalization,තත්වෙට -> තත්ත්වෙට,ඔය තත්වෙට දියුණු උණේ,ඔය තත්වෙට දියුණු වුණේ,ඔය තත්ත්වෙට දියුණු වුණේ
+train_transcripts_corrected.csv,81468,openslr,spelling_normalization,සැඟවුන -> සැඟවුණ,හැබැයි මෙවන් සැඟවුන පුරාවිද්‍යා ස්ථාන සොයා යාමේ දී,හැබැයි මෙවන් සැඟවුන පුරාවිද්‍යා ස්ථාන සොයා යාමේ දී,හැබැයි මෙවන් සැඟවුණ පුරාවිද්‍යා ස්ථාන සොයා යාමේ දී
+train_transcripts_corrected.csv,81528,openslr,particle_spacing,කොහෙද -> කොහෙ ද,තිබ්බා නිසා ද කොහෙද,තිබ්බා නිසා ද කොහෙද,තිබ්බා නිසා ද කොහෙ ද
+train_transcripts_corrected.csv,81623,bizbrains,particle_spacing,කොහෙද -> කොහෙ ද,දෙන්න එපා. අට්ටි ගහලා කොහෙද ඕක දැන් තියාගන්නේ.,දෙන්න එපා. අට්ටි ගහලා කොහෙද ඕක දැන් තියාගන්නේ.,දෙන්න එපා. අට්ටි ගහලා කොහෙ ද ඕක දැන් තියාගන්නේ.
+train_transcripts_corrected.csv,81699,openslr,particle_spacing,එකනම් -> එක නම්,කොපි ගහන එකනම් හරි මදි.,කොපි ගහන එකනම් හරි මදි.,කොපි ගහන එක නම් හරි මදි.
+train_transcripts_corrected.csv,81881,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,එප්පාවල පොලිසියට පැමිණිලි කළා,එප්පාවල පොලිසියට පැමිණිලි කළා,එප්පාවල පොලීසියට පැමිණිලි කළා
+train_transcripts_corrected.csv,81941,openslr,particle_spacing,වුවද -> වුව ද,නියමිත පොතක් බලාගෙන වුවද කියවීමෙන්,නියමිත පොතක් බලාගෙන වුවද කියවීමෙන්,නියමිත පොතක් බලාගෙන වුව ද කියවීමෙන්
+train_transcripts_corrected.csv,82221,openslr,spelling_normalization,පොලිසියේ -> පොලීසියේ,පොලිසියේ පැමිණිල්ලක් දැම්මා,පොලිසියේ පැමිණිල්ලක් දැම්මා,පොලීසියේ පැමිණිල්ලක් දැම්මා
+train_transcripts_corrected.csv,82278,bizbrains,spelling_normalization,තත්වයක් -> තත්ත්වයක්,ඒ ඒ brand වලින් brand loyalty එක create කරලා තියෙන්නේ ඒකයි. එතකොට ඔයාට එහෙම තත්වයක් අවශ්‍ය නම් ඔයා හොද හිතන්නකෝ හොද,ඒ ඒ brand වලින් brand loyalty එක create කරලා තියෙන්නේ ඒකයි. එතකොට ඔයාට එහෙම තත්වයක් අවශ්‍ය නම් ඔයා හොඳ හිතන්නකෝ හොඳ,ඒ ඒ brand වලින් brand loyalty එක create කරලා තියෙන්නේ ඒකයි. එතකොට ඔයාට එහෙම තත්ත්වයක් අවශ්‍ය නම් ඔයා හොඳ හිතන්නකෝ හොඳ
+train_transcripts_corrected.csv,82455,openslr,spelling_normalization,පොලිසියේ -> පොලීසියේ,එක රෑකට පාරේ දුවන පොලිසියේ,එක රෑකට පාරේ දුවන පොලිසියේ,එක රෑකට පාරේ දුවන පොලීසියේ
+train_transcripts_corrected.csv,82490,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,අසනීප තත්වයක් නිසා,අසනීප තත්වයක් නිසා,අසනීප තත්ත්වයක් නිසා
+train_transcripts_corrected.csv,82573,openslr,particle_spacing,වුවද -> වුව ද,මෙම අරූප ධර්මයක් වුවද,මෙම අරූප ධර්මයක් වුවද,මෙම අරූප ධර්මයක් වුව ද
+train_transcripts_corrected.csv,82694,openslr,spelling_normalization,තත්වේ -> තත්ත්වේ,ඇත්ත තත්වේ කියලා,ඇත්ත තත්වේ කියලා,ඇත්ත තත්ත්වේ කියලා
+train_transcripts_corrected.csv,82842,openslr,particle_spacing,වුවද -> වුව ද,සැමියාගේ චර්යාවන් වුවද,සැමියාගේ චර්යාවන් වුවද,සැමියාගේ චර්යාවන් වුව ද
+train_transcripts_corrected.csv,82866,openslr,spelling_and_particle_spacing,බැරිවුන -> බැරි වුණ,මුලින් ම මට සමාවෙන්න ඕනේ ගිය සතියේ කොටස ඔයාලට දෙන්න බැරිවුන එකට.,මුලින් ම මට සමාවෙන්න ඕනේ ගිය සතියේ කොටස ඔයාලට දෙන්න බැරිවුන එකට.,මුලින් ම මට සමාවෙන්න ඕනේ ගිය සතියේ කොටස ඔයාලට දෙන්න බැරි වුණ එකට.
+train_transcripts_corrected.csv,83243,openslr,spelling_and_particle_spacing,කලානම් -> කළා නම්,මෙයා කලානම් නානවා,මෙයා කලානම් නානවා,මෙයා කළා නම් නානවා
+train_transcripts_corrected.csv,84504,openslr,particle_spacing,වුවද -> වුව ද,එකම ප්‍රවෘත්තියේ වුවද,එකම ප්‍රවෘත්තියේ වුවද,එකම ප්‍රවෘත්තියේ වුව ද
+train_transcripts_corrected.csv,84524,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,ඔබට තරමක ආබාධිත තත්වයක් ඇති,ඔබට තරමක ආබාධිත තත්වයක් ඇති,ඔබට තරමක ආබාධිත තත්ත්වයක් ඇති
+train_transcripts_corrected.csv,84723,youtube,particle_spacing,මොනාද -> මොනා ද,ඔයාට බලලතැකි මොනවද වෙන්නේ මේ දවස්වල මොකද වෙන්නේ අලුතෙන් ආපු research papers මොනාද එක එක industries වල තත්ත්වය වෙනස් නේ,ඔයාට බලලතැකි මොනවා ද වෙන්නේ මේ දවස්වල මොකද වෙන්නේ අලුතෙන් ආපු research papers මොනාද එක එක industries වල තත්ත්වය වෙනස් නේ,ඔයාට බලලතැකි මොනවා ද වෙන්නේ මේ දවස්වල මොකද වෙන්නේ අලුතෙන් ආපු research papers මොනා ද එක එක industries වල තත්ත්වය වෙනස් නේ
+train_transcripts_corrected.csv,84911,openslr,particle_spacing,වුවද -> වුව ද,මේ අනුව කවදා කොතැන දී ආරම්භ වුවද,මේ අනුව කවදා කොතැන දී ආරම්භ වුවද,මේ අනුව කවදා කොතැන දී ආරම්භ වුව ද
+train_transcripts_corrected.csv,85056,openslr,particle_spacing,වුවද -> වුව ද,එසේ වුවද අන්තර්ජාලය පිළිබඳ ව සැලකීම,එසේ වුවද අන්තර්ජාලය පිළිබඳ ව සැලකීම,එසේ වුව ද අන්තර්ජාලය පිළිබඳ ව සැලකීම
+train_transcripts_corrected.csv,85412,openslr,spelling_and_particle_spacing,සිදුවුන -> සිදු වුණ,මොකද මගේ රැකියාවේ වෙනසක් සිදුවුන නිසා,මොකද මගේ රැකියාවේ වෙනසක් සිදුවුන නිසා,මොකද මගේ රැකියාවේ වෙනසක් සිදු වුණ නිසා
+train_transcripts_corrected.csv,85529,openslr,particle_spacing,නොවේද? -> නො වේ ද?,හැමදා මත්පැන් බීමට හුරු පුරුදු ගැහැනියක් ලෙස නොවේද?,හැමදා මත්පැන් බීමට හුරු පුරුදු ගැහැනියක් ලෙස නොවේද?,හැමදා මත්පැන් බීමට හුරු පුරුදු ගැහැනියක් ලෙස නො වේ ද?
+train_transcripts_corrected.csv,85838,openslr,particle_spacing,වුවද -> වුව ද,සියළු ම කෘති වුවද,සියළු ම කෘති වුවද,සියළු ම කෘති වුව ද
+train_transcripts_corrected.csv,86112,openslr,particle_spacing,එකනම් -> එක නම්,ස්තුතියිවත් නොකියන එකනම්,ස්තුතියිවත් නොකියන එකනම්,ස්තුතියිවත් නොකියන එක නම්
+train_transcripts_corrected.csv,86124,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,අද ළමයෙක් මහණ කරන්න බැරි තත්වයක් තියෙන්නේ,අද ළමයෙක් මහණ කරන්න බැරි තත්වයක් තියෙන්නේ,අද ළමයෙක් මහණ කරන්න බැරි තත්ත්වයක් තියෙන්නේ
+train_transcripts_corrected.csv,86516,openslr,particle_spacing,නොවේද? -> නො වේ ද?,බෞද්ධයන් නොවේද?,බෞද්ධයන් නොවේද?,බෞද්ධයන් නො වේ ද?
+train_transcripts_corrected.csv,86670,openslr,particle_spacing,ගැනනම් -> ගැන නම්,ජාතිවාදෙ ආදේශ කිරීමට දැගලීම ගැනනම්,ජාතිවාදෙ ආදේශ කිරීමට දැගලීම ගැනනම්,ජාතිවාදෙ ආදේශ කිරීමට දැගලීම ගැන නම්
+train_transcripts_corrected.csv,87294,openslr,spelling_normalization,නිපදවුනු -> නිපදවුණු,මෙන්න මෙයා ගැන නිපදවුනු,මෙන්න මෙයා ගැන නිපදවුනු,මෙන්න මෙයා ගැන නිපදවුණු
+train_transcripts_corrected.csv,87311,bizbrains,particle_spacing,මොනාද? -> මොනා ද?,ලංකාවේ මේවා කියලා. මොනාද? සංගීතය කියලා. සංගීතය මොනාහරි සංගීත ධාරාවක ඔයා තමයි ඒකේ ප්‍රධානියා කියන එක ඔයා හදන්න ඕන. එහෙම නැත්නම් ලංකාවේ හිතන්නකෝ කොණ්ඩෙ කපන්නේ ඔයා කියලා. ඒ කොණ්ඩේ කපන එකේ ප්‍රධාන පළවෙනි දෙන්නා තුන්දෙනා අතර ඉන්නවා කියන brand එක හදන්න ඕන. කොහොමද මේ,ලංකාවේ මේවා කියලා. මොනාද? සංගීතය කියලා. සංගීතය මොනාහරි සංගීත ධාරාවක ඔයා තමයි ඒකේ ප්‍රධානියා කියන එක ඔයා හදන්න ඕන. එහෙම නැත්නම් ලංකාවේ හිතන්නකෝ කොණ්ඩෙ කපන්නේ ඔයා කියලා. ඒ කොණ්ඩේ කපන එකේ ප්‍රධාන පළවෙනි දෙන්නා තුන්දෙනා අතර ඉන්නවා කියන brand එක හදන්න ඕන. කොහොම ද මේ,ලංකාවේ මේවා කියලා. මොනා ද? සංගීතය කියලා. සංගීතය මොනාහරි සංගීත ධාරාවක ඔයා තමයි ඒකේ ප්‍රධානියා කියන එක ඔයා හදන්න ඕන. එහෙම නැත්නම් ලංකාවේ හිතන්නකෝ කොණ්ඩෙ කපන්නේ ඔයා කියලා. ඒ කොණ්ඩේ කපන එකේ ප්‍රධාන පළවෙනි දෙන්නා තුන්දෙනා අතර ඉන්නවා කියන brand එක හදන්න ඕන. කොහොම ද මේ
+train_transcripts_corrected.csv,87774,openslr,particle_spacing,වුවද -> වුව ද,බැංකුවලට එපිටින් කවර ක්‍රමයකට රටට ඇතුළු වුවද,බැංකුවලට එපිටින් කවර ක්‍රමයකට රටට ඇතුළු වුවද,බැංකුවලට එපිටින් කවර ක්‍රමයකට රටට ඇතුළු වුව ද
+train_transcripts_corrected.csv,87786,openslr,particle_spacing,වුවද -> වුව ද,ඔබට වැනි මෘදුකාංග සමඟ වුවද,ඔබට වැනි මෘදුකාංග සමඟ වුවද,ඔබට වැනි මෘදුකාංග සමඟ වුව ද
+train_transcripts_corrected.csv,87794,openslr,missing_space_after_punctuation,"ද්වේශ,මෝහාදිය -> ද්වේශ, මෝහාදිය","සිදුකෙරෙන දානය, ලෝභ,ද්වේශ,මෝහාදිය","සිදුකෙරෙන දානය, ලෝභ, ද්වේශ,මෝහාදිය","සිදුකෙරෙන දානය, ලෝභ, ද්වේශ, මෝහාදිය"
+train_transcripts_corrected.csv,87884,openslr,spelling_and_particle_spacing,කලානම් -> කළා නම්,"""පිය වරු"" කියලා වෙනස් කලානම්","""පිය වරු"" කියලා වෙනස් කලානම්","""පිය වරු"" කියලා වෙනස් කළා නම්"
+train_transcripts_corrected.csv,88181,openslr,spelling_normalization,තත්වේ -> තත්ත්වේ,ඒ තත්වේ වෙනස් වෙලා තියනවා,ඒ තත්වේ වෙනස් වෙලා තියනවා,ඒ තත්ත්වේ වෙනස් වෙලා තියනවා
+train_transcripts_corrected.csv,88283,openslr,particle_spacing,වුවද -> වුව ද,ඔහු කළ සුළු අකුසල කර්මයක් වුවද බලපෑ හැකිය.,ඔහු කළ සුළු අකුසල කර්මයක් වුවද බලපෑ හැකි ය.,ඔහු කළ සුළු අකුසල කර්මයක් වුව ද බලපෑ හැකි ය.
+train_transcripts_corrected.csv,88297,openslr,spelling_normalization,පොලිසියේ -> පොලීසියේ,සැකකරු කෑගල්ල පොලිසියේ රඳවාගෙන,සැකකරු කෑගල්ල පොලිසියේ රඳවාගෙන,සැකකරු කෑගල්ල පොලීසියේ රඳවාගෙන
+train_transcripts_corrected.csv,88558,openslr,particle_spacing,තිබුණද -> තිබුණ ද,විසල් භූමියක් තුළ පැතිරී තිබුණද,විසල් භූමියක් තුළ පැතිරී තිබුණද,විසල් භූමියක් තුළ පැතිරී තිබුණ ද
+train_transcripts_corrected.csv,88582,openslr,spelling_normalization,තත්වයන් -> තත්ත්වයන්,යම් යම් පරිසර තත්වයන්,යම් යම් පරිසර තත්වයන්,යම් යම් පරිසර තත්ත්වයන්
+train_transcripts_corrected.csv,88855,openslr,particle_spacing,තිබුණද -> තිබුණ ද,මඟුල තිබුණද නැද්ද කවුද දන්නේ,මඟුල තිබුණද නැද්ද කවුද දන්නේ,මඟුල තිබුණ ද නැද්ද කවුද දන්නේ
+train_transcripts_corrected.csv,88979,openslr,particle_spacing,එසේනම් -> එසේ නම්,ඔබ සහ මම එසේනම්,ඔබ සහ මම එසේනම්,ඔබ සහ මම එසේ නම්
+train_transcripts_corrected.csv,89258,youtube,particle_spacing,හිටියනම් -> හිටිය නම්,මීට වඩා පුළුල් සංවාදයක් හිටියනම් බලයට ආපු දවසේ ඉඳලා සමහරවිට ඔය ඉරණම වෙනස් වෙන්නත් තිබුණා,මීට වඩා පුළුල් සංවාදයක් හිටියනම් බලයට ආපු දවසේ ඉඳලා සමහරවිට ඔය ඉරණම වෙනස් වෙන්නත් තිබුණා,මීට වඩා පුළුල් සංවාදයක් හිටිය නම් බලයට ආපු දවසේ ඉඳලා සමහරවිට ඔය ඉරණම වෙනස් වෙන්නත් තිබුණා
+train_transcripts_corrected.csv,89295,youtube,spelling_normalization,තත්වයන් -> තත්ත්වයන්,එහෙම තිබුණා කාලෙදි මොනවා හරි අයහපත් කාලගුණ තත්වයන් නිසා helicopters වලට යන්න බැරි උනොතින්,එහෙම තිබුණා කාලෙදි මොනවා හරි අයහපත් කාලගුණ තත්වයන් නිසා helicopters වලට යන්න බැරි වුණොතින්,එහෙම තිබුණා කාලෙදි මොනවා හරි අයහපත් කාලගුණ තත්ත්වයන් නිසා helicopters වලට යන්න බැරි වුණොතින්
+train_transcripts_corrected.csv,90240,openslr,particle_spacing,වුවද -> වුව ද,නියමිත පොතක් බලාගෙන වුවද කියවීමෙන්,නියමිත පොතක් බලාගෙන වුවද කියවීමෙන්,නියමිත පොතක් බලාගෙන වුව ද කියවීමෙන්
+train_transcripts_corrected.csv,90336,openslr,spelling_normalization,තත්වයට -> තත්ත්වයට,ඒ තත්වයට පත් කරන,ඒ තත්වයට පත් කරන,ඒ තත්ත්වයට පත් කරන
+train_transcripts_corrected.csv,90672,openslr,spelling_normalization,තත්වයකි. -> තත්ත්වයකි.,සිටීම ඛේදනීය තත්වයකි.,සිටීම ඛේදනීය තත්වයකි.,සිටීම ඛේදනීය තත්ත්වයකි.
+train_transcripts_corrected.csv,91044,openslr,spelling_normalization,තත්වේ -> තත්ත්වේ,තත්වේ වෙනස් ඇති.,තත්වේ වෙනස් ඇති.,තත්ත්වේ වෙනස් ඇති.
+train_transcripts_corrected.csv,91293,openslr,spelling_and_particle_spacing,බැරිඋනා -> බැරි වුණා,මට තවම හිත හදාගන්න බැරිඋනා,මට තවම හිත හදාගන්න බැරිඋනා,මට තවම හිත හදාගන්න බැරි වුණා
+train_transcripts_corrected.csv,91473,openslr,particle_spacing,ගැනනම් -> ගැන නම්,අන්තිමට වෙන දේ ගැනනම්,අන්තිමට වෙන දේ ගැනනම්,අන්තිමට වෙන දේ ගැන නම්
+train_transcripts_corrected.csv,91592,openslr,particle_spacing,තිබුණද -> තිබුණ ද,සමලිංගිකත්වය තිබුණද නැද්ද කියන්න,සමලිංගිකත්වය තිබුණද නැද්ද කියන්න,සමලිංගිකත්වය තිබුණ ද නැද්ද කියන්න
+train_transcripts_corrected.csv,91612,openslr,spelling_and_particle_spacing,කලානම් -> කළා නම්,පරාක්‍රමබාහු ගැනත් පොඩ්ඩක් හරි මතක් කලානම් හොඳයි,පරාක්‍රමබාහු ගැනත් පොඩ්ඩක් හරි මතක් කලානම් හොඳයි,පරාක්‍රමබාහු ගැනත් පොඩ්ඩක් හරි මතක් කළා නම් හොඳයි
+train_transcripts_corrected.csv,91659,youtube,spelling_and_particle_spacing,සීමාවුන -> සීමා වුණ,වඩාත් නිවැරදි උත්තර generate කරවන එක අපි මීට කලින් videos වලදිත් කතා කරලා තියෙනවා language model එකක් පුහුණු කරලා තියෙන්නේ නිශ්චිත කාල සීමාවකට සීමාවුන දත්ත ගබඩාවක් මත වැඩ කරන්න ඉතිං,වඩාත් නිවැරදි උත්තර generate කරවන එක අපි මීට කලින් videos වලදිත් කතා කරලා තියෙනවා language model එකක් පුහුණු කරලා තියෙන්නේ නිශ්චිත කාල සීමාවකට සීමාවුන දත්ත ගබඩාවක් මත වැඩ කරන්න ඉතිං,වඩාත් නිවැරදි උත්තර generate කරවන එක අපි මීට කලින් videos වලදිත් කතා කරලා තියෙනවා language model එකක් පුහුණු කරලා තියෙන්නේ නිශ්චිත කාල සීමාවකට සීමා වුණ දත්ත ගබඩාවක් මත වැඩ කරන්න ඉතිං
+train_transcripts_corrected.csv,92241,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,මීට එක් හේතුවක් වී තිබෙන්නේ උසාවියට ඉදිරිපත් කළ පසු ගව පට්ටිය බලා ගැනීමට සිදු වී තිබෙන්නේ ද පොලිසියට බැවිනි.,මීට එක් හේතුවක් වී තිබෙන්නේ උසාවියට ඉදිරිපත් කළ පසු ගව පට්ටිය බලා ගැනීමට සිදු වී තිබෙන්නේ ද පොලිසියට බැවිනි.,මීට එක් හේතුවක් වී තිබෙන්නේ උසාවියට ඉදිරිපත් කළ පසු ගව පට්ටිය බලා ගැනීමට සිදු වී තිබෙන්නේ ද පොලීසියට බැවිනි.
+train_transcripts_corrected.csv,92353,openslr,particle_spacing,එකනම් -> එක නම්,කොපි ගහන එකනම් හරි මදි.,කොපි ගහන එකනම් හරි මදි.,කොපි ගහන එක නම් හරි මදි.
+train_transcripts_corrected.csv,92486,openslr,particle_spacing,නොවේද? -> නො වේ ද?,ඒකාධිපති මානසිකත්වය නිරූපණය කිරීමක් නොවේද?,ඒකාධිපති මානසිකත්වය නිරූපණය කිරීමක් නොවේද?,ඒකාධිපති මානසිකත්වය නිරූපණය කිරීමක් නො වේ ද?
+train_transcripts_corrected.csv,92870,openslr,particle_spacing,එසේනම් -> එසේ නම්,එසේනම් එතෑන තියෙන්නේ,එසේනම් එතෑන තියෙන්නේ,එසේ නම් එතෑන තියෙන්නේ
+train_transcripts_corrected.csv,92899,openslr,particle_spacing,වුවද -> වුව ද,නේටෝව ශක්තිමත් වුවද,නේටෝව ශක්තිමත් වුවද,නේටෝව ශක්තිමත් වුව ද
+train_transcripts_corrected.csv,93361,openslr,spelling_and_particle_spacing,බිහිවුනු -> බිහි වුණු,ඒ දශක දෙකේ බිහිවුනු,ඒ දශක දෙකේ බිහිවුනු,ඒ දශක දෙකේ බිහි වුණු
+train_transcripts_corrected.csv,93475,bizbrains,particle_spacing,කොහෙද -> කොහෙ ද,හැමදේම පොඩ්ඩක් අර ඩොලර් එකත් එක්ක සමපාත කරලා ගන්න ඕන. එතකොට අර පොඩ්ඩක් අර ඉහළ ට දැනෙනවා තේරෙනවා.කොහෙද ඉන්නේ කියලා,හැමදේ ම පොඩ්ඩක් අර ඩොලර් එකත් එක්ක සමපාත කරලා ගන්න ඕන. එතකොට අර පොඩ්ඩක් අර ඉහළ ට දැනෙනවා තේරෙනවා. කොහෙද ඉන්නේ කියලා,හැමදේ ම පොඩ්ඩක් අර ඩොලර් එකත් එක්ක සමපාත කරලා ගන්න ඕන. එතකොට අර පොඩ්ඩක් අර ඉහළ ට දැනෙනවා තේරෙනවා. කොහෙ ද ඉන්නේ කියලා
+train_transcripts_corrected.csv,93616,openslr,particle_spacing,මොනාද -> මොනා ද,උඹට මොනාද ඕනෑ කියා සුද්දා අහනවා,උඹට මොනාද ඕනෑ කියා සුද්දා අහනවා,උඹට මොනා ද ඕනෑ කියා සුද්දා අහනවා
+train_transcripts_corrected.csv,93951,youtube,spelling_normalization,තත්වෙට -> තත්ත්වෙට,අද මේ තරම්ම වැදගත් තත්වෙට පත් වෙන්න හේතු කීපයක් තියෙනවා.,අද මේ තරම් ම වැදගත් තත්වෙට පත් වෙන්න හේතු කීපයක් තියෙනවා.,අද මේ තරම් ම වැදගත් තත්ත්වෙට පත් වෙන්න හේතු කීපයක් තියෙනවා.
+train_transcripts_corrected.csv,94187,openslr,spelling_normalization,පොලිසියෙන් -> පොලීසියෙන්,ඊට පස්සේ පොලිසියෙන් ගැළවීගෙන,ඊට පස්සේ පොලිසියෙන් ගැළවීගෙන,ඊට පස්සේ පොලීසියෙන් ගැළවීගෙන
+train_transcripts_corrected.csv,94246,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,ඔබට තරමක ආබාධිත තත්වයක් ඇති,ඔබට තරමක ආබාධිත තත්වයක් ඇති,ඔබට තරමක ආබාධිත තත්ත්වයක් ඇති
+train_transcripts_corrected.csv,94292,openslr,particle_spacing,වුවද -> වුව ද,පෘථිවියේ සිට අඟහරු ග්‍රහයා කරා වුවද,පෘථිවියේ සිට අඟහරු ග්‍රහයා කරා වුවද,පෘථිවියේ සිට අඟහරු ග්‍රහයා කරා වුව ද
+train_transcripts_corrected.csv,94530,openslr,spelling_normalization,අඬනව -> අඬනවා,අම්මෝ මම අඬනව ද කියලා,අම්මෝ මම අඬනව ද කියලා,අම්මෝ මම අඬනවා ද කියලා
+train_transcripts_corrected.csv,94681,openslr,particle_spacing,තිබුණද -> තිබුණ ද,එම සොහොන වත්තේ කෙළවරක තිබුණද,එම සොහොන වත්තේ කෙළවරක තිබුණද,එම සොහොන වත්තේ කෙළවරක තිබුණ ද
+train_transcripts_corrected.csv,94832,openslr,particle_spacing,නොවේද? -> නො වේ ද?,පුදුමාකාරයි නොවේද?,පුදුමාකාරයි නොවේද?,පුදුමාකාරයි නො වේ ද?
+train_transcripts_corrected.csv,95026,openslr,spelling_normalization,තත්වයට -> තත්ත්වයට,මනස අනිත් වෙලාවට තියෙන සාමාන්‍ය තත්වයට වඩා වෙනස්,මනස අනිත් වෙලාවට තියෙන සාමාන්‍ය තත්වයට වඩා වෙනස්,මනස අනිත් වෙලාවට තියෙන සාමාන්‍ය තත්ත්වයට වඩා වෙනස්
+train_transcripts_corrected.csv,95032,openslr,particle_spacing,වුවද -> වුව ද,යම් යම් විපර්යාසයන්ට ලක් වෙමින් වුවද,යම් යම් විපර්යාසයන්ට ලක් වෙමින් වුවද,යම් යම් විපර්යාසයන්ට ලක් වෙමින් වුව ද
+train_transcripts_corrected.csv,95216,youtube,particle_spacing,කොහෙද -> කොහෙ ද,අපිට හරියටම කියන්න බෑ කොහෙද ඒක. ඊළඟ breakthrough එක මොකක්ද කියලා. මේ තියෙන ඒවම scale වෙන්න පුළුවන්,අපිට හරියට ම කියන්න බෑ කොහෙද ඒක. ඊළඟ breakthrough එක මොකක් ද කියලා. මේ තියෙන ඒවම scale වෙන්න පුළුවන්,අපිට හරියට ම කියන්න බෑ කොහෙ ද ඒක. ඊළඟ breakthrough එක මොකක් ද කියලා. මේ තියෙන ඒවම scale වෙන්න පුළුවන්
+train_transcripts_corrected.csv,95248,openslr,spelling_normalization,තත්වෙ -> තත්ත්වෙ,උබට සැබෑ තත්වෙ කිව්වේ උඹ,උබට සැබෑ තත්වෙ කිව්වේ උඹ,උබට සැබෑ තත්ත්වෙ කිව්වේ උඹ
+train_transcripts_corrected.csv,95282,openslr,spelling_normalization,පොලිසි -> පොලීසි,අපි පොලිසි ගියේ,අපි පොලිසි ගියේ,අපි පොලීසි ගියේ
+train_transcripts_corrected.csv,95405,openslr,particle_spacing,වුවද -> වුව ද,අවබෝධ කර නොගන්නා අයකුට වුවද විඳගත හැකිය.,අවබෝධ කර නොගන්නා අයකුට වුවද විඳගත හැකි ය.,අවබෝධ කර නොගන්නා අයකුට වුව ද විඳගත හැකි ය.
+train_transcripts_corrected.csv,95639,openslr,spelling_normalization,තත්වයන් -> තත්ත්වයන්,යම් යම් පරිසර තත්වයන්,යම් යම් පරිසර තත්වයන්,යම් යම් පරිසර තත්ත්වයන්
+train_transcripts_corrected.csv,95961,openslr,particle_spacing,කොහෙද -> කොහෙ ද,අපි දෙන්න ම එක කාලෙද කොහෙද,අපි දෙන්න ම එක කාලෙද කොහෙද,අපි දෙන්න ම එක කාලෙද කොහෙ ද
+train_transcripts_corrected.csv,96175,openslr,particle_spacing,වුවද -> වුව ද,බෝධිසත්වවරයා තමා පිළිබඳ ව වුවද,බෝධිසත්වවරයා තමා පිළිබඳ ව වුවද,බෝධිසත්වවරයා තමා පිළිබඳ ව වුව ද
+train_transcripts_corrected.csv,96316,openslr,particle_spacing,වුවද -> වුව ද,බෞද්ධ නොවන කෙනෙකු වුවද,බෞද්ධ නොවන කෙනෙකු වුවද,බෞද්ධ නොවන කෙනෙකු වුව ද
+train_transcripts_corrected.csv,96455,openslr,spelling_normalization,තත්වයට -> තත්ත්වයට,ඒ තත්වයට පත් කරන,ඒ තත්වයට පත් කරන,ඒ තත්ත්වයට පත් කරන
+train_transcripts_corrected.csv,96486,openslr,particle_spacing,කොහෙද -> කොහෙ ද,අපි කොහෙද ඉන්නේ,අපි කොහෙද ඉන්නේ,අපි කොහෙ ද ඉන්නේ
+train_transcripts_corrected.csv,96585,openslr,particle_spacing,එකනම් -> එක නම්,කොපි ගහන එකනම් හරි මදි.,කොපි ගහන එකනම් හරි මදි.,කොපි ගහන එක නම් හරි මදි.
+train_transcripts_corrected.csv,96646,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,ඉන්පස්සේ ඔවුන් පොලිසියට භාරකර,ඉන්පස්සේ ඔවුන් පොලිසියට භාරකර,ඉන්පස්සේ ඔවුන් පොලීසියට භාරකර
+train_transcripts_corrected.csv,96789,openslr,particle_spacing,වුවද -> වුව ද,බහුල වුවද අධික ජනගහනයක් නොපැවතිය ද,බහුල වුවද අධික ජනගහනයක් නොපැවතිය ද,බහුල වුව ද අධික ජනගහනයක් නොපැවතිය ද
+train_transcripts_corrected.csv,96936,openslr,particle_spacing,මේකනම් -> මේක නම්,මේකනම් සුපිරි කතාවක් වගේ,මේකනම් සුපිරි කතාවක් වගේ,මේක නම් සුපිරි කතාවක් වගේ
+train_transcripts_corrected.csv,97518,openslr,particle_spacing,මොනාද -> මොනා ද,ඒක මොනාද බන්,ඒක මොනාද බන්,ඒක මොනා ද බන්
+train_transcripts_corrected.csv,97662,openslr,spelling_normalization,සහොදරයා -> සහෝදරයා,නියමයි සහොදරයා මේ චිත්‍රපටිය.,නියමයි සහොදරයා මේ චිත්‍රපටිය.,නියමයි සහෝදරයා මේ චිත්‍රපටිය.
+train_transcripts_corrected.csv,98251,openslr,particle_spacing,වුවද -> වුව ද,නමුත් මතුපිට එසේ වුවද,නමුත් මතුපිට එසේ වුවද,නමුත් මතුපිට එසේ වුව ද
+train_transcripts_corrected.csv,98634,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,අපි පොලිසියට කතා කරලා,අපි පොලිසියට කතා කරලා,අපි පොලීසියට කතා කරලා
+train_transcripts_corrected.csv,98686,openslr,spelling_normalization,පොලිසියෙන් -> පොලීසියෙන්,පොලිසියෙන් බේරගන්න තිබුණා නේ?,පොලිසියෙන් බේරගන්න තිබුණා නේ?,පොලීසියෙන් බේරගන්න තිබුණා නේ?
+train_transcripts_corrected.csv,98803,openslr,particle_spacing,තිබුණද -> තිබුණ ද,යම් ඇල්මක් තිබුණද,යම් ඇල්මක් තිබුණද,යම් ඇල්මක් තිබුණ ද
+train_transcripts_corrected.csv,98875,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,මව නෙළුව පොලිසියට මේ පිළිබඳ,මව නෙළුව පොලිසියට මේ පිළිබඳ,මව නෙළුව පොලීසියට මේ පිළිබඳ
+train_transcripts_corrected.csv,99055,openslr,particle_spacing,වුවද -> වුව ද,සතියක් පමණ කල් වුවද,සතියක් පමණ කල් වුවද,සතියක් පමණ කල් වුව ද
+train_transcripts_corrected.csv,99637,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,ඇය පොලිසියට ලබා දුන් කට උත්තරයේ,ඇය පොලිසියට ලබා දුන් කට උත්තරයේ,ඇය පොලීසියට ලබා දුන් කට උත්තරයේ
+train_transcripts_corrected.csv,99665,openslr,spelling_normalization,තත්වයකට -> තත්ත්වයකට,උසස් තත්වයකට ගේන්න තිබුණා නේද?,උසස් තත්වයකට ගේන්න තිබුණා නේද?,උසස් තත්ත්වයකට ගේන්න තිබුණා නේද?
+train_transcripts_corrected.csv,99950,openslr,spelling_normalization,පොලිසියෙන් -> පොලීසියෙන්,ඊට පස්සේ පොලිසියෙන් ගැළවීගෙන,ඊට පස්සේ පොලිසියෙන් ගැළවීගෙන,ඊට පස්සේ පොලීසියෙන් ගැළවීගෙන
+train_transcripts_corrected.csv,100346,openslr,particle_spacing,මොනාද -> මොනා ද,මොනාද කළේ කියලා.,මොනාද කළේ කියලා.,මොනා ද කළේ කියලා.
+train_transcripts_corrected.csv,100506,openslr,spelling_and_particle_spacing,කඩවුන -> කඩ වුණ,නමුත් ඔවුන්ගේ බලපොරොත්තු කඩවුන නිසා,නමුත් ඔවුන්ගේ බලපොරොත්තු කඩවුන නිසා,නමුත් ඔවුන්ගේ බලපොරොත්තු කඩ වුණ නිසා
+train_transcripts_corrected.csv,100527,openslr,spelling_normalization,තත්වෙ -> තත්ත්වෙ,දෙවනි පරම්පරාවෙ තත්වෙ,දෙවනි පරම්පරාවෙ තත්වෙ,දෙවනි පරම්පරාවෙ තත්ත්වෙ
+train_transcripts_corrected.csv,100543,bizbrains,particle_spacing,එකනම් -> එක නම්,"මට ලොකු loss එකක් නැතුව, එහෙම නැත්නම් මේ මට එච්චර මහන්සි වෙන් නැතුව මේක විකුණන්න පුළුවන්ද කියන එක. ආයේ dispose කරගන්න පුළුවන්ද කියන එක, එකත් ටිකක් decision එක වැදගත් වෙනවා වාහනයක් ගනිද්දි, දෙවැනි කාරණය එතකොට මගේ theory එකනම් තමන්ගේ මුළු ආදායමෙන් සියයට 20 25 level එකෙන් එහාට installment එක අරන් යන්න එපා.","මට ලොකු loss එකක් නැතුව, එහෙම නැත්නම් මේ මට එච්චර මහන්සි වෙන් නැතුව මේක විකුණන්න පුළුවන් ද කියන එක. ආයේ dispose කරගන්න පුළුවන් ද කියන එක, එකත් ටිකක් decision එක වැදගත් වෙනවා වාහනයක් ගනිද්දි, දෙවැනි කාරණය එතකොට මගේ theory එකනම් තමන්ගේ මුළු ආදායමෙන් සියයට 20 25 level එකෙන් එහාට installment එක අරන් යන්න එපා.","මට ලොකු loss එකක් නැතුව, එහෙම නැත්නම් මේ මට එච්චර මහන්සි වෙන් නැතුව මේක විකුණන්න පුළුවන් ද කියන එක. ආයේ dispose කරගන්න පුළුවන් ද කියන එක, එකත් ටිකක් decision එක වැදගත් වෙනවා වාහනයක් ගනිද්දි, දෙවැනි කාරණය එතකොට මගේ theory එක නම් තමන්ගේ මුළු ආදායමෙන් සියයට 20 25 level එකෙන් එහාට installment එක අරන් යන්න එපා."
+train_transcripts_corrected.csv,101006,openslr,particle_spacing,ගැනනම් -> ගැන නම්,මේක ගැනනම් කියන්න තියෙන්නේ,මේක ගැනනම් කියන්න තියෙන්නේ,මේක ගැන නම් කියන්න තියෙන්නේ
+train_transcripts_corrected.csv,101096,bizbrains,spelling_normalization,තත්වේ -> තත්ත්වේ,right ඊට පස්සේ සමහර වෙලාවට මේ මම් මේ investment point of view එකකින් කිව්වොත් ගෙදර ඔයාට annual maintenance cost එක එනවා සෑහෙන ලොකුවට ඉතින් ඒක හන්දා ඒවත් පොඩ්ඩක් බලන්න සමහර වෙලාවට ඕකේ අවාසනවන්ත තත්වේ තමයි ඔයා ගෙදර මේ හදනවා මහගෙදර හදනවා ඔයාට මහ ගෙදර අයිති වේ,right ඊට පස්සේ සමහර වෙලාවට මේ මම් මේ investment point of view එකකින් කිව්වොත් ගෙදර ඔයාට annual maintenance cost එක එනවා සෑහෙන ලොකුවට ඉතින් ඒක හන්දා ඒවත් පොඩ්ඩක් බලන්න සමහර වෙලාවට ඕකේ අවාසනවන්ත තත්වේ තමයි ඔයා ගෙදර මේ හදනවා මහගෙදර හදනවා ඔයාට මහ ගෙදර අයිති වේ,right ඊට පස්සේ සමහර වෙලාවට මේ මම් මේ investment point of view එකකින් කිව්වොත් ගෙදර ඔයාට annual maintenance cost එක එනවා සෑහෙන ලොකුවට ඉතින් ඒක හන්දා ඒවත් පොඩ්ඩක් බලන්න සමහර වෙලාවට ඕකේ අවාසනවන්ත තත්ත්වේ තමයි ඔයා ගෙදර මේ හදනවා මහගෙදර හදනවා ඔයාට මහ ගෙදර අයිති වේ
+train_transcripts_corrected.csv,101164,openslr,spelling_normalization,තත්වේ -> තත්ත්වේ,ඒ තත්වේ වෙනස් වෙලා තියනවා,ඒ තත්වේ වෙනස් වෙලා තියනවා,ඒ තත්ත්වේ වෙනස් වෙලා තියනවා
+train_transcripts_corrected.csv,101298,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,අපි පොලිසියට බලපෑම් කරන්න ගියේ නැහැ,අපි පොලිසියට බලපෑම් කරන්න ගියේ නැහැ,අපි පොලීසියට බලපෑම් කරන්න ගියේ නැහැ
+train_transcripts_corrected.csv,101408,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,එවැනි තත්වයක් තිබෙන බව පිළිගන්නා,එවැනි තත්වයක් තිබෙන බව පිළිගන්නා,එවැනි තත්ත්වයක් තිබෙන බව පිළිගන්නා
+train_transcripts_corrected.csv,101561,openslr,spelling_normalization,තත්වයේ -> තත්ත්වයේ,පැවති තත්වයේ,පැවති තත්වයේ,පැවති තත්ත්වයේ
+train_transcripts_corrected.csv,101753,openslr,spelling_normalization,පොලිසියේ -> පොලීසියේ,පොලිසියේ වෙනස් වීම් කිහිපයක් වෙලා තියෙනවා,පොලිසියේ වෙනස් වීම් කිහිපයක් වෙලා තියෙනවා,පොලීසියේ වෙනස් වීම් කිහිපයක් වෙලා තියෙනවා
+train_transcripts_corrected.csv,102130,openslr,particle_spacing,කොහෙද -> කොහෙ ද,මේ කථාව මහායාන බුද්ධාගමේ සුත්‍රයක ද කොහෙද දැක්වෙන බව.,මේ කථාව මහායාන බුද්ධාගමේ සුත්‍රයක ද කොහෙද දැක්වෙන බව.,මේ කථාව මහායාන බුද්ධාගමේ සුත්‍රයක ද කොහෙ ද දැක්වෙන බව.
+train_transcripts_corrected.csv,102586,openslr,spelling_normalization,තත්වයක් -> තත්ත්වයක්,ගැටුම්කාරී තත්වයක් ඇති විය,ගැටුම්කාරී තත්වයක් ඇති විය,ගැටුම්කාරී තත්ත්වයක් ඇති විය
+train_transcripts_corrected.csv,102817,openslr,particle_spacing,කොහෙද -> කොහෙ ද,බිහි වන උපාධීධාරියාට කොහෙද එකට දාන්න?,බිහි වන උපාධීධාරියාට කොහෙද එකට දාන්න?,බිහි වන උපාධීධාරියාට කොහෙ ද එකට දාන්න?
+train_transcripts_corrected.csv,103066,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,ඇය පොලිසියට ලබා දුන් කට උත්තරයේ,ඇය පොලිසියට ලබා දුන් කට උත්තරයේ,ඇය පොලීසියට ලබා දුන් කට උත්තරයේ
+train_transcripts_corrected.csv,103290,youtube,particle_spacing,කොහෙද -> කොහෙ ද,ඒත් ප්‍රශ්නේ තමයි computer program එකකට කොහෙද බුද්ධියක්,ඒත් ප්‍රශ්නේ තමයි computer program එකකට කොහෙද බුද්ධියක්,ඒත් ප්‍රශ්නේ තමයි computer program එකකට කොහෙ ද බුද්ධියක්
+train_transcripts_corrected.csv,103375,youtube,particle_spacing,මොනාද -> මොනා ද,මොනාද ඔය cabs එහෙම නෑනේ. tuks එහෙම නෑ මං දන්න තරමින්,මොනාද ඔය cabs එහෙම නෑ නේ. tuks එහෙම නෑ මං දන්න තරමින්,මොනා ද ඔය cabs එහෙම නෑ නේ. tuks එහෙම නෑ මං දන්න තරමින්
+train_transcripts_corrected.csv,103382,openslr,particle_spacing,වුවද -> වුව ද,ලක්දිව දෙසට පැමිණෙන කවරෙකුහට වුවද,ලක්දිව දෙසට පැමිණෙන කවරෙකුහට වුවද,ලක්දිව දෙසට පැමිණෙන කවරෙකුහට වුව ද
+train_transcripts_corrected.csv,103743,openslr,spelling_normalization,තත්වයට -> තත්ත්වයට,පෙර තිබූ සම්බන්ධකම් යථා තත්වයට,පෙර තිබූ සම්බන්ධකම් යථා තත්වයට,පෙර තිබූ සම්බන්ධකම් යථා තත්ත්වයට
+train_transcripts_corrected.csv,103826,openslr,spelling_normalization,නිපදවුනු -> නිපදවුණු,මෙන්න මෙයා ගැන නිපදවුනු,මෙන්න මෙයා ගැන නිපදවුනු,මෙන්න මෙයා ගැන නිපදවුණු
+train_transcripts_corrected.csv,103875,openslr,particle_spacing,නොවේද? -> නො වේ ද?,බුද්ධපරිනිර්වානයට පසු ඉදිකළ නිසා නොවේද?,බුද්ධපරිනිර්වානයට පසු ඉදිකළ නිසා නොවේද?,බුද්ධපරිනිර්වානයට පසු ඉදිකළ නිසා නො වේ ද?
+train_transcripts_corrected.csv,103894,openslr,spelling_and_particle_spacing,සිද්ධවුන -> සිද්ධ වුණ,ලගදි අපේ පැත්තේ විදේශිකයන්ට එරෙහි ව සිද්ධවුන,ලගදි අපේ පැත්තේ විදේශිකයන්ට එරෙහි ව සිද්ධවුන,ලගදි අපේ පැත්තේ විදේශිකයන්ට එරෙහි ව සිද්ධ වුණ
+train_transcripts_corrected.csv,103920,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,එප්පාවල පොලිසියට පැමිණිලි කළා,එප්පාවල පොලිසියට පැමිණිලි කළා,එප්පාවල පොලීසියට පැමිණිලි කළා
+train_transcripts_corrected.csv,104423,openslr,particle_spacing,කොහෙද. -> කොහෙ ද.,හොල්මන් කරනවද කොහෙද.,හොල්මන් කරනවා ද කොහෙද.,හොල්මන් කරනවා ද කොහෙ ද.
+train_transcripts_corrected.csv,104460,openslr,particle_spacing,කොහෙද -> කොහෙ ද,දැන් නැද්ද කොහෙද,දැන් නැද්ද කොහෙද,දැන් නැද්ද කොහෙ ද
+train_transcripts_corrected.csv,104584,openslr,particle_spacing,කොහෙද -> කොහෙ ද,අතන කියන්නේ කොහෙද,අතන කියන්නේ කොහෙද,අතන කියන්නේ කොහෙ ද
+train_transcripts_corrected.csv,104647,openslr,particle_spacing,කොහෙද -> කොහෙ ද,උගේ ඔළුවට යකෙක් වැහිල ද කොහෙද,උගේ ඔළුවට යකෙක් වැහිල ද කොහෙද,උගේ ඔළුවට යකෙක් වැහිල ද කොහෙ ද
+train_transcripts_corrected.csv,104740,openslr,particle_spacing,එකනම් -> එක නම්,මේව වැරදියට හරි දාන එකනම්,මේව වැරදියට හරි දාන එකනම්,මේව වැරදියට හරි දාන එක නම්
+train_transcripts_corrected.csv,104900,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,පොලිසියට ගෙනියනවා.,පොලිසියට ගෙනියනවා.,පොලීසියට ගෙනියනවා.
+train_transcripts_corrected.csv,105304,openslr,particle_spacing,තිබුණද -> තිබුණ ද,සාගතය කොච්චර දරුණු වෙලා තිබුණද කියලා,සාගතය කොච්චර දරුණු වෙලා තිබුණද කියලා,සාගතය කොච්චර දරුණු වෙලා තිබුණ ද කියලා
+train_transcripts_corrected.csv,105464,openslr,spelling_normalization,තත්වේ -> තත්ත්වේ,අහපන් එහේ තත්වේ,අහපන් එහේ තත්වේ,අහපන් එහේ තත්ත්වේ
+train_transcripts_corrected.csv,105488,openslr,particle_spacing,කොහෙද -> කොහෙ ද,තිබ්බා නිසා ද කොහෙද,තිබ්බා නිසා ද කොහෙද,තිබ්බා නිසා ද කොහෙ ද
+train_transcripts_corrected.csv,105644,openslr,particle_spacing,එකනම් -> එක නම්,ස්වාමි පුරුෂය කියන එකනම් ඉතින්,ස්වාමි පුරුෂය කියන එකනම් ඉතින්,ස්වාමි පුරුෂය කියන එක නම් ඉතින්
+train_transcripts_corrected.csv,106183,bizbrains,spelling_normalization,තත්වයට -> තත්ත්වයට,"ලඟකදි ඉඳං ආයි stock market එක ගැන ලොකු නැඹුරුවක් ඇවිල්ලා තියනවා රවී. ඒ කියන්නේ මං හිතන්නේ දැන් ආර්ථිකය නැවතත් යථා තත්වයට පත් වීම මත, කට්ටියගෙ දැන් අතේ ටිකක් මුදල් ගැවසීමක් සිදුවෙනවා. ඉතින් ඒකත් එක්කම මං හිතන්නේ දැනුවත්භාවයත් මං හිතන්නේ අපි කරන program හරහාත් මං හිතන්නේ දැනුවත්භාවයක් ඇති වෙලා, අර legitimate","ලඟකදි ඉඳං ආයි stock market එක ගැන ලොකු නැඹුරුවක් ඇවිල්ලා තියනවා රවී. ඒ කියන්නේ මං හිතන්නේ දැන් ආර්ථිකය නැවතත් යථා තත්වයට පත් වීම මත, කට්ටියගෙ දැන් අතේ ටිකක් මුදල් ගැවසීමක් සිදුවෙනවා. ඉතින් ඒකත් එක්ක ම මං හිතන්නේ දැනුවත්භාවයත් මං හිතන්නේ අපි කරන program හරහාත් මං හිතන්නේ දැනුවත්භාවයක් ඇති වෙලා, අර legitimate","ලඟකදි ඉඳං ආයි stock market එක ගැන ලොකු නැඹුරුවක් ඇවිල්ලා තියනවා රවී. ඒ කියන්නේ මං හිතන්නේ දැන් ආර්ථිකය නැවතත් යථා තත්ත්වයට පත් වීම මත, කට්ටියගෙ දැන් අතේ ටිකක් මුදල් ගැවසීමක් සිදුවෙනවා. ඉතින් ඒකත් එක්ක ම මං හිතන්නේ දැනුවත්භාවයත් මං හිතන්නේ අපි කරන program හරහාත් මං හිතන්නේ දැනුවත්භාවයක් ඇති වෙලා, අර legitimate"
+train_transcripts_corrected.csv,106446,youtube,particle_spacing,කොහෙද -> කොහෙ ද,කොහෙද AI වල opportunities තියෙන්නේ AI වල තියෙන opportunities ගොඩක් වෙලාවට දැන් කොහොමද හරියට prompt,කොහෙද AI වල opportunities තියෙන්නේ AI වල තියෙන opportunities ගොඩක් වෙලාවට දැන් කොහොම ද හරියට prompt,කොහෙ ද AI වල opportunities තියෙන්නේ AI වල තියෙන opportunities ගොඩක් වෙලාවට දැන් කොහොම ද හරියට prompt
+train_transcripts_corrected.csv,106584,openslr,spelling_normalization,පොලිසියේ -> පොලීසියේ,පොලිසියේ ප්‍රධාන ඉලක්කය වෙයි,පොලිසියේ ප්‍රධාන ඉලක්කය වෙයි,පොලීසියේ ප්‍රධාන ඉලක්කය වෙයි
+train_transcripts_corrected.csv,106691,openslr,particle_spacing,වුවද -> වුව ද,රහත් භවයේ දී වුවද,රහත් භවයේ දී වුවද,රහත් භවයේ දී වුව ද
+train_transcripts_corrected.csv,106798,openslr,spelling_normalization,පොලිසියට -> පොලීසියට,ඔබ පොලිසියට කළ පැමිණිල්ල,ඔබ පොලිසියට කළ පැමිණිල්ල,ඔබ පොලීසියට කළ පැමිණිල්ල
+train_transcripts_corrected.csv,106888,openslr,particle_spacing,වුවද -> වුව ද,ඔහු කළ සුළු අකුසල කර්මයක් වුවද බලපෑ හැකිය.,ඔහු කළ සුළු අකුසල කර්මයක් වුවද බලපෑ හැකි ය.,ඔහු කළ සුළු අකුසල කර්මයක් වුව ද බලපෑ හැකි ය.
+train_transcripts_corrected.csv,106915,openslr,spelling_normalization,තත්වයකට -> තත්ත්වයකට,ඊයේ ඉරිදා ව්‍යාකූල තත්වයකට පත්,ඊයේ ඉරිදා ව්‍යාකූල තත්වයකට පත්,ඊයේ ඉරිදා ව්‍යාකූල තත්ත්වයකට පත්
+train_transcripts_corrected.csv,106950,openslr,spelling_normalization,පොලිසියෙන් -> පොලීසියෙන්,ඔය අතරේ පොලිසියෙන්,ඔය අතරේ පොලිසියෙන්,ඔය අතරේ පොලීසියෙන්
+train_transcripts_corrected.csv,107019,linga,particle_spacing,නොවේද? -> නො වේ ද?,මේ කොම්පියුටරය නොවේද?,මේ කොම්පියුටරය නොවේද?,මේ කොම්පියුටරය නො වේ ද?
+train_transcripts_corrected.csv,107370,openslr,spelling_normalization,තත්වයන් -> තත්ත්වයන්,අතීතයේ ඉඳන් ම අපේ සමාජයේ මේ තත්වයන් තිබුණා,අතීතයේ ඉඳන් ම අපේ සමාජයේ මේ තත්වයන් තිබුණා,අතීතයේ ඉඳන් ම අපේ සමාජයේ මේ තත්ත්වයන් තිබුණා
+train_transcripts_corrected.csv,107644,openslr,particle_spacing,වුවද -> වුව ද,එය කොතරම් දිග පළල වුවද,එය කොතරම් දිග පළල වුවද,එය කොතරම් දිග පළල වුව ද
+train_transcripts_corrected.csv,107959,openslr,spelling_normalization,ලියවුන -> ලියවුණ,සිදුවීම් වටා ලියවුන කතාවක්.,සිදුවීම් වටා ලියවුන කතාවක්.,සිදුවීම් වටා ලියවුණ කතාවක්.
+train_transcripts_corrected.csv,108147,openslr,spelling_normalization,තත්වෙට -> තත්ත්වෙට,පහත් තත්වෙට වැටෙන්නේ,පහත් තත්වෙට වැටෙන්නේ,පහත් තත්ත්වෙට වැටෙන්නේ

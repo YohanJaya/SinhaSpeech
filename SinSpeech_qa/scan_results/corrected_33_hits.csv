@@ -1,0 +1,6 @@
+rule_file,original_word,corrected_word,split,source_dataset,transcript
+corrected_33.csv,කිව්වලු,කිව්ව ලු,train,bizbrains,තමන් washroom එකෙන් එළියට එනකොට තියන්න කිව්වලු තනි කණ්ණාඩියක්. උඩ ඉඳන් පල්ලෙහාට තනි කණ්ණාඩියක්.
+corrected_33.csv,ඕනලු,ඕන ලු,validation,youtube,සමහරු කියනවා තොපි අපේ ඇස් ඉස්සරහම විදවන්ඩ ඕනලු
+corrected_33.csv,කදුලු,කඳුළු,validation,openslr,කදුලු නැතුව හිතින් අඩන එක
+corrected_33.csv,ඉල්ලු,ඉල්ලූ,test,openslr,නොමිලේ කිසිවක් ඉල්ලු වේ නැහැ.
+corrected_33.csv,කදුලු,කඳුළු,test,openslr,ඉකිගගහ කදුලු පෙරාගෙන අඩනවට වඩා අමාරුයි
