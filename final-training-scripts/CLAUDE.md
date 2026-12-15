@@ -9,14 +9,14 @@ Best results so far: **~15.5% test WER** (run12/run15, val WER ~18.6% at epoch 6
 ## HuggingFace Links
 - **SinhaSpeech org:** https://huggingface.co/SinhaSpeech
 - **Dataset repo:** https://huggingface.co/datasets/SinhaSpeech/sinhala-asr-data
-- **Current dataset (v7):** https://huggingface.co/datasets/SinhaSpeech/sinhala-asr-data-v7
+- **Current dataset (v7):** https://huggingface.co/datasets/SinhaSpeech/sinhala-asr-data-v8
 - **Model backups:** https://huggingface.co/Yohan2003
 
 ---
 
-## Current Dataset: stratified_v7
+## Current Dataset: stratified_v8
 
-**Always use `data/stratified_v7` for new runs unless explicitly switching datasets.**
+**Always use `data/stratified_v8` for new runs unless explicitly switching datasets.**
 
 | Split | Rows | Content |
 |---|---|---|
@@ -34,8 +34,8 @@ Key properties:
 To use a different dataset version, change these three lines in the CONFIG block at the top of each training script:
 ```python
 HF_DATASET = "SinhaSpeech/sinhala-asr-data"
-DATA_SPLIT  = "data/stratified_v7"   # e.g. "data/stratified_v8"
-DATA_DIR    = os.path.join(..., "data", "stratified_v7")  # match above
+DATA_SPLIT  = "data/stratified_v8"   # e.g. "data/stratified_v8"
+DATA_DIR    = os.path.join(..., "data", "stratified_v8")  # match above
 ```
 
 ---
@@ -169,7 +169,7 @@ LoRA-specific defaults: `--lora-r 32 --lora-alpha 64 --lora-dropout 0.05 --lora-
 |---|---|---|---|---|---|
 | run12 | stratified_v6 | 6 | 8.56e-5 cosine | **15.52%** | 18.70% |
 | run15 | v6 + 10k LibriSpeech EN | 6 | 8.56e-5 cosine | **15.48%** | 18.60% |
-| run16 | stratified_v7 (Sinhala + EN built-in) | 6 | 8.56e-5 cosine | TBD | TBD |
+| run16 | stratified_v8 (Sinhala + EN built-in) | 6 | 8.56e-5 cosine | TBD | TBD |
 
 ---
 
