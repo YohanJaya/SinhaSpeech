@@ -51,18 +51,18 @@ vol = modal.Volume.from_name(VOLUME_NAME, create_if_missing=True)
 image = (
     modal.Image.debian_slim(python_version="3.11")
     .pip_install_from_requirements(
-        os.path.join(os.path.dirname(__file__), "final-training-scripts", "requirements.txt")
+        os.path.join(os.path.dirname(os.path.dirname(__file__)), "final-training-scripts", "requirements.txt")
     )
     .add_local_file(
-        local_path=os.path.join(os.path.dirname(__file__), "final-training-scripts", "finetune_whisper.py"),
+        local_path=os.path.join(os.path.dirname(os.path.dirname(__file__)), "final-training-scripts", "finetune_whisper.py"),
         remote_path="/scripts/finetune_whisper.py",
     )
     .add_local_file(
-        local_path=os.path.join(os.path.dirname(__file__), "final-training-scripts", "prepare_whisper_dataset.py"),
+        local_path=os.path.join(os.path.dirname(os.path.dirname(__file__)), "final-training-scripts", "prepare_whisper_dataset.py"),
         remote_path="/scripts/prepare_whisper_dataset.py",
     )
     .add_local_file(
-        local_path=os.path.join(os.path.dirname(__file__), "final-training-scripts", "evaluate_finetuned.py"),
+        local_path=os.path.join(os.path.dirname(os.path.dirname(__file__)), "final-training-scripts", "evaluate_finetuned.py"),
         remote_path="/scripts/evaluate_finetuned.py",
     )
 )
