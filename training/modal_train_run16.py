@@ -23,6 +23,7 @@ import os
 import sys
 
 # ── CONFIG ────────────────────────────────────────────────────────────────────
+WANDB_PROJECT = "whisper"
 RUN_NAME     = "run16-v8-lr6.80e-5-cosine-e5"
 HF_DATASET   = "SinhaSpeech/sinhala-asr-data-v8"
 DATA_SPLIT   = "data"            # v8 stores files directly at repo root
@@ -114,7 +115,10 @@ def download_data():
 @app.function(
     image=image,
     volumes={"/vol": vol},
-    secrets=[modal.Secret.from_name("huggingface")],
+    secrets=[
+        modal.Secret.from_name("huggingface"),
+        modal.Secret.from_name("wandb"),
+    ],
     gpu="A100-80GB",
     timeout=86400,  # 24h
 )
@@ -136,6 +140,7 @@ def train(smoke_test: bool = False, resume_from_checkpoint: str = None):
         "--output-dir",                  OUTPUT_DIR,
         "--run-name",                    RUN_NAME,
         "--no-download",
+        "--wandb-project",           WANDB_PROJECT,
         "--learning-rate",               str(LEARNING_RATE),
         "--lr-scheduler-type",           LR_SCHEDULER,
         "--num-train-epochs",            str(NUM_EPOCHS),
