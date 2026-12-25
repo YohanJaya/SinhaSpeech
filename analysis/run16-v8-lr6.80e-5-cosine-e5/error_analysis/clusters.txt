@@ -1,0 +1,108 @@
+=== run16: 7397 wrong samples grouped into 8 clusters ===
+(clusters are by textual similarity of reference+prediction, not meaning -- 
+ use them to spot repeated failure patterns, e.g. same speaker/topic/word)
+
+--- cluster 0 (165 samples, avg WER 0.37, top n-grams: යුත, යුතු, යු, ුතු, ුත,  යුත,  යු,  ය) ---
+  WER=1.00  ref:  ක්‍රියාකළ යුතුයි.
+              pred: ක්‍රියා කළ යුතුයි.
+  WER=1.00  ref:  හඳුනා ගැනීමට හැකි විය යුතුයි.
+              pred: හොඳ නාගනය කළ හැකි ව යුතුය.
+  WER=1.00  ref:  වගකීම දැරිය යුත්තේ තමා විසින්මය.
+              pred: මඟ කීම දැරිය යුත්තේ තමා විසින් ම ය
+  WER=1.00  ref:  මඟ නොයා යුතු ය.
+              pred: මගන යා යුතුය.
+  WER=1.00  ref:  මෙම සිද්ධිවලට වගකිවයුතුයි
+              pred: මෙම සිද්ධිවලට වග කිව යුතුයි
+  ... and 160 more in this cluster (see run16_errors_by_severity.csv)
+
+--- cluster 1 (389 samples, avg WER 0.36, top n-grams:  කිය, කිය,  කි, කි, ිය,  ක, කියල, ියල) ---
+  WER=1.50  ref:  එකපාරටම කියන්නේ?
+              pred: එක පාරට ම කියන්නේ
+  WER=1.00  ref:  තියේනම් අපිටත් කියහන් බං
+              pred: තියෙන අපට කියහම්බක්.
+  WER=1.00  ref:  episode එකේ ඉඳන් මේක බලගෙන එන්න කියලා. 0766026171
+              pred:  episode එකෙන් එනම් මේක බලාගෙන එන්න කියලා. 0766026171 අයියා. 0766026171 අයියා. 0766026171 අයියා.
+  WER=1.00  ref:  ඔබාමා කියනවා ලු
+              pred: උඹාමා කියන මලු
+  WER=1.00  ref:  මැන්චෙස්ටර් අත් ඔරලෝසුව වටිනා කියන එකක්ලුනෙ.
+              pred: මැංචේස්ට ඇත්තුල් ඔසු වැටිනා කියන එකක් යුනේ.
+  ... and 384 more in this cluster (see run16_errors_by_severity.csv)
+
+--- cluster 2 (1104 samples, avg WER 0.39, top n-grams: න් , න්, ් , ින, ින්, ින් , ෙන, ෙන් ) ---
+  WER=3.00  ref:  ඒවංමේසුතං!
+              pred: එවන් මේ සුතන්
+  WER=1.50  ref:  කවුරුන් විසින්ද?
+              pred: කවරුන් විසින් ද
+  WER=1.50  ref:  දිවැසින් බැලූසේක.
+              pred: දෙවැසෙන් බැලූ සේක.
+  WER=1.50  ref:  දිවැසින් බැලූසේක.
+              pred: දුවැසින් බැලූ සේක
+  WER=1.50  ref:  අතින් සිදුනොවේ.
+              pred: අතින් සිදු නො වේ
+  ... and 1099 more in this cluster (see run16_errors_by_severity.csv)
+
+--- cluster 3 (145 samples, avg WER 0.37, top n-grams: වහන්, වහන, හන්ස, න්සේ, වහ, න්ස, ්සේ, හන්) ---
+  WER=1.25  ref:  වරින්වර උන්වහන්සේගේ සහභාගීත්වය ලබාදුන්හ.
+              pred: වරින් වර උන්වහන්සේගේ සහභාගිත්වය ලබා දුන්හ.
+  WER=1.00  ref:  මහා මංගල සමුද්‍රාරාමවාසි සෝමානන්ද තෙරුන්වහන්සේත්
+              pred: මහාමංගල සමුද්‍රාරාමවාසී සෝමානන්ද තෙරුන් වහන්සේත්
+  WER=1.00  ref:  යේසුස් වහන්සේටත්
+              pred: හේසු ස්වහන්සේටත්
+  WER=1.00  ref:  ඔබ වහන්සේගේ මෑණියො
+              pred: ඔබවහන්සේගේ මෑණියෝ
+  WER=1.00  ref:  ක්‍රිස්තුස්වහන්සේගේ දෙවෙනි පෑමිනීමයි
+              pred: භික්ෂූන් වහන්සේගේ දෙවෙනි පැමිණීමයි.
+  ... and 140 more in this cluster (see run16_errors_by_severity.csv)
+
+--- cluster 4 (1241 samples, avg WER 0.41, top n-grams: ් , ක්, ක් , ත්,  න,  එ, ා , ත් ) ---
+  WER=2.50  ref:  ඉල්ලුවනම් රුපියල්දෙනවනෙ
+              pred: ඉල්ලු අනම් රුපියල් දෙනවා නේ
+  WER=2.00  ref:  එලඑකක්.
+              pred: පල එකක්.
+  WER=2.00  ref:  වෙසක් මාසයකදීය.
+              pred: මෙසක් මාසයක දී ය.
+  WER=2.00  ref:  මොනතරම් අවාසනාවක්ද?
+              pred: මොන තරම් අවාසනාවක් ද
+  WER=1.50  ref:  තීරුලිපි එකතුවක්
+              pred: තිරූ ලිප එකතුව
+  ... and 1236 more in this cluster (see run16_errors_by_severity.csv)
+
+--- cluster 5 (1008 samples, avg WER 0.39, top n-grams: න්න, ්න, න්, න්න , ්න , න , නේ, ්නේ) ---
+  WER=2.00  ref:  අවදිවන්න
+              pred: අවදි වන්න.
+  WER=1.50  ref:  පුරුදුවන්න යැයි
+              pred: පුරුදු වන්නේ ඇයි?
+  WER=1.50  ref:  අපව තිගස්වන්නේ
+              pred: අපිව තිගස් වන්නේ
+  WER=1.50  ref:  ආතර්ගෙම්ම අහගන්නකෝ.
+              pred: ආතල් ගෙම්ම අහන්නකෝ
+  WER=1.33  ref:  පවත්වන්නේ කිංස්බරි හෝටලයේදී.
+              pred: පවත්වන්නේ කින්ස් බෙරි හෝටලයේ දී
+  ... and 1003 more in this cluster (see run16_errors_by_severity.csv)
+
+--- cluster 6 (2677 samples, avg WER 0.42, top n-grams:  ස,  ව, ය , ි , ට , ේ ,  ප,  ම) ---
+  WER=2.00  ref:  අන්තිමේදි බලනකොට
+              pred: අන්තිමේ දී බලන කොට
+  WER=2.00  ref:  බුද්ධකාලයේ
+              pred: බුද්ධ කාලයේ
+  WER=2.00  ref:  එපමණෙකි
+              pred: එපා මරණකි
+  WER=2.00  ref:  කැල්කියුලස්
+              pred: කැල් කිවුලස්
+  WER=2.00  ref:  කදාවළලු,
+              pred: කඳා වළලු.
+  ... and 2672 more in this cluster (see run16_errors_by_severity.csv)
+
+--- cluster 7 (668 samples, avg WER 0.38, top n-grams: ්‍ර, ‍ර, ්‍, ප්‍, ප්‍ර, ප්,  ප්‍,  ප්) ---
+  WER=2.00  ref:  ප්‍රායෝගිකවශයෙන්
+              pred: ප්‍රායෝගික වශයෙන්
+  WER=1.67  ref:  යාවජීව සබැඳී ක්‍රියාවලියෝය.
+              pred: යාව ජීව සබැඳි ක්‍රියාවලියෝ ය.
+  WER=1.50  ref:  වාරිත්‍ර ශීලයයි.
+              pred: වාරිත්ත සියලා යයි.
+  WER=1.33  ref:  ඒවා හසුරුවන ප්‍රාග්ධනය
+              pred: ඒවා හසුරු වන ප්‍රාග් ධනය
+  WER=1.33  ref:  අලව්ව පොල්ගහවෙල ප්‍රධානමාර්ගයේ
+              pred: අලව්ව පොල් ගහවේ ලබදාන මාර්ගයේ
+  ... and 663 more in this cluster (see run16_errors_by_severity.csv)
+

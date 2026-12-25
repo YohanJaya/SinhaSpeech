@@ -1,0 +1,2 @@
+model,n_samples,n_wrong_samples,wer_pct,substitution_rate_pct,deletion_rate_pct,insertion_rate_pct
+run16,15860,7397,19.070110118538594,14.099646094541436,2.56943256719599,2.401031456801168
