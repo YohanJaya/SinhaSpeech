@@ -17,7 +17,7 @@ stage1_external_rules       ← human-written correction rules (from the SinSpee
 stage2_scan_and_apply       ← scan the dataset against those rules and apply
         │                     the corrections
         ▼
-stage3_gemini_pair_review   ← Gemini scripts re-read the corrected text and
+stage3_gemini_pair_review   ← audit scripts re-read the corrected text and
         │                     suggest more fixes (spelling, ZWJ, orthography, …)
         ▼
 stage4_quality_flagging     ← our own scripts hunt for leftover issues
@@ -35,7 +35,7 @@ clean dataset  →  training/
 |---|---|---|
 | `stage1_external_rules/` | CSV rule lists (`original → corrected`) | **SinSpeech project** (external) |
 | `stage2_scan_and_apply/` | Scripts that apply stage1's rules + hit logs | Us |
-| `stage3_gemini_pair_review/` | 5 audit scripts + their suggested-correction CSVs | Gemini-generated |
+| `stage3_gemini_pair_review/` | 5 audit scripts + their suggested-correction CSVs | Us |
 | `stage4_quality_flagging/` | Scripts that find remaining issues on their own | Us |
 | `stage5_final_apply/` | Scripts that write accepted corrections to parquet | Us |
 
